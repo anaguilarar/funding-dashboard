@@ -21,7 +21,7 @@ source_urls:
 - https://www.gcbc.org.uk/wp-content/uploads/2026/10/RGC4-Invitation-to-Apply-Overview-1.pdf
 - https://www.gcbc.org.uk/wp-content/uploads/2026/10/GCBC-RGC4-Frequently-Asked-Questions-FAQS-201026-1.pdf
 - https://www.gcbc.org.uk/wp-content/uploads/2026/08/GCBC-RGC4-Theme-Paper-FINAL.pdf
-status: open
+status: closed
 status_basis: official
 published_date: Not specified
 deadline: 2026-11-30T12:00
@@ -110,5 +110,9 @@ history:
 - date: 2026-11-02 18:32
   event: added
   detail: import:philanthropy_us_2026-11-02.json
+- date: 2026-12-01 00:42
+  event: closed
+  detail: deadline 2026-11-30T12:00 passed
 flags:
-- stale_verification
+- call_page_changed
+- expired

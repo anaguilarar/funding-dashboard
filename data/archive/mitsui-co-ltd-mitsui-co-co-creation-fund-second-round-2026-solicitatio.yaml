@@ -14,7 +14,7 @@ url: https://www.mitsui.com/jp/en/sustainability/contribution/co-creation_fund/i
 source_urls:
 - https://www.mitsui.com/jp/en/sustainability/contribution/topics/2026/1253599_15359.html
 - https://form.mitsui.com/webapp/form/16694_csy_20/index.do
-status: open
+status: closed
 status_basis: official
 published_date: '2026-06-01'
 deadline: 2026-11-30T23:59
@@ -94,5 +94,8 @@ history:
 - date: 2026-11-04 09:15
   event: added
   detail: import:philanthropy_global_risk_gap_2026-11-04.json
+- date: 2026-12-01 00:42
+  event: closed
+  detail: deadline 2026-11-30T23:59 passed
 flags:
-- stale_verification
+- expired

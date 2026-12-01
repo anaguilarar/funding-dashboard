@@ -16,7 +16,7 @@ source_urls:
 - https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-FAQs-Final.pdf
 - https://www.rockefellerfoundation.org/wp-content/uploads/2026/10/Cities-Deliver-AI-Solutions-for-Public-Services-Terms-and-Conditions-Final.pdf
 - https://citiesdeliver.rockefellerfoundation.org/
-status: open
+status: closed
 status_basis: official
 published_date: '2026-10-14'
 deadline: 2026-11-29T23:59
@@ -106,5 +106,10 @@ history:
 - date: 2026-11-02 18:32
   event: added
   detail: import:philanthropy_us_2026-11-02.json
+- date: 2026-12-01 00:42
+  event: closed
+  detail: deadline 2026-11-29T23:59 passed
 flags:
-- stale_verification
+- call_page_changed
+- page_mentions_closed
+- expired
