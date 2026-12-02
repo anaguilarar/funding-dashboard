@@ -1,0 +1,97 @@
+id: seeding-the-future-foundation-hosted-by-welthungerhilfe-seeding-the-fu
+title: Seeding The Future Global Food System Challenge 2027 (Seed / Growth grants and Grand Prizes)
+funder: Seeding The Future Foundation (hosted by Welthungerhilfe)
+funder_type: foundation
+program: Global Food System Challenge
+opportunity_type: challenge
+themes:
+- food_security
+- climate_smart_ag
+- digital_agriculture
+- smallholders
+url: https://www.welthungerhilfe.org/global-food-system-challenge/your-application
+source_urls:
+- https://www.welthungerhilfe.org/global-food-system-challenge
+- https://www.seedingthefuture.org/challenge
+status: upcoming
+status_basis: official
+published_date: Not specified
+deadline: 2027-02-15T23:59
+deadline_timezone: Not specified
+deadline_text: 'Apply between January 1st – February 15th 2027. (FAQ: ''January 1st 2027 – Applications
+  open''; ''February 15th 2027 – Applications close'')'
+funding_amount_min: 25000
+funding_amount_max: 250000
+currency: USD
+funding_text: Seed Grants USD 25,000 each (up to eight); Growth Grants USD 100,000 each (up to three);
+  Seeding The Future Grand Prizes USD 250,000 each (up to two). Indirect costs capped at 6% of Award Funds.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: 'yes'
+support_type: project_funding
+eligible_applicants: Non-profit or non-governmental organizations from any country; academic or research
+  institutions; early-stage for-profit companies/social enterprises. Individuals not eligible (student/researcher
+  teams may participate within an organization's submission).
+eligible_countries: Any country except those under comprehensive U.S. and/or German sanctions (list includes
+  Afghanistan, Belarus, Cuba, Iran, Myanmar, Russia, Sudan, South Sudan, Syria, Venezuela and some Ukrainian
+  regions).
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: 'International organizations are not explicitly addressed; CIAT/Bioversity plausibly
+  qualify as ''academic or research institutions'' / non-profits. Alternative: apply through a national
+  partner (e.g., Colombian university, Kenyan NGO) with the Alliance as technical partner. Confirm with
+  stf-globalfoodsystemchallenge(at)welthungerhilfe.de.'
+lead_applicant_requirements: 'Organization (not individual); organizational verification documents (for
+  non-profits: recent financial statement and proof of non-profit registration).'
+geographic_restrictions: Sanctioned countries excluded (incl. Venezuela, Myanmar, Sudan).
+consortium_required: 'no'
+consortium_details: Not specified
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: Innovations benefiting at least one domain of the Innovation Focus Area (safe and
+  nutritious food, sustainable food production, equitable access to food); must be practicable, economically
+  feasible and lead to significant benefit for people or the environment. Funds for direct expenses such
+  as personnel, hardware, supplies, equipment and contracted services; not for patents or lobbying.
+required_documents: Answers to all application questions; project plan with scope, timeline and budget;
+  organizational verification documents.
+application_procedure: Online portal gfsc-apply.whh.org during 1 Jan - 15 Feb 2027. Seed Grant recipients
+  announced ~June 2027; Growth Grants and Grand Prizes ~July 2027.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Food-system innovation grant/prize; a digital advisory or EO-based yield/climate-risk
+  tool for smallholders fits 'sustainable food production', but AI/RS is not a named priority.
+strategic_relevance: 3
+strategic_relevance_rationale: New private funder, global, open to research institutions; modest amounts
+  and short horizon, but personnel is an allowed cost and it can seed a scaling pilot (e.g., Honduras
+  crop-modelling advisory).
+technical_feasibility: 4
+technical_feasibility_rationale: Team has existing tools (site-specific crop modelling, EO pipelines)
+  that could be packaged as an innovation with pilot results.
+recommendation: Pursue at Growth Grant (USD 100k) level with a mature, piloted digital-advisory/climate-risk
+  tool; personnel allowed, but the 6% indirect cap is below CGIAR overhead rates - check internal approval.
+potential_partners: Not specified
+next_action: Confirm with WHH that an international organization/CGIAR center may apply and whether the
+  6% indirect cap applies as-is; prepare application for the 1 Jan 2027 opening; download the judging-criteria
+  PDF.
+evidence:
+  deadline_quote: Apply between January 1st – February 15th 2027.
+  eligibility_quote: Non-profit or non-governmental organizations from any country* ... academic or research
+    institutions ... Individuals are not eligible to apply.
+  status_quote: Applications open Jan 1, 2027.
+  staff_costs_quote: The Award Funds may be used for direct expenses such as personnel ... the aggregate
+    amount of indirect costs does not exceed 6% of the total Award Funds.
+unverified_fields:
+- duration
+- international_orgs_eligible
+- deadline_timezone
+- innovation focus area domains (shown only as a diagram)
+verification_notes: Loaded welthungerhilfe.org/global-food-system-challenge (+FAQ), /your-application
+  and seedingthefuture.org/challenge on 2026-12-02. Distinct from the MIT Solve 'Seeding the Future Prize'
+  rejected in Nov 2026.
+last_verified: '2026-12-02'
+verification_source: import:philanthropy_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:philanthropy_new_donors_2026-12-02.json

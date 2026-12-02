@@ -1,0 +1,100 @@
+id: european-commission-eacea-erasmus-capacity-building-in-higher-educatio
+title: 'Capacity Building in Higher Education 2027: Latin America (Region 10) - ERASMUS-EDU-2027-CBHE-REGION-10'
+funder: European Commission (EACEA) - Erasmus+
+funder_type: multilateral
+program: Erasmus+ Key Action 2 - Capacity Building in Higher Education (CBHE), call ERASMUS-EDU-2027-CBHE
+opportunity_type: consortium_call
+themes:
+- capacity_building
+- remote_sensing
+- climate_adaptation
+- digital_agriculture
+- biodiversity
+url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10
+source_urls:
+- https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education
+status: upcoming
+status_basis: official
+published_date: '2026-11-26'
+deadline: 2027-02-09T17:00
+deadline_timezone: CET (Brussels time)
+deadline_text: 'Publication of the call on EU Funding & Tenders Portal: 26 November 2026. Deadline for
+  submitting applications: 9 February 2027 17:00 (Brussels Time)'
+funding_amount_min: 200000
+funding_amount_max: 1000000
+currency: EUR
+funding_text: 'Lump-sum grants: Strand 1 EUR 200,000-400,000; Strand 2 EUR 400,000-800,000; Strand 3 EUR
+  600,000-1,000,000. Region 10 Latin America indicative 2027 budget EUR 9,949,369 for about 13 projects
+  (Strand 1: 4, Strand 2: 6, Strand 3: 3).'
+duration: 'Strands 1 and 2: normally 24 or 36 months; Strand 3: normally 36 or 48 months'
+duration_months_max: 48
+covers_staff_costs: 'yes'
+support_type: project_funding
+eligible_applicants: Public or private legal entities that are 'higher education institutions (HEIs) or
+  organisations of HEIs' or 'organisations or institutions active in the labour market or in the fields
+  of education, training and youth'; only HEIs or organisations of HEIs can coordinate.
+eligible_countries: EU Member States and associated third countries plus non-associated third countries
+  of Region 10 Latin America (incl. Colombia) per the Erasmus+ Programme Guide.
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: 'CIAT (Colombia) could join as a full partner as an organisation active in education/training
+  (non-HEI organisations can be partners but cannot coordinate); a Colombian/LAC or European university
+  must coordinate. The Programme Guide page does not address international organisations explicitly -
+  confirm CIAT''s eligibility with EACEA. Bioversity (Italy) could be an EU-side partner. Parallel topics
+  with the same deadline: Region 9 Sub-Saharan Africa, Region 5a Asia, Cross-regional.'
+lead_applicant_requirements: Coordinator must be an HEI or organisation of HEIs established in an eligible
+  country.
+geographic_restrictions: 'Multi-country projects: at least 2 EU/associated countries each with at least
+  1 HEI and at least 2 non-associated third countries each with at least 2 HEIs; third-country organisations
+  must equal or outnumber EU/associated ones.'
+consortium_required: 'yes'
+consortium_details: Minimum HEIs as above; Strand 3 must involve the national authority responsible for
+  higher education.
+cofunding_required: Not specified
+cofunding_details: Lump sum based on estimated budget; Programme Guide mentions a 90% funding rate.
+eligible_activities: Curriculum and study-programme development, staff training, postgraduate capacity,
+  links with business/public organisations. Region 10 priorities include Green Deal (biodiversity, climate
+  vulnerability) and Digital transformation, where 'Earth observation and spatial technologies allow increasing
+  climate change mitigation and creating innovation paths.'
+required_documents: Standard application form (ERASMUS BB and LSII), detailed lump-sum budget table, Part
+  B narrative (40 pages).
+application_procedure: Single-stage submission via EU Funding & Tenders Portal; planned opening 3 Dec
+  2026; evaluation Mar-Jun 2027; grant signature Nov 2027.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Explicit EO/spatial-technology and climate priorities, but the action
+  funds higher-education capacity building rather than research.
+strategic_relevance: 4
+strategic_relevance_rationale: Strengthens Colombian/LAC universities in EO, digital agriculture and climate
+  data - fits Alliance capacity-building and LAC partnerships; staff time payable under the lump sum.
+technical_feasibility: 4
+technical_feasibility_rationale: Alliance already trains partners in GEE, Sentinel data and crop modelling;
+  could deliver modules/training as a partner.
+recommendation: 'Good partner opportunity: join a Colombian/LAC university-led Strand 2 proposal on EO,
+  geospatial AI and climate-smart agriculture curricula; short timeline (9 Feb 2027).'
+potential_partners: Universidad Nacional de Colombia, Universidad del Valle, Universidad de los Andes,
+  Zamorano (Honduras); European HEIs such as Univ. of Twente ITC, Wageningen, Univ. of Bologna.
+next_action: Confirm with EACEA / the Colombian Erasmus+ office whether CIAT is eligible as full partner;
+  identify a coordinating HEI by mid-December 2026.
+evidence:
+  deadline_quote: 'Deadline for submitting applications: 9 February 2027 17:00 (Brussels Time)'
+  eligibility_quote: 'Applicants: ''higher education institutions (HEIs) or organisations of HEIs'' or
+    ''organisations or institutions active in the labour market or in the fields of education, training
+    and youth''; only HEIs or organisations of HEIs can be coordinators.'
+  status_quote: 'Portal status: Forthcoming; plannedOpeningDate 2026-12-03; ''Publication of the call
+    on EU Funding & Tenders Portal: 26 November 2026'''
+  staff_costs_quote: 'Programme Guide (CBHE): the lump sum is set from the applicant''s estimated budget,
+    which can cover staff, travel and subsistence, equipment, subcontracting and other costs.'
+unverified_fields:
+- international_orgs_eligible
+- cgiar_eligible (CIAT as full partner)
+verification_notes: Topic data (status, dates, regional budget, description, conditions) retrieved from
+  the EU Funding & Tenders SEDIA search API on 2026-12-02; Erasmus+ Programme Guide CBHE page (tied to
+  ERASMUS-EDU-2027-CBHE) loaded 2026-12-02. Not in existing records.
+last_verified: '2026-12-02'
+verification_source: import:eu_multilateral_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:eu_multilateral_2026-12-02.json

@@ -1,0 +1,91 @@
+id: european-commission-rea-horizon-europe-enhancing-farmer-s-profitabilit
+title: Enhancing farmer's profitability and resilience through innovations for diversified crops and value
+  chains - HORIZON-CL6-2027-02-FARM2FORK-05
+funder: European Commission (REA) - Horizon Europe
+funder_type: multilateral
+program: Horizon Europe Cluster 6, Call HORIZON-CL6-2027-02 (single stage)
+opportunity_type: consortium_call
+themes:
+- climate_adaptation
+- climate_smart_ag
+- biodiversity
+- food_security
+url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-05
+source_urls:
+- https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl6-2027-02-farm2fork-05.json
+status: upcoming
+status_basis: official
+published_date: '2025-12-12'
+deadline: 2027-09-23T17:00
+deadline_timezone: CET (Brussels time)
+deadline_text: Planned opening 2027-04-20; deadline 2027-09-23 (single-stage)
+funding_amount_min: 6000000
+funding_amount_max: 6000000
+currency: EUR
+funding_text: HORIZON-IA Innovation Action, lump sum; topic budget EUR 12,000,000; EU contribution per
+  project EUR 6,000,000; 2 grants expected; financial support to third parties up to EUR 60,000 each.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: 'yes'
+support_type: project_funding
+eligible_applicants: Legal entities per Horizon Europe General Annex B; multi-actor approach mandatory;
+  adequate involvement of SMEs, technology developers, farmers and consumers.
+eligible_countries: EU Member States, Horizon Europe associated countries and countries listed as eligible
+  for funding in General Annex B; other third countries may participate without EU funding unless specific
+  provisions apply.
+international_orgs_eligible: unclear
+cgiar_eligible: 'yes'
+cgiar_eligibility_notes: Bioversity International (registered in Italy) can participate as a funded beneficiary;
+  CIAT funding depends on Annex B rules for Colombia/international organisations. Scope is European ('across
+  Europe'), so the Alliance role would be agrobiodiversity/crop-diversification science via Bioversity-Italy.
+lead_applicant_requirements: 'Standard Horizon Europe: at least three independent legal entities from
+  different Member States/associated countries, at least one from a Member State.'
+geographic_restrictions: Focus on European farming systems; one of the farming approaches must be organic
+  farming.
+consortium_required: 'yes'
+consortium_details: Multi-actor consortium; must collaborate with HORIZON-CL6-2027-02-FARM2FORK-03 projects
+  and build on Agroecology partnership and Mission Soil results.
+cofunding_required: 'no'
+cofunding_details: Innovation Action lump sum (non-profit entities funded at 100%, for-profit at 70%).
+eligible_activities: Develop, test and showcase innovations and business/cooperation models for crop diversification
+  (rotations, associations), local value chains and by-product valorisation; assess sustainability, climate-mitigation
+  and biodiversity potential; farmer support and dissemination.
+required_documents: Standard HE RIA/IA application form (Part A/B), detailed lump-sum budget table.
+application_procedure: Single-stage submission via the EU Funding & Tenders Portal after opening on 20
+  Apr 2027.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Crop diversification, resilience and climate-mitigation assessment fit
+  agrobiodiversity and modelling work; EO/crop models could quantify diversification impacts, but the
+  topic is innovation/demonstration-led.
+strategic_relevance: 3
+strategic_relevance_rationale: Bioversity's agrobiodiversity mandate fits, but the European focus limits
+  LAC/Africa impact.
+technical_feasibility: 3
+technical_feasibility_rationale: Feasible as partner via Bioversity-Italy with European farm networks.
+recommendation: Consider joining a European consortium through Bioversity-Italy for diversification impact
+  assessment (yield stability, climate-risk modelling, landscape mapping).
+potential_partners: Previous diversification consortia (e.g. DIVERSify, IntercropValuES), CREA (Italy),
+  INRAE, WUR, organic-sector SMEs.
+next_action: Screen consortia via the portal partner search after the April 2027 opening; prepare a diversification-impact
+  modelling offer.
+evidence:
+  deadline_quote: 'deadlineDates: 2027-09-23; plannedOpeningDate: 2027-04-20; submissionProcedure: single-stage
+    (portal data)'
+  eligibility_quote: Eligible Countries described in Annex B of the Work Programme General Annexes ...
+    the proposals must apply the multi-actor approach.
+  status_quote: 'Portal status: Forthcoming'
+  staff_costs_quote: Eligible costs will take the form of a lump sum ... (Horizon Europe lump sums are
+    calculated from all eligible cost categories including personnel).
+unverified_fields:
+- duration
+- CIAT (Colombia) funding eligibility under Annex B
+verification_notes: Topic is in WP 2026-2027 (portal publication date 2025-12-12) but not yet in the dashboard.
+  Loaded official topicDetails JSON and SEDIA API metadata on 2026-12-02.
+last_verified: '2026-12-02'
+verification_source: import:eu_multilateral_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:eu_multilateral_2026-12-02.json

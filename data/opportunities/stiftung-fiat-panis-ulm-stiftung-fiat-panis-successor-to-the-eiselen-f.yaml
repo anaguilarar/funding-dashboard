@@ -1,0 +1,85 @@
+id: stiftung-fiat-panis-ulm-stiftung-fiat-panis-successor-to-the-eiselen-f
+title: 'Stiftung fiat panis (successor to the Eiselen Foundation) - food-security research projects: informal
+  rolling applications'
+funder: Stiftung fiat panis (Ulm)
+funder_type: foundation
+program: Forschungsprojekte (research projects)
+opportunity_type: research_award
+themes:
+- food_security
+- smallholders
+- climate_smart_ag
+url: http://www.stiftung-fiat-panis.de/de/forschung/anfrage-und-antraege
+source_urls:
+- http://www.stiftung-fiat-panis.de/de/forschung/forschungsprojekte
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: No fixed deadline; 'Wir brauchen mindestens einen Monat zum Prüfen Ihrer Unterlagen.'
+funding_amount_min: null
+funding_amount_max: null
+currency: EUR
+funding_text: Not specified on official page (a 2022 special call offered EUR 25,000-50,000 per project
+  - historical only).
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: Not specified
+support_type: project_funding
+eligible_applicants: '''Anträge für Forschungsprojekte können von Professoren, Institutionsleitern, Doktorandenbetreuern
+  u. ä. gestellt werden''; applicant should hold a doctorate. Not funded: study in Germany, individual
+  doctoral/postdoctoral scholarships, grants to private individuals.'
+eligible_countries: Not specified (no country restriction stated; past special calls restricted to German
+  institutions).
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: No explicit German-institution requirement on the current page, but recent special
+  calls (2022, 2026) were for German institutions; safest route is a German partner (Univ. Hohenheim,
+  ZEF Bonn) applying with the Alliance as field partner.
+lead_applicant_requirements: PhD holder in a supervisory/leadership role (professor, institute head, doctoral
+  supervisor).
+geographic_restrictions: Not specified
+consortium_required: 'no'
+consortium_details: Not specified
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: Innovative research projects in food security; projects not yet carried out. Master's
+  scholarships mostly for research stays in developing countries.
+required_documents: Informal 2-page sketch (title, summary, methods, relevance for food security, cost
+  and time plan, supervisor's name); researcher CV; supervisor's report (Gutachten).
+application_procedure: Informal submission; reviewed by a three-member research committee (Forschungsbeirat).
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Food-security research broadly; crop modelling/EO for smallholder food
+  security fits.
+strategic_relevance: 2
+strategic_relevance_rationale: Small grants, mostly student/field research; useful to co-fund MSc/PhD
+  students working with the Alliance rather than staff.
+technical_feasibility: 4
+technical_feasibility_rationale: Low-effort 2-page sketch.
+recommendation: Low priority; use to co-fund a German MSc/PhD student's field research with the Alliance
+  (e.g., with Univ. Hohenheim). Not a staff-salary source.
+potential_partners: Univ. Hohenheim (Hans-Ruthenberg-Institut), ZEF Bonn.
+next_action: Email the foundation to confirm whether non-German institutions can apply and the typical
+  budget ceiling.
+evidence:
+  deadline_quote: Wir brauchen mindestens einen Monat zum Prüfen Ihrer Unterlagen.
+  eligibility_quote: Anträge für Forschungsprojekte können von Professoren, lnstitutionsleitern, Doktorandenbetreuern
+    u. ä. gestellt werden.
+  status_quote: Das Antragsverfahren ist formlos
+  staff_costs_quote: Not specified
+unverified_fields:
+- funding_amount_max
+- covers_staff_costs
+- eligible_countries
+- duration
+verification_notes: Loaded stiftung-fiat-panis.de research pages (German) on 2026-12-02; English page
+  returned 404. Lead via Kindora.
+last_verified: '2026-12-02'
+verification_source: import:philanthropy_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:philanthropy_new_donors_2026-12-02.json

@@ -1,0 +1,120 @@
+id: deutsche-forschungsgemeinschaft-dfg-german-research-foundation-dfg-res
+title: DFG Research Grants - 'Cooperation with Developing Countries' (German PI applies; DFG funds partner-side
+  staff in the developing country; rolling)
+funder: Deutsche Forschungsgemeinschaft (DFG, German Research Foundation)
+funder_type: national_agency
+program: Cooperation with Developing Countries (within the DFG Research Grants Programme)
+opportunity_type: grant
+themes:
+- climate_adaptation
+- climate_smart_ag
+- remote_sensing
+- ai_ml
+- crop_modeling
+- food_security
+- smallholders
+- capacity_building
+url: https://www.dfg.de/en/research-funding/funding-opportunities/programmes/international-cooperation/developing-countries
+source_urls:
+- https://www.dfg.de/resource/blob/168334/cee872105e5d2776aa7984fd6d43feed/54-013-en-data.pdf
+- https://www.dfg.de/resource/blob/401984/developing-countries-list.pdf
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: Proposals may be submitted at any time.
+funding_amount_min: null
+funding_amount_max: null
+currency: EUR
+funding_text: Funding for personnel, scientific instrumentation and apparatus, consumables, travel (and
+  other costs) for both the partner institute in Germany and the cooperation partner/institute in the
+  developing country. Instrumentation for the international partner generally up to EUR 10,000 per item
+  (exceptionally up to EUR 50,000). No programme-level ceiling stated.
+duration: Not specified on the programme page (standard DFG research grant rules apply)
+duration_months_max: null
+covers_staff_costs: 'yes'
+support_type: project_funding
+eligible_applicants: Applicant must be a researcher based at a German research institution meeting DFG
+  eligibility (normally PhD). International partners are entered as 'other participating individuals'
+  (cooperation partner) and receive funds via the German grantee.
+eligible_countries: 'Partner side: countries on the DFG ''List of Developing Countries and Areas'' (as
+  of July 2026). Kenya, Ethiopia, Tanzania, Uganda, Honduras, Guatemala, Peru and other countries have
+  no asterisk. Colombia, Brazil, Mexico, Argentina, India, Viet Nam, Thailand and Costa Rica are marked
+  with an asterisk: DFG funds the partner side there only if the local partner organisation cannot co-finance
+  it because of budget constraints, and a statement saying so is required.'
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: CIAT/Alliance cannot be the applicant. It can join as the developing-country
+  cooperation partner and receive staff, consumables, travel and equipment funds that the German PI passes
+  on. The partner institution 'must conduct independent basic research'; publicly funded institutions
+  with no publication restrictions generally qualify. As an international, non-commercial research organisation
+  that publishes openly, CIAT probably qualifies, but the rules do not mention international organisations.
+  Confirm with the DFG International Affairs Division beforehand, as the DFG itself recommends. The best
+  fit is Alliance staff in non-asterisk countries (e.g., the Kenya/Nairobi hub, Honduras, Guatemala, Peru).
+  For Colombia, a statement is needed that MinCiencias co-funding is unavailable.
+lead_applicant_requirements: Researcher in Germany who has completed academic training (usually a doctorate)
+  at a German research institution. Researchers at non-university institutions may need to meet the DFG
+  duty-to-cooperate rules.
+geographic_restrictions: Partner must be in a country on the DFG developing-countries list; extra conditions
+  apply to asterisked countries (incl. Colombia). Commercial institutions abroad are not eligible.
+consortium_required: 'yes'
+consortium_details: 'Bilateral: at least one Germany-based applicant plus a cooperation partner in a developing
+  country. The partner''s contribution must be essential to the project.'
+cofunding_required: Not specified
+cofunding_details: For asterisked countries (e.g., Colombia), the DFG funds the partner side only if the
+  national partner organisation cannot. The German PI must explain why the partner cannot get local funding.
+eligible_activities: Basic research of high scientific standard, carried out jointly and on equal terms,
+  that also builds research capacity in the developing country.
+required_documents: DFG research grant proposal via elan (forms 54.01 and 54.013), selecting the supplemental
+  classification 'Cooperation with Developing Countries'; CVs (form 53.200) for German and international
+  project leaders; separate budget for partner-side funds; for asterisked countries, a statement that
+  local funding is unavailable.
+application_procedure: Contact the DFG International Affairs Division first. The German PI submits via
+  elan at any time. The DFG reviews the proposal under its standard criteria and pays the German grantee,
+  who transfers the partner-side funds.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 4
+scientific_alignment_rationale: Open to all disciplines, so a basic-research framing of crop phenotyping,
+  remote-sensing phenology, process-based crop modelling or ML for climate impacts fits directly. It must
+  be framed as basic rather than applied research.
+strategic_relevance: 4
+strategic_relevance_rationale: Multi-year, staff-funding route with a top national research funder, open
+  year-round. Builds German university partnerships for Alliance hubs in Africa and Central America.
+technical_feasibility: 4
+technical_feasibility_rationale: The team has the skills; the main constraint is finding a German PI (e.g.,
+  Bonn, Hohenheim, Göttingen, ZALF/Leibniz with a university partner) and passing DFG peer review.
+recommendation: Pursue as a rolling route to fund postdocs or research assistants at Alliance hubs with
+  a German academic partner. Prefer non-asterisk partner countries (Kenya, Honduras, Guatemala, Peru),
+  or document that Colombian co-funding is unavailable.
+potential_partners: Univ. Bonn (ZEF, INRES remote sensing), Univ. Hohenheim (tropical agriculture), Univ.
+  Göttingen, KIT (IMK-IFU, crop/climate modelling), TU Munich (EO), Univ. Würzburg (EORC) - not confirmed
+next_action: Identify a German PI and email the DFG International Affairs Division (programme contact
+  on the page) to confirm whether CIAT/Alliance qualifies as a partner institution and to check the Colombia
+  asterisk condition.
+evidence:
+  deadline_quote: Proposals may be submitted at any time.
+  eligibility_quote: The research institution of the international project leader in the developing country
+    must conduct independent basic research. ... Commercial institutions abroad are not eligible for DFG
+    funding.
+  status_quote: If the proposal is successful, funding is only awarded to the researcher working in Germany.
+    The project leader in Germany then transfers the funds allocated for the project components in the
+    developing country to the international project leaders.
+  staff_costs_quote: Funding for staff employed by the cooperation partners in the developing country
+    may be requested on the basis of customary local rates.
+unverified_fields:
+- duration_months_max
+- funding_amount_max
+- international_orgs_eligible (CGIAR status as partner institution not explicitly addressed)
+verification_notes: 'Loaded on 2026-12-02: the DFG programme page; DFG form 54.013 (09/24, Supplementary
+  Instructions), read through pdftotext; and the DFG developing-countries list (as of July 2026, PDF created
+  9 Sep 2026), which confirms Colombia is marked with an asterisk. The modules excluded for the partner
+  side are Temporary Positions for PIs, Replacements, Temporary Substitutes for Clinicians, Equity allowance
+  and Mercator Fellows.'
+last_verified: '2026-12-02'
+verification_source: import:government_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:government_new_donors_2026-12-02.json

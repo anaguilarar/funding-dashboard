@@ -1,0 +1,104 @@
+id: european-partnership-futurefoods-co-funded-by-the-european-union-rea-w
+title: 'FutureFoodS Call 3 (2026) - GETS: Getting Everyone Together for Sustainable food systems: empowered
+  consumers, innovative sustainable products and trusted value chains'
+funder: European Partnership FutureFoodS (co-funded by the European Union / REA, with national funding
+  organisations incl. Italy MASAF)
+funder_type: research_partnership
+program: Horizon Europe co-funded European Partnership for a sustainable Future of Food Systems (FutureFoodS)
+  - Third Joint Transnational Co-funded Call
+opportunity_type: consortium_call
+themes:
+- food_security
+- digital_agriculture
+- climate_smart_ag
+- smallholders
+url: https://www.futurefoodspartnership.eu/news/announcement-third-call
+source_urls:
+- https://futurefoods.ptj.de/call3-pp
+- https://ufukavrupa.org.tr/sites/default/files/users/user20732/FutureFoodS_Call3%20Announcement.pdf
+- https://anr.fr/en/call-for-proposals-details/call/gets-getting-everyone-together-for-sustainable-food-systems-empowered-consumers-innovative-susta/
+status: open
+status_basis: official
+published_date: '2026-11-03'
+deadline: 2027-01-13T13:00
+deadline_timezone: CET
+deadline_text: 'Deadline for pre-proposals: 13 January 2027, 13:00:00 CET; Deadline for full-proposals:
+  30 June 2027, 13:00:00 CEST'
+funding_amount_min: null
+funding_amount_max: null
+currency: EUR
+funding_text: 'A total of approx. 39 million EUR have been provisionally allocated for this Joint Transnational
+  Call by the participating FOs combined with the contribution from the European Union. No set maximum
+  overall project budget; per-partner caps set by each funder (e.g. Italy MASAF: 700,000 EUR national
+  contribution, maximum 300,000 EUR per project).'
+duration: Maximum 36 months
+duration_months_max: 36
+covers_staff_costs: Not specified
+support_type: project_funding
+eligible_applicants: Universities, research organisations, companies and other entities eligible under
+  the national/regional regulations (Annex I) of the participating funding organisations; self-funded
+  'associated partners' allowed.
+eligible_countries: 'Partners requesting funding must be from countries/regions with a participating funder
+  (Table 4): AT, BE, BG, DK, EE, FI, FR, IE, IT (MASAF; Prov. Bolzano), LT, NO, PL, PT, RO, SK, ES, SE,
+  NL and others; associated countries represented: Iceland, Norway, Turkiye. Other countries only as self-funded
+  associated partners.'
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: 'Bioversity International (legal entity in Italy) could request funding from
+  MASAF only if MASAF''s Annex I national rules accept it (not verified). CIAT/Alliance offices outside
+  Europe can join as self-funded associated partners: ''Self-funded partners will not be subject to national/regional
+  eligibility assessments ... and cannot be coordinators.'''
+lead_applicant_requirements: Coordinator 'must be from an organisation eligible and applying for funding
+  from a FO of this call'.
+geographic_restrictions: Funding only via participating EU/associated-country funders; partners from a
+  single country may not exceed 60% of person-months.
+consortium_required: 'yes'
+consortium_details: At least three partners from at least three different Member States or Associated
+  Countries participating in the call and eligible to request funding; recommended 4-8 partners.
+cofunding_required: Not specified
+cofunding_details: Depends on national funder rules (Annex I).
+eligible_activities: 'Topic 1: Trusted and transparent sustainable food value chains (certification, traceability,
+  labelling incl. digital tools such as AI-driven analytics and digital tracking); Topic 2: Consumer agency
+  and enabling food environments; Topic 3: Innovative processing for sustainable, safe and nutritious
+  food products.'
+required_documents: Pre-proposal (Annex C template) via https://futurefoods.ptj.de; full proposal (Annex
+  D), letters of commitment for associated partners (Annex E), data management plan, dissemination plan;
+  some funders require parallel national submission.
+application_procedure: 'Two-stage: mandatory pre-proposal by 13 Jan 2027; full proposal by invitation
+  by 30 Jun 2027; projects start Nov 2027 - Mar 2028.'
+eligibility_assessment: potentially_eligible
+scientific_alignment: 2
+scientific_alignment_rationale: Post-harvest/value-chain focus; geospatial traceability (e.g. deforestation-free
+  or origin verification) could fit Topic 1, but crop modelling/EO are not core.
+strategic_relevance: 3
+strategic_relevance_rationale: Food systems and value chains align with Alliance food-environment and
+  value-chain work; Europe-centred funding limits LAC/Africa reach.
+technical_feasibility: 3
+technical_feasibility_rationale: Alliance could contribute geospatial traceability/sustainability metrics
+  as associated partner or via Bioversity-Italy.
+recommendation: Pursue only as a partner in a European-led consortium on Topic 1 traceability where geospatial
+  verification adds value; first confirm whether MASAF funds Bioversity International.
+potential_partners: Italian (CREA, Univ. Bologna), Spanish (CSIC) and Dutch (WUR) food-system groups.
+next_action: Check Annex I MASAF eligibility (NCP list in Annex B) and approach European coordinators
+  via the partnering tool (https://futurefoods.ptj.de/call3/partnering) before 13 Jan 2027.
+evidence:
+  deadline_quote: 'Deadline for pre-proposals: 13 January 2027, 13:00:00 CET'
+  eligibility_quote: 'Self-funding/ associated partners: partners can join project consortia with their
+    own resources and/ or can bring their own funding (e.g. in the case eligibility to receive funding
+    is not met or due to other reasons).'
+  status_quote: 'Call launch: 03 November 2026 ... Submission platform: https://futurefoods.ptj.de'
+  staff_costs_quote: Not stated in the call announcement; eligible costs follow each FO's national regulations
+    (Annex I).
+unverified_fields:
+- covers_staff_costs
+- MASAF eligibility of Bioversity International
+- international_orgs_eligible
+verification_notes: Loaded the FutureFoodS official news page (announcement-third-call) and extracted
+  text from the Call 3 announcement PDF Version 3 (12.11.2026) on 2026-12-02. Not in existing records.
+last_verified: '2026-12-02'
+verification_source: import:eu_multilateral_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:eu_multilateral_2026-12-02.json

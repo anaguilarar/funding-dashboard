@@ -1,0 +1,88 @@
+id: alfred-p-sloan-foundation-alfred-p-sloan-foundation-exploratory-grantm
+title: 'Alfred P. Sloan Foundation - Exploratory Grantmaking in Technology (''AI in Science''): rolling
+  letters of inquiry'
+funder: Alfred P. Sloan Foundation
+funder_type: foundation
+program: Technology program - Exploratory Grantmaking in Technology
+opportunity_type: grant
+themes:
+- ai_ml
+- open_source_software
+- remote_sensing
+url: https://sloan.org/programs/digital-technology/exploratory-grantmaking-in-technology
+source_urls:
+- https://sloan.org/grants/apply
+- https://sloan.org/programs/digital-technology/open-source-in-science
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: '''The Alfred P. Sloan Foundation makes grants year-round''; LOI responses can take ''up
+  to 8 weeks''; ''major grants (>$250K) are approved only quarterly.'''
+funding_amount_min: null
+funding_amount_max: null
+currency: USD
+funding_text: No range stated; six recent grants listed on the programme page range from USD 30,000 to
+  USD 580,000.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: Not specified
+support_type: project_funding
+eligible_applicants: Not specified
+eligible_countries: Not specified
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: Eligibility of non-US organizations not stated on official pages; Sloan is largely
+  US-focused. Most realistic as partner to a US university proposal on ML/foundation-model reproducibility
+  in Earth-observation science.
+lead_applicant_requirements: Not specified
+geographic_restrictions: Not specified
+consortium_required: 'no'
+consortium_details: Not specified
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: '''AI in Science'': reproducibility and transparency of machine-learning-enabled
+  science; foundation models versus traditional ML for discovery; ''Automation in Science'' (robotics,
+  lab/field work). Workshops, landscape analyses, prototyping, protocols and standards, proof-of-concept.
+  (Open Source in Science sub-programme does not fund individual open-source projects.)'
+required_documents: Two-page letter of inquiry by email.
+application_procedure: Email a letter of inquiry (up to two pages) to the programme; invited full proposal
+  follows.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Geospatial foundation models vs traditional ML for crop/land mapping and
+  reproducibility of EO-ML science fits the 'AI in Science' framing, but the programme is about science-of-AI-in-science,
+  not agriculture.
+strategic_relevance: 2
+strategic_relevance_rationale: New funder, but US-centric and not focused on Global South agriculture;
+  exploratory one-off grants.
+technical_feasibility: 4
+technical_feasibility_rationale: Researcher has direct expertise in EO deep learning and could lead a
+  benchmarking/reproducibility study.
+recommendation: Only pursue via a joint LOI with a US university partner on reproducibility/benchmarking
+  of geospatial foundation models for agriculture; low priority.
+potential_partners: Not specified
+next_action: Ask Sloan programme staff by email whether non-US international organizations are eligible;
+  scope a 2-page LOI with a US academic partner.
+evidence:
+  deadline_quote: The Alfred P. Sloan Foundation makes grants year-round
+  eligibility_quote: Not all programs accept unsolicited inquiries. (Non-US eligibility not stated.)
+  status_quote: Interested grantseekers should email a letter of inquiry.
+  staff_costs_quote: Not specified
+unverified_fields:
+- eligible_countries
+- international_orgs_eligible
+- covers_staff_costs
+- funding_amount_max
+- duration
+verification_notes: 'Loaded sloan.org/grants/apply and programme pages on 2026-12-02. The Nov 2026 bundle
+  rejection of Sloan (''no open calls'') is superseded for this programme: it invites LOIs, though fit
+  and international eligibility are uncertain.'
+last_verified: '2026-12-02'
+verification_source: import:philanthropy_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:philanthropy_new_donors_2026-12-02.json

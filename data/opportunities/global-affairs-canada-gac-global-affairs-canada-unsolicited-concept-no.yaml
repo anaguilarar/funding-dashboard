@@ -1,0 +1,109 @@
+id: global-affairs-canada-gac-global-affairs-canada-unsolicited-concept-no
+title: Global Affairs Canada - unsolicited concept notes for international assistance projects (ongoing,
+  two-step)
+funder: Global Affairs Canada (GAC)
+funder_type: bilateral
+program: Unsolicited proposals (Partners@International portal)
+opportunity_type: grant
+themes:
+- climate_adaptation
+- climate_smart_ag
+- food_security
+- smallholders
+- digital_agriculture
+- capacity_building
+url: https://www.international.gc.ca/world-monde/funding-financement/apply_funding-demande_financement.aspx?lang=eng
+source_urls:
+- https://www.international.gc.ca/world-monde/funding-financement/open_calls-appels_ouverts.aspx?lang=eng
+- https://www.international.gc.ca/world-monde/funding-financement/unsolicited_proposals_guidance-propositions_non_sollicitees_guide.aspx?lang=eng
+- https://www.international.gc.ca/world-monde/funding-financement/questions_answers-questions_reponses.aspx?lang=eng
+- https://www.international.gc.ca/world-monde/funding-financement/funding_processes-processus_financement.aspx?lang=eng
+status: rolling
+status_basis: official
+published_date: '2026-01-20'
+deadline: null
+deadline_timezone: Not specified
+deadline_text: 'Apply for funding through an unsolicited proposal - Accepted on an ongoing basis - Deadline:
+  N/A (funding opportunities page, modified 2026-11-23)'
+funding_amount_min: null
+funding_amount_max: null
+currency: CAD
+funding_text: There are no minimum or maximum funding limits for an unsolicited concept note. Your organization
+  or other sources must contribute a minimum 5% of eligible project costs.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: 'yes'
+support_type: project_funding
+eligible_applicants: Legal entities. The funding opportunities table lists 'Non-governmental or private
+  sector organizations'. The FAQ says 'Any organization can submit an unsolicited proposal for funding,
+  so long as they meet the posted eligibility requirements' and that overhead rates for non-Canadian organizations
+  are negotiated case by case. Multilateral organizations use a separate Department-Initiated (Global
+  Partners) process.
+eligible_countries: Projects must target ODA-eligible countries and sectors where GAC works.
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: Non-Canadian organisations can clearly apply, since the FAQ covers their overhead
+  rates. Whether an international organisation like CIAT/Bioversity counts as a 'non-governmental organization'
+  under the posted eligibility, or is routed to the Global Partners process for multilaterals, is unclear.
+  The safest routes are to ask GAC through the portal before submitting, or to submit with or through
+  a Canadian/NGO partner, with CIAT as implementing partner. GAC already funds CGIAR, so check internally
+  with Alliance partnerships/CGIAR System Office to avoid duplicating existing GAC channels.
+lead_applicant_requirements: Legal entity; Canadian organizations need a CRA business number; financial
+  soundness and track record; registration in Partners@International.
+geographic_restrictions: ODA-eligible countries only.
+consortium_required: optional
+consortium_details: Partnering with Canadian or local organisations is optional, not required.
+cofunding_required: 'yes'
+cofunding_details: A minimum of 5% of eligible project costs, from the organisation or other sources,
+  under GAC's cost-sharing policy. A higher cost share can earn preference.
+eligible_activities: International development/assistance projects in line with GAC priorities. Research
+  is not explicitly mentioned. Projects must deliver development results, so frame as applied climate-adaptation/agri-food
+  delivery with a research and evidence component.
+required_documents: Concept note (template in the Partners@International portal); full proposal only if
+  invited.
+application_procedure: Register in the Partners@International portal and submit a concept note. GAC aims
+  to respond within two months; if interested, it invites a full proposal. Do not resubmit the same idea
+  within two years.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 2
+scientific_alignment_rationale: Development-delivery instrument, not a research grant. EO/AI advisories
+  and crop modelling would sit inside an adaptation/food-security delivery project.
+strategic_relevance: 4
+strategic_relevance_rationale: Large, multi-year bilateral money with no ceiling, open all year, covering
+  ODA countries in LAC, Africa and Asia. Fits Alliance climate-adaptation and food-systems delivery with
+  national partners.
+technical_feasibility: 3
+technical_feasibility_rationale: Needs a strong development-results framing, a gender-equality design
+  and a 5% cost share. CIAT has the delivery capacity.
+recommendation: Worth a concept note only for a sizeable climate-adaptation/food-security delivery project
+  that has research-backed digital advisory components. First clarify CIAT's eligibility pathway with
+  GAC and with CGIAR/Alliance partnerships.
+potential_partners: Canadian universities/NGOs and national partners in target countries (not confirmed)
+next_action: Ask Alliance partnerships whether GAC relations are handled centrally. If not, register on
+  Partners@International and ask GAC whether an international research organisation should use the unsolicited
+  or the Global Partners route.
+evidence:
+  deadline_quote: 'Apply for funding through an unsolicited proposal ... Accepted on an ongoing basis
+    ... Deadline: N/A'
+  eligibility_quote: 'Any organization can submit an unsolicited proposal for funding, so long as they
+    meet the posted eligibility requirements. / Eligible organizations: Non-governmental or private sector
+    organizations'
+  status_quote: You should receive a response within two months of submitting your application. (Process
+    updated in January 2026)
+  staff_costs_quote: Yes. However, it must be a direct project cost, not an indirect cost. (FAQ, on charging
+    a project lead's salary)
+unverified_fields:
+- cgiar_eligible
+- duration
+- whether research-focused projects are considered
+verification_notes: 'Loaded on 2026-12-02: the GAC funding opportunities page (modified 2026-11-23), the
+  apply-for-funding page (modified 2026-01-20), the unsolicited concept note guidance (modified 2024-09-20),
+  the FAQ (modified 2026-01-20) and the funding processes page (modified 2026-01-20). The pages are inconsistent
+  on eligible organisation types: the table says NGO/private sector, the FAQ says any organization.'
+last_verified: '2026-12-02'
+verification_source: import:government_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:government_new_donors_2026-12-02.json

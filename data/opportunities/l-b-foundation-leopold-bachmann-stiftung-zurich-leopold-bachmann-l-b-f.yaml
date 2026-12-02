@@ -1,0 +1,101 @@
+id: l-b-foundation-leopold-bachmann-stiftung-zurich-leopold-bachmann-l-b-f
+title: 'Leopold Bachmann (L.B.) Foundation - Agroecology International: rolling funding applications (India,
+  Cambodia, Malawi, Zambia, Zimbabwe, Bolivia, Ecuador, Peru)'
+funder: L.B. Foundation (Leopold Bachmann Stiftung), Zurich
+funder_type: foundation
+program: Agroecology International
+opportunity_type: grant
+themes:
+- climate_smart_ag
+- multifunctional_landscapes
+- smallholders
+- food_security
+- biodiversity
+url: https://lb-foundation.ch/en/funding/submit-a-funding-application
+source_urls:
+- https://lb-foundation.ch/en/focus/agroecology-international
+- https://lb-foundation.ch/en/funding/funding-criteria
+- https://lb-foundation.ch/en/funding/funding-guidelines
+- https://lb-foundation.ch/en/funding/application-process
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: No deadline stated; three-phase online process (project outline -> full proposal -> funding
+  agreement) via the application portal.
+funding_amount_min: null
+funding_amount_max: null
+currency: CHF
+funding_text: Foundation 'covers a maximum of 60% of the total project budget'; no fixed amount stated
+  on official pages.
+duration: Up to 3 years for new partnerships in Agroecology International (2 years for other areas).
+duration_months_max: 36
+covers_staff_costs: 'yes'
+support_type: project_funding
+eligible_applicants: Organizations (not individuals) that are legally recognized, well established (operating
+  at least three years), well rooted locally, with stable structures, transparent and measuring impact.
+eligible_countries: 'Asia: India, Cambodia; Africa: Malawi, Zambia, Zimbabwe; South America: Bolivia,
+  Ecuador, Peru. Colombia and Venezuela closed to new projects.'
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: Foundation prioritises 'locally rooted organizations'; best route is a local
+  implementing partner (farmer organisation/NGO in Peru, Ecuador, Bolivia, India or Malawi/Zambia/Zimbabwe)
+  leading, with the Alliance providing applied research, EO-based monitoring and knowledge exchange. Colombia
+  closed to new projects.
+lead_applicant_requirements: Legally recognized organization operating >=3 years, locally rooted; project
+  must not have been running more than 6 months at application.
+geographic_restrictions: Only the focus countries listed above.
+consortium_required: optional
+consortium_details: Applicant may differ from implementing organization (rules apply for new implementers).
+cofunding_required: 'yes'
+cofunding_details: Foundation covers max 60% of total project budget; remainder from other sources.
+eligible_activities: Agroecological and agroforestry practices integrating indigenous knowledge; market
+  access and inclusive territorial market systems; knowledge exchange; 'applied research, knowledge transfer,
+  and shared learning processes'. Excludes individuals, one-off measures, budget deficits/ongoing operational
+  costs, emergency relief, pure infrastructure.
+required_documents: Project outline (phase 1), detailed project documentation (phase 2), funding-agreement
+  information (phase 3) via portal.
+application_procedure: Register on application.lb-foundation.ch; submit outline; if invited, full proposal;
+  then funding agreement.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 2
+scientific_alignment_rationale: Agroecology/agroforestry implementation with applied research; EO/AI and
+  modelling would be a supporting monitoring component, not the core.
+strategic_relevance: 3
+strategic_relevance_rationale: Multi-year (3-yr) funding with salaries eligible in Andean, South Asian
+  and Southern African countries where the Alliance works; partner-led model fits the Alliance agroecology/landscape
+  portfolio.
+technical_feasibility: 3
+technical_feasibility_rationale: Feasible with a local partner; Alliance contributes landscape monitoring
+  and impact measurement.
+recommendation: Worth a partner-led outline (e.g., Peru/Ecuador Andean agroecology or Malawi/Zambia agroforestry)
+  where the Alliance adds EO-based monitoring and impact measurement; not a fit for the Alliance as sole
+  lead.
+potential_partners: Local farmer organisations/NGOs in Peru, Ecuador, Bolivia, Malawi, Zambia; Swissaid
+  (existing L.B. partner).
+next_action: Email info@lb-foundation.ch to ask whether an international research organization can apply
+  or act as implementing partner, typical grant size, and whether research components are fundable; identify
+  a local partner.
+evidence:
+  deadline_quote: (No deadline on official pages) 'Please submit your project outline via the application
+    portal.'
+  eligibility_quote: legally recognized and well established (operating for at least three years) ...
+    well rooted locally
+  status_quote: 'South America: Bolivia, Ecuador, Peru, Colombia and Venezuela (both closed to new projects)'
+  staff_costs_quote: Funded salaries must be based on local conditions, job requirements and the respective
+    employees' qualifications.
+unverified_fields:
+- funding_amount_max
+- international_orgs_eligible
+- deadline
+verification_notes: Loaded lb-foundation.ch pages (home, agroecology-international, funding-criteria,
+  funding-guidelines, application-process, submit-a-funding-application) on 2026-12-02. Lead found via
+  Kindora; Kindora's 'up to USD 125,000' figure NOT confirmed on official pages and not used.
+last_verified: '2026-12-02'
+verification_source: import:philanthropy_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:philanthropy_new_donors_2026-12-02.json

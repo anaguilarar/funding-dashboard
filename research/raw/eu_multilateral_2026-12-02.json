@@ -1,0 +1,385 @@
+{
+  "group": "eu_multilateral",
+  "searched_on": "2026-12-02",
+  "opportunities": [
+    {
+      "title": "FutureFoodS Call 3 (2026) - GETS: Getting Everyone Together for Sustainable food systems: empowered consumers, innovative sustainable products and trusted value chains",
+      "funder": "European Partnership FutureFoodS (co-funded by the European Union / REA, with national funding organisations incl. Italy MASAF)",
+      "funder_type": "research_partnership",
+      "program": "Horizon Europe co-funded European Partnership for a sustainable Future of Food Systems (FutureFoodS) - Third Joint Transnational Co-funded Call",
+      "opportunity_type": "consortium_call",
+      "themes": [
+        "food_security",
+        "digital_agriculture",
+        "climate_smart_ag",
+        "smallholders"
+      ],
+      "url": "https://www.futurefoodspartnership.eu/news/announcement-third-call",
+      "source_urls": [
+        "https://futurefoods.ptj.de/call3-pp",
+        "https://ufukavrupa.org.tr/sites/default/files/users/user20732/FutureFoodS_Call3%20Announcement.pdf",
+        "https://anr.fr/en/call-for-proposals-details/call/gets-getting-everyone-together-for-sustainable-food-systems-empowered-consumers-innovative-susta/"
+      ],
+      "status": "open",
+      "status_basis": "official",
+      "published_date": "2026-11-03",
+      "deadline": "2027-01-13T13:00",
+      "deadline_timezone": "CET",
+      "deadline_text": "Deadline for pre-proposals: 13 January 2027, 13:00:00 CET; Deadline for full-proposals: 30 June 2027, 13:00:00 CEST",
+      "funding_amount_min": null,
+      "funding_amount_max": null,
+      "currency": "EUR",
+      "funding_text": "A total of approx. 39 million EUR have been provisionally allocated for this Joint Transnational Call by the participating FOs combined with the contribution from the European Union. No set maximum overall project budget; per-partner caps set by each funder (e.g. Italy MASAF: 700,000 EUR national contribution, maximum 300,000 EUR per project).",
+      "duration": "Maximum 36 months",
+      "duration_months_max": 36,
+      "covers_staff_costs": "Not specified",
+      "support_type": "project_funding",
+      "eligible_applicants": "Universities, research organisations, companies and other entities eligible under the national/regional regulations (Annex I) of the participating funding organisations; self-funded 'associated partners' allowed.",
+      "eligible_countries": "Partners requesting funding must be from countries/regions with a participating funder (Table 4): AT, BE, BG, DK, EE, FI, FR, IE, IT (MASAF; Prov. Bolzano), LT, NO, PL, PT, RO, SK, ES, SE, NL and others; associated countries represented: Iceland, Norway, Turkiye. Other countries only as self-funded associated partners.",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "Bioversity International (legal entity in Italy) could request funding from MASAF only if MASAF's Annex I national rules accept it (not verified). CIAT/Alliance offices outside Europe can join as self-funded associated partners: 'Self-funded partners will not be subject to national/regional eligibility assessments ... and cannot be coordinators.'",
+      "lead_applicant_requirements": "Coordinator 'must be from an organisation eligible and applying for funding from a FO of this call'.",
+      "geographic_restrictions": "Funding only via participating EU/associated-country funders; partners from a single country may not exceed 60% of person-months.",
+      "consortium_required": "yes",
+      "consortium_details": "At least three partners from at least three different Member States or Associated Countries participating in the call and eligible to request funding; recommended 4-8 partners.",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Depends on national funder rules (Annex I).",
+      "eligible_activities": "Topic 1: Trusted and transparent sustainable food value chains (certification, traceability, labelling incl. digital tools such as AI-driven analytics and digital tracking); Topic 2: Consumer agency and enabling food environments; Topic 3: Innovative processing for sustainable, safe and nutritious food products.",
+      "required_documents": "Pre-proposal (Annex C template) via https://futurefoods.ptj.de; full proposal (Annex D), letters of commitment for associated partners (Annex E), data management plan, dissemination plan; some funders require parallel national submission.",
+      "application_procedure": "Two-stage: mandatory pre-proposal by 13 Jan 2027; full proposal by invitation by 30 Jun 2027; projects start Nov 2027 - Mar 2028.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 2,
+      "scientific_alignment_rationale": "Post-harvest/value-chain focus; geospatial traceability (e.g. deforestation-free or origin verification) could fit Topic 1, but crop modelling/EO are not core.",
+      "strategic_relevance": 3,
+      "strategic_relevance_rationale": "Food systems and value chains align with Alliance food-environment and value-chain work; Europe-centred funding limits LAC/Africa reach.",
+      "technical_feasibility": 3,
+      "technical_feasibility_rationale": "Alliance could contribute geospatial traceability/sustainability metrics as associated partner or via Bioversity-Italy.",
+      "recommendation": "Pursue only as a partner in a European-led consortium on Topic 1 traceability where geospatial verification adds value; first confirm whether MASAF funds Bioversity International.",
+      "potential_partners": "Italian (CREA, Univ. Bologna), Spanish (CSIC) and Dutch (WUR) food-system groups.",
+      "next_action": "Check Annex I MASAF eligibility (NCP list in Annex B) and approach European coordinators via the partnering tool (https://futurefoods.ptj.de/call3/partnering) before 13 Jan 2027.",
+      "evidence": {
+        "deadline_quote": "Deadline for pre-proposals: 13 January 2027, 13:00:00 CET",
+        "eligibility_quote": "Self-funding/ associated partners: partners can join project consortia with their own resources and/ or can bring their own funding (e.g. in the case eligibility to receive funding is not met or due to other reasons).",
+        "status_quote": "Call launch: 03 November 2026 ... Submission platform: https://futurefoods.ptj.de",
+        "staff_costs_quote": "Not stated in the call announcement; eligible costs follow each FO's national regulations (Annex I)."
+      },
+      "unverified_fields": [
+        "covers_staff_costs",
+        "MASAF eligibility of Bioversity International",
+        "international_orgs_eligible"
+      ],
+      "verification_notes": "Loaded the FutureFoodS official news page (announcement-third-call) and extracted text from the Call 3 announcement PDF Version 3 (12.11.2026) on 2026-12-02. Not in existing records."
+    },
+    {
+      "title": "AGROECOLOGY Partnership 4th co-funded call (AGROECOLOGY4 2027) - Accelerating systemic agroecological transitions for resilient and competitive agricultural and food systems",
+      "funder": "European Partnership on Accelerating Farming Systems Transitions - Agroecology Living Labs and Research Infrastructures (AGROECOLOGY), co-funded by the European Union",
+      "funder_type": "research_partnership",
+      "program": "Horizon Europe co-funded European Partnership AGROECOLOGY - 4th joint call",
+      "opportunity_type": "consortium_call",
+      "themes": [
+        "climate_smart_ag",
+        "multifunctional_landscapes",
+        "food_security",
+        "climate_adaptation",
+        "biodiversity"
+      ],
+      "url": "https://www.agroecologypartnership.eu/en/news/pre-announcement-of-the-agroecology-partnership-4th-co-funded-call",
+      "source_urls": [
+        "https://anr.fr/en/call-for-proposals-details/call/pre-announcement-agroecology4-2027-accelerating-systemic-agroecological-transitions-for-resilient/",
+        "https://www.uni-hohenheim.de/uploads/media/2025_12_08_AGROECOLOGY%20Call%20Announcement%20Call3_v1.1_01.pdf"
+      ],
+      "status": "upcoming",
+      "status_basis": "official",
+      "published_date": "2026-10-27",
+      "deadline": null,
+      "deadline_timezone": "Not specified",
+      "deadline_text": "Tentative: Launch December 2026; Pre-proposal submission February 2027; Full proposal submission July 2027; Selection October 2027; Start of projects early 2028",
+      "funding_amount_min": null,
+      "funding_amount_max": null,
+      "currency": "EUR",
+      "funding_text": "Indicative budget of 25M EUR; 19 participating countries and regions (preliminary list, status October 2026).",
+      "duration": "Not specified (3rd call precedent: maximum 3 years)",
+      "duration_months_max": null,
+      "covers_staff_costs": "Not specified",
+      "support_type": "project_funding",
+      "eligible_applicants": "Universities and other higher education institutions, public research institutions, profit and non-profit organisations, consumers/citizens, civil society representatives, private companies, and Living Labs with legal entity status; 'Participation is subject to specific funder regulations.'",
+      "eligible_countries": "Preliminary list (ANR page): Belgium, Estonia, Finland, France (incl. Pays de la Loire), Germany, Hungary, Ireland, Israel, Italy (Autonomous Province of Bolzano only), Lithuania, Netherlands, Norway, Portugal, Romania, Slovakia, Spain, Turkiye.",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "Italy participates only via the Province of Bolzano, so Bioversity (Rome) is unlikely to be funded; Colombia/Kenya are not funders. In the 3rd call 'Applicants, not requesting funding from any Funder are defined as Associated Partner and are welcome to participate in consortia' - the Alliance could join self-funded if the 4th call keeps this rule (not yet confirmed).",
+      "lead_applicant_requirements": "Not specified for 4th call (3rd call: coordinator must be a partner requesting funding; associated partners cannot coordinate).",
+      "geographic_restrictions": "Funding only through participating national/regional funders.",
+      "consortium_required": "yes",
+      "consortium_details": "At least three eligible partners requesting funding from at least three different countries contributing funds to the call.",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Per national funder rules.",
+      "eligible_activities": "Topic 1 'Systemic redesign pathways for agroecological transition' (designing, testing and implementing agroecological innovations across farming systems); Topic 2 'Agroecology for resilience, food security and enabling transition frameworks'.",
+      "required_documents": "Not specified (call documents to be published at launch).",
+      "application_procedure": "Two-stage (pre-proposal Feb 2027, full proposal Jul 2027); call secretariat at FZ Juelich (ptj-agroecology-call-office@fz-juelich.de).",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 3,
+      "scientific_alignment_rationale": "Agroecology, resilience and food security at farm and landscape level; EO/modelling could support assessment of agroecological transitions but are not the core.",
+      "strategic_relevance": 4,
+      "strategic_relevance_rationale": "Agroecology is a flagship Alliance/CGIAR theme; links with European living labs and research infrastructures.",
+      "technical_feasibility": 3,
+      "technical_feasibility_rationale": "Feasible as self-funded associated partner contributing landscape monitoring and modelling; no direct funding route identified.",
+      "recommendation": "Monitor the December 2026 launch; worthwhile only as associated partner with French/Dutch/Spanish leads unless the final call adds an eligible funder for Bioversity/CIAT.",
+      "potential_partners": "INRAE/CIRAD (France), WUR (Netherlands), CSIC (Spain), Agroecology TPP partners.",
+      "next_action": "Download the official call text at launch (Dec 2026) and check associated-partner and third-country rules; French NCP aap-agroecology@anr.fr.",
+      "evidence": {
+        "deadline_quote": "Launch: December 2026; Pre-proposal submission: February 2027; Full proposal submission: July 2027",
+        "eligibility_quote": "Consortia must include at least three eligible partners requesting funding from at least three different countries contributing funds to the call. Participation is subject to specific funder regulations.",
+        "status_quote": "Pre-announcement of the Agroecology Partnership 4th co-funded call (27/10/2026) - indicative budget of 25M EUR",
+        "staff_costs_quote": "Not stated in the pre-announcement."
+      },
+      "unverified_fields": [
+        "deadline (exact date)",
+        "duration_months_max",
+        "covers_staff_costs",
+        "associated-partner rules for 4th call",
+        "international_orgs_eligible"
+      ],
+      "verification_notes": "Loaded the official AGROECOLOGY partnership pre-announcement page and the ANR pre-announcement page on 2026-12-02; 3rd-call announcement PDF used only as precedent on associated partners. Not in existing records."
+    },
+    {
+      "title": "Capacity Building in Higher Education 2027: Latin America (Region 10) - ERASMUS-EDU-2027-CBHE-REGION-10",
+      "funder": "European Commission (EACEA) - Erasmus+",
+      "funder_type": "multilateral",
+      "program": "Erasmus+ Key Action 2 - Capacity Building in Higher Education (CBHE), call ERASMUS-EDU-2027-CBHE",
+      "opportunity_type": "consortium_call",
+      "themes": [
+        "capacity_building",
+        "remote_sensing",
+        "climate_adaptation",
+        "digital_agriculture",
+        "biodiversity"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
+      "source_urls": [
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education"
+      ],
+      "status": "upcoming",
+      "status_basis": "official",
+      "published_date": "2026-11-26",
+      "deadline": "2027-02-09T17:00",
+      "deadline_timezone": "CET (Brussels time)",
+      "deadline_text": "Publication of the call on EU Funding & Tenders Portal: 26 November 2026. Deadline for submitting applications: 9 February 2027 17:00 (Brussels Time)",
+      "funding_amount_min": 200000,
+      "funding_amount_max": 1000000,
+      "currency": "EUR",
+      "funding_text": "Lump-sum grants: Strand 1 EUR 200,000-400,000; Strand 2 EUR 400,000-800,000; Strand 3 EUR 600,000-1,000,000. Region 10 Latin America indicative 2027 budget EUR 9,949,369 for about 13 projects (Strand 1: 4, Strand 2: 6, Strand 3: 3).",
+      "duration": "Strands 1 and 2: normally 24 or 36 months; Strand 3: normally 36 or 48 months",
+      "duration_months_max": 48,
+      "covers_staff_costs": "yes",
+      "support_type": "project_funding",
+      "eligible_applicants": "Public or private legal entities that are 'higher education institutions (HEIs) or organisations of HEIs' or 'organisations or institutions active in the labour market or in the fields of education, training and youth'; only HEIs or organisations of HEIs can coordinate.",
+      "eligible_countries": "EU Member States and associated third countries plus non-associated third countries of Region 10 Latin America (incl. Colombia) per the Erasmus+ Programme Guide.",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "CIAT (Colombia) could join as a full partner as an organisation active in education/training (non-HEI organisations can be partners but cannot coordinate); a Colombian/LAC or European university must coordinate. The Programme Guide page does not address international organisations explicitly - confirm CIAT's eligibility with EACEA. Bioversity (Italy) could be an EU-side partner. Parallel topics with the same deadline: Region 9 Sub-Saharan Africa, Region 5a Asia, Cross-regional.",
+      "lead_applicant_requirements": "Coordinator must be an HEI or organisation of HEIs established in an eligible country.",
+      "geographic_restrictions": "Multi-country projects: at least 2 EU/associated countries each with at least 1 HEI and at least 2 non-associated third countries each with at least 2 HEIs; third-country organisations must equal or outnumber EU/associated ones.",
+      "consortium_required": "yes",
+      "consortium_details": "Minimum HEIs as above; Strand 3 must involve the national authority responsible for higher education.",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Lump sum based on estimated budget; Programme Guide mentions a 90% funding rate.",
+      "eligible_activities": "Curriculum and study-programme development, staff training, postgraduate capacity, links with business/public organisations. Region 10 priorities include Green Deal (biodiversity, climate vulnerability) and Digital transformation, where 'Earth observation and spatial technologies allow increasing climate change mitigation and creating innovation paths.'",
+      "required_documents": "Standard application form (ERASMUS BB and LSII), detailed lump-sum budget table, Part B narrative (40 pages).",
+      "application_procedure": "Single-stage submission via EU Funding & Tenders Portal; planned opening 3 Dec 2026; evaluation Mar-Jun 2027; grant signature Nov 2027.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 3,
+      "scientific_alignment_rationale": "Explicit EO/spatial-technology and climate priorities, but the action funds higher-education capacity building rather than research.",
+      "strategic_relevance": 4,
+      "strategic_relevance_rationale": "Strengthens Colombian/LAC universities in EO, digital agriculture and climate data - fits Alliance capacity-building and LAC partnerships; staff time payable under the lump sum.",
+      "technical_feasibility": 4,
+      "technical_feasibility_rationale": "Alliance already trains partners in GEE, Sentinel data and crop modelling; could deliver modules/training as a partner.",
+      "recommendation": "Good partner opportunity: join a Colombian/LAC university-led Strand 2 proposal on EO, geospatial AI and climate-smart agriculture curricula; short timeline (9 Feb 2027).",
+      "potential_partners": "Universidad Nacional de Colombia, Universidad del Valle, Universidad de los Andes, Zamorano (Honduras); European HEIs such as Univ. of Twente ITC, Wageningen, Univ. of Bologna.",
+      "next_action": "Confirm with EACEA / the Colombian Erasmus+ office whether CIAT is eligible as full partner; identify a coordinating HEI by mid-December 2026.",
+      "evidence": {
+        "deadline_quote": "Deadline for submitting applications: 9 February 2027 17:00 (Brussels Time)",
+        "eligibility_quote": "Applicants: 'higher education institutions (HEIs) or organisations of HEIs' or 'organisations or institutions active in the labour market or in the fields of education, training and youth'; only HEIs or organisations of HEIs can be coordinators.",
+        "status_quote": "Portal status: Forthcoming; plannedOpeningDate 2026-12-03; 'Publication of the call on EU Funding & Tenders Portal: 26 November 2026'",
+        "staff_costs_quote": "Programme Guide (CBHE): the lump sum is set from the applicant's estimated budget, which can cover staff, travel and subsistence, equipment, subcontracting and other costs."
+      },
+      "unverified_fields": [
+        "international_orgs_eligible",
+        "cgiar_eligible (CIAT as full partner)"
+      ],
+      "verification_notes": "Topic data (status, dates, regional budget, description, conditions) retrieved from the EU Funding & Tenders SEDIA search API on 2026-12-02; Erasmus+ Programme Guide CBHE page (tied to ERASMUS-EDU-2027-CBHE) loaded 2026-12-02. Not in existing records."
+    },
+    {
+      "title": "Enhancing farmer's profitability and resilience through innovations for diversified crops and value chains - HORIZON-CL6-2027-02-FARM2FORK-05",
+      "funder": "European Commission (REA) - Horizon Europe",
+      "funder_type": "multilateral",
+      "program": "Horizon Europe Cluster 6, Call HORIZON-CL6-2027-02 (single stage)",
+      "opportunity_type": "consortium_call",
+      "themes": [
+        "climate_adaptation",
+        "climate_smart_ag",
+        "biodiversity",
+        "food_security"
+      ],
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-FARM2FORK-05",
+      "source_urls": [
+        "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-cl6-2027-02-farm2fork-05.json"
+      ],
+      "status": "upcoming",
+      "status_basis": "official",
+      "published_date": "2025-12-12",
+      "deadline": "2027-09-23T17:00",
+      "deadline_timezone": "CET (Brussels time)",
+      "deadline_text": "Planned opening 2027-04-20; deadline 2027-09-23 (single-stage)",
+      "funding_amount_min": 6000000,
+      "funding_amount_max": 6000000,
+      "currency": "EUR",
+      "funding_text": "HORIZON-IA Innovation Action, lump sum; topic budget EUR 12,000,000; EU contribution per project EUR 6,000,000; 2 grants expected; financial support to third parties up to EUR 60,000 each.",
+      "duration": "Not specified",
+      "duration_months_max": null,
+      "covers_staff_costs": "yes",
+      "support_type": "project_funding",
+      "eligible_applicants": "Legal entities per Horizon Europe General Annex B; multi-actor approach mandatory; adequate involvement of SMEs, technology developers, farmers and consumers.",
+      "eligible_countries": "EU Member States, Horizon Europe associated countries and countries listed as eligible for funding in General Annex B; other third countries may participate without EU funding unless specific provisions apply.",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "yes",
+      "cgiar_eligibility_notes": "Bioversity International (registered in Italy) can participate as a funded beneficiary; CIAT funding depends on Annex B rules for Colombia/international organisations. Scope is European ('across Europe'), so the Alliance role would be agrobiodiversity/crop-diversification science via Bioversity-Italy.",
+      "lead_applicant_requirements": "Standard Horizon Europe: at least three independent legal entities from different Member States/associated countries, at least one from a Member State.",
+      "geographic_restrictions": "Focus on European farming systems; one of the farming approaches must be organic farming.",
+      "consortium_required": "yes",
+      "consortium_details": "Multi-actor consortium; must collaborate with HORIZON-CL6-2027-02-FARM2FORK-03 projects and build on Agroecology partnership and Mission Soil results.",
+      "cofunding_required": "no",
+      "cofunding_details": "Innovation Action lump sum (non-profit entities funded at 100%, for-profit at 70%).",
+      "eligible_activities": "Develop, test and showcase innovations and business/cooperation models for crop diversification (rotations, associations), local value chains and by-product valorisation; assess sustainability, climate-mitigation and biodiversity potential; farmer support and dissemination.",
+      "required_documents": "Standard HE RIA/IA application form (Part A/B), detailed lump-sum budget table.",
+      "application_procedure": "Single-stage submission via the EU Funding & Tenders Portal after opening on 20 Apr 2027.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 3,
+      "scientific_alignment_rationale": "Crop diversification, resilience and climate-mitigation assessment fit agrobiodiversity and modelling work; EO/crop models could quantify diversification impacts, but the topic is innovation/demonstration-led.",
+      "strategic_relevance": 3,
+      "strategic_relevance_rationale": "Bioversity's agrobiodiversity mandate fits, but the European focus limits LAC/Africa impact.",
+      "technical_feasibility": 3,
+      "technical_feasibility_rationale": "Feasible as partner via Bioversity-Italy with European farm networks.",
+      "recommendation": "Consider joining a European consortium through Bioversity-Italy for diversification impact assessment (yield stability, climate-risk modelling, landscape mapping).",
+      "potential_partners": "Previous diversification consortia (e.g. DIVERSify, IntercropValuES), CREA (Italy), INRAE, WUR, organic-sector SMEs.",
+      "next_action": "Screen consortia via the portal partner search after the April 2027 opening; prepare a diversification-impact modelling offer.",
+      "evidence": {
+        "deadline_quote": "deadlineDates: 2027-09-23; plannedOpeningDate: 2027-04-20; submissionProcedure: single-stage (portal data)",
+        "eligibility_quote": "Eligible Countries described in Annex B of the Work Programme General Annexes ... the proposals must apply the multi-actor approach.",
+        "status_quote": "Portal status: Forthcoming",
+        "staff_costs_quote": "Eligible costs will take the form of a lump sum ... (Horizon Europe lump sums are calculated from all eligible cost categories including personnel)."
+      },
+      "unverified_fields": [
+        "duration",
+        "CIAT (Colombia) funding eligibility under Annex B"
+      ],
+      "verification_notes": "Topic is in WP 2026-2027 (portal publication date 2025-12-12) but not yet in the dashboard. Loaded official topicDetails JSON and SEDIA API metadata on 2026-12-02."
+    }
+  ],
+  "monitor_sources": [
+    {
+      "funder": "European Partnership FutureFoodS",
+      "name": "FutureFoodS news / call announcements",
+      "url": "https://www.futurefoodspartnership.eu/",
+      "type": "html",
+      "why": "Call 3 GETS open (pre-proposals 13 Jan 2027); further calls expected."
+    },
+    {
+      "funder": "European Partnership AGROECOLOGY",
+      "name": "Agroecology Partnership news (4th call launch Dec 2026)",
+      "url": "https://www.agroecologypartnership.eu/en/",
+      "type": "html",
+      "why": "4th co-funded call to launch December 2026; confirm associated-partner and third-country rules."
+    },
+    {
+      "funder": "European Commission (EACEA)",
+      "name": "Erasmus+ CBHE 2027 topics (Regions 9, 10, 5a, cross-regional)",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
+      "type": "html",
+      "why": "Opens 3 Dec 2026, deadline 9 Feb 2027; EO/spatial technologies listed as LAC priority."
+    },
+    {
+      "funder": "European Space Agency",
+      "name": "Living Planet Fellowship (new call 'early 2027')",
+      "url": "https://eo4society.esa.int/communities/scientists/living-planet-fellowship/",
+      "type": "html",
+      "why": "Official page: 'There is currently no active Call. Stay tuned for a new Call in early 2027'. Past calls required ESA Member State nationality and a host in a participating state - check whether Bioversity (Italy) can host."
+    },
+    {
+      "funder": "European Space Agency",
+      "name": "EO4Society news / ITTs",
+      "url": "https://eo4society.esa.int/",
+      "type": "html",
+      "why": "ESA EO ITTs and Science for Society announcements (e.g. ITT 'Advancing Sectoral Emissions Monitoring', 2 Dec 2026)."
+    },
+    {
+      "funder": "Belmont Forum",
+      "name": "Future opportunities (Biodiversity 3, Arctic 3)",
+      "url": "https://belmontforum.org/",
+      "type": "html",
+      "why": "Biodiversity 3 CRA listed as future opportunity (no date)."
+    }
+  ],
+  "rejected_leads": [
+    {
+      "title": "HORIZON-MISS-2027-05-SOIL-06-two-stage Long-term drivers and consequences of soil degradation",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2027-05-SOIL-06-two-stage",
+      "reason": "Not relevant enough - historical/archaeological soil-degradation RIA (EUR 7M, 1 grant); international cooperation encouraged mainly with China; low fit with RS/crop modelling."
+    },
+    {
+      "title": "HORIZON-CL6-2027-01-BIODIV-09 / HORIZON-CL6-2027-03-GOVERNANCE-02 / HORIZON-CL6-2027-02-CLIMATE-02",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-03-GOVERNANCE-02",
+      "reason": "Not relevant - EU-centred organic-breeding/policy topics with no international dimension for the Alliance."
+    },
+    {
+      "title": "Biodiversa+ BiodivFuture 2026-2027 joint call",
+      "url": "https://www.biodiversa.eu/2026/06/09/2026-2027-joint-call/",
+      "reason": "Closed - pre-proposal deadline 10 Nov 2026; full proposals only for invited consortia (16 Apr 2027)."
+    },
+    {
+      "title": "Water4All JTC 2026 Sustainable Water Management",
+      "url": "https://www.water4all-partnership.eu/joint-activities/water4all-2026-joint-transnational-call",
+      "reason": "Closed - pre-proposals due 10 Nov 2026; full proposals by invitation 6 Apr 2027; no 2027 call announced."
+    },
+    {
+      "title": "FOREST Partnership Joint Call 2026 (FOREST|Pathways)",
+      "url": "https://www.forest-partnership.eu/jointcall2026",
+      "reason": "Closed - transnational pre-proposal deadline 2 Dec 2026."
+    },
+    {
+      "title": "ESA ITT Advancing Sectoral Emissions Monitoring",
+      "url": "https://eo4society.esa.int/2026/12/02/invitation-to-tender-advancing-sectoral-emissions-monitoring/",
+      "reason": "Not relevant / likely ineligible - industrial-sector emissions ITT (max 800 kEUR, 2 years) via esa-star; closing date not stated on page."
+    },
+    {
+      "title": "FAO / Smart Africa Innovate Africa Challenge 2026",
+      "url": "https://www.fao.org/e-agriculture/innovate-africa-challenge-2026-3rd-edition-call-applications",
+      "reason": "Closed - applications closed 31 Aug 2026; single USD 50,000 award."
+    },
+    {
+      "title": "PRIMA 2027 calls",
+      "url": "https://prima-med.org/",
+      "reason": "Could not verify - no 2027 work plan or call on the official site as of 2026-12-02."
+    },
+    {
+      "title": "AfDB Africa Climate Change Fund call",
+      "url": "https://www.afdb.org/en/topics-and-sectors/initiatives-partnerships/africa-climate-change-fund",
+      "reason": "Could not verify - no current call on official page."
+    },
+    {
+      "title": "CIF ARISE expression of interest",
+      "url": "https://www.cif.org/news",
+      "reason": "Closed (June 2026) and for governments only."
+    },
+    {
+      "title": "IDB / IDB Lab / IFAD / GFDRR / CAF calls",
+      "url": "https://www.iadb.org/en/how-we-can-work-together/calls-proposals",
+      "reason": "Could not verify - official pages returned 403 / certificate errors; no new relevant calls found by search (IFAD farmers' organisations crisis-response call is not research and its window has passed)."
+    },
+    {
+      "title": "APN, IAI CRN, GEO, ADB, Copernicus LAC, EUROCLIMA, SOFF, CGIAR internal",
+      "url": "https://www.apn-gcr.org/opportunities/calls-for-proposals/",
+      "reason": "No new official call found published since 2026-11-10."
+    }
+  ]
+}

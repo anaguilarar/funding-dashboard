@@ -1866,6 +1866,348 @@ sources:
   category: usa_staff
   why: ROSES-27 to be released no later than Jan 2027.
   enabled: true
+- id: philanthropy-asia-alliance-paa-insights-grant-call
+  funder: Philanthropy Asia Alliance
+  name: PAA Insights (grant calls by SLC and other PAA communities)
+  url: https://philanthropyasiaalliance.org/insights
+  type: html
+  category: corporate_new_donors
+  why: Corporate-foundation coalition (Temasek Foundation + partners); inaugural Sustainable Land Use
+    grant call (SE Asia rice/cocoa, international orgs eligible) closes 31 Dec 2026; watch for 2027 rounds
+    and other community calls.
+  enabled: true
+- id: bnp-paribas-foundation-climate-biodiversity-initia
+  funder: BNP Paribas Foundation
+  name: Climate & Biodiversity Initiative - selection process
+  url: https://fondation.bnpparibas/en/environment/programme/climate-biodiversity-initiative/the-selection-process
+  type: html
+  category: corporate_new_donors
+  why: Research call every 3 years for EEA-based research teams (Bioversity International, Italy, could
+    qualify); 2025 call (ocean theme) funded 11 projects with EUR 7M for 2026-2028; next call expected
+    around 2028 (not announced).
+  enabled: true
+- id: the-sumitomo-foundation-english-news-page
+  funder: The Sumitomo Foundation
+  name: English news page
+  url: https://www.sumitomo.or.jp/e/
+  type: html
+  category: corporate_new_donors
+  why: Posts the FY2027 Environmental Research guide (around March) and the application window (around
+    15 Apr - 30 Jun); Japan-based PI required.
+  enabled: true
+- id: mitsui-co-co-creation-fund-solicitation-notice-lat
+  funder: Mitsui & Co.
+  name: Co-creation Fund solicitation notice (latest)
+  url: https://www.mitsui.com/jp/en/sustainability/contribution/topics/2026/1253599_15359.html
+  type: html
+  category: corporate_new_donors
+  why: Twice-yearly solicitations (deadlines end May / end Nov); watch for the next notice.
+  enabled: true
+- id: walmart-foundation-people-in-supply-chains-smallho
+  funder: Walmart Foundation
+  name: People in supply chains (smallholders India/Mexico/Central America)
+  url: https://walmart.org/what-we-do/advancing-sustainability/people-in-supply-chains
+  type: html
+  category: corporate_new_donors
+  why: Funds smallholder livelihoods in Mexico and Central America; 'by invitation only' and 'Unsolicited
+    proposals will not be accepted'. Relationship route only.
+  enabled: true
+- id: pepsico-foundation-pepsico-foundation
+  funder: PepsiCo Foundation
+  name: PepsiCo Foundation
+  url: https://www.pepsico.com/en/about/pepsico-foundation
+  type: html
+  category: corporate_new_donors
+  why: Large regenerative/smallholder agriculture partnerships; does not accept unsolicited proposals
+    (per official page). Watch for co-funded RFPs.
+  enabled: true
+- id: european-partnership-futurefoods-futurefoods-news
+  funder: European Partnership FutureFoodS
+  name: FutureFoodS news / call announcements
+  url: https://www.futurefoodspartnership.eu/
+  type: html
+  category: eu_multilateral
+  why: Call 3 GETS open (pre-proposals 13 Jan 2027); further calls expected.
+  enabled: true
+- id: european-partnership-agroecology-agroecology-partn
+  funder: European Partnership AGROECOLOGY
+  name: Agroecology Partnership news (4th call launch Dec 2026)
+  url: https://www.agroecologypartnership.eu/en/
+  type: html
+  category: eu_multilateral
+  why: 4th co-funded call to launch December 2026; confirm associated-partner and third-country rules.
+  enabled: true
+- id: european-commission-eacea-erasmus-cbhe-2027-topics
+  funder: European Commission (EACEA)
+  name: Erasmus+ CBHE 2027 topics (Regions 9, 10, 5a, cross-regional)
+  url: https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10
+  type: html
+  category: eu_multilateral
+  why: Opens 3 Dec 2026, deadline 9 Feb 2027; EO/spatial technologies listed as LAC priority.
+  enabled: true
+- id: dfg-cooperation-with-developing-countries-programm
+  funder: DFG
+  name: Cooperation with Developing Countries programme page
+  url: https://www.dfg.de/en/research-funding/funding-opportunities/programmes/international-cooperation/developing-countries
+  type: html
+  category: government_new_donors
+  why: Rolling route for German-led projects to fund partner staff at Alliance hubs; watch for rule changes
+    and updates to the country list (Colombia asterisk).
+  enabled: true
+- id: global-affairs-canada-funding-opportunities-for-in
+  funder: Global Affairs Canada
+  name: Funding opportunities for international assistance
+  url: https://www.international.gc.ca/world-monde/funding-financement/open_calls-appels_ouverts.aspx?lang=eng
+  type: html
+  category: government_new_donors
+  why: Lists GAC open calls and the status of unsolicited proposals (page modified 2026-11-23).
+  enabled: true
+- id: fund-for-innovation-in-development-fid-fid-call-fo
+  funder: Fund for Innovation in Development (FID)
+  name: FID call for projects
+  url: https://fundinnovation.dev/en/
+  type: html
+  category: government_new_donors
+  why: Rolling French/Swiss-backed fund; watch eligibility changes and info sessions (20 Jan 2027) for
+    national-partner scaling of Alliance tools.
+  enabled: true
+- id: sida-sida-calls-portal
+  funder: Sida
+  name: Sida calls portal
+  url: https://calls.sida.se/
+  type: html
+  category: government_new_donors
+  why: Sida posts research cooperation calls here (e.g., 2026 health/SRHR research cooperation concept
+    notes). No climate or agriculture call is open now.
+  enabled: true
+- id: ares-belgium-federation-wallonia-brussels-research
+  funder: ARES (Belgium, Federation Wallonia-Brussels)
+  name: Research and training projects for the South (PRD/PFS) calls
+  url: https://www.ares-ac.be/en/research-projects-and-training-projects-for-the-south
+  type: html
+  category: government_new_donors
+  why: 'Annual call (Sud 2027: launched 8 Jan 2026, pre-projects due 7 Apr 2026); a Sud 2028 call is likely
+    around Jan 2027. Belgian francophone HEI lead; projects of 3-5 years; partners in the South are funded.'
+  enabled: true
+- id: agroecology-european-partnership-anr-ptj-and-natio
+  funder: AGROECOLOGY European Partnership (ANR, PtJ and national funders)
+  name: 4th co-funded call AGROECOLOGY4 2027 (pre-announced)
+  url: https://www.agroecologypartnership.eu/en/news/pre-announcement-of-the-agroecology-partnership-4th-co-funded-call
+  type: html
+  category: government_new_donors
+  why: 'Officially pre-announced: launch Dec 2026, pre-proposals Feb 2027, EUR 25M. European funders only
+    (Italy only via Bolzano), so the Alliance could join only as a self-funded partner. Watch the final
+    call text for international-partner rules.'
+  enabled: true
+- id: norad-calls-for-proposals
+  funder: Norad
+  name: Calls for proposals
+  url: https://www.norad.no/en/for-partners/guides-and-tools/calls-for-proposals2
+  type: html
+  category: government_new_donors
+  why: The Norad food-systems call was discontinued in 2025. Watch for new climate/food calls or a NORHED
+    III call (NORHED II ran 2021-2026).
+  enabled: true
+- id: uk-fcdo-grtd-research-commissioning-centre-grtd-fu
+  funder: UK FCDO (GRTD / Research Commissioning Centre)
+  name: GRTD funding opportunities
+  url: https://www.grtd.fcdo.gov.uk/funding/
+  type: html
+  category: government_new_donors
+  why: FCDO research commissioning (agriculture and food, climate and nature themes). The 2026 calls are
+    closed and the listing is JS-rendered, so check it by hand.
+  enabled: true
+- id: ble-bmleh-germany-research-cooperation-for-global
+  funder: BLE / BMLEH (Germany)
+  name: Research cooperation for global food security
+  url: https://www.ble.de/EN/Project-Funding/Funding-Contracts/International-Research-Cooperation/Research-Cooperation-Global-Food-Security/research-cooperation-global-food-security_node.html
+  type: html
+  category: government_new_donors
+  why: Calls every two to three years (2013, 2016, 2019, 2022, 2024) for German-led cooperation with Sub-Saharan
+    Africa and South/Southeast Asia; the next call may come in 2026/27.
+  enabled: true
+- id: vlir-uos-belgium-flanders-calls-listing
+  funder: VLIR-UOS (Belgium, Flanders)
+  name: Calls listing
+  url: https://www.vliruos.be/get-funded/calls
+  type: html
+  category: government_new_donors
+  why: TEAM and Short Initiative calls (Flemish university lead, 2-5 years); no TEAM 2027 call is listed
+    yet.
+  enabled: true
+- id: national-center-of-meteorology-uae-uaerep-applican
+  funder: National Center of Meteorology (UAE)
+  name: UAEREP applicants - solicitation / timeline
+  url: https://www.uaerep.ae/section/outreach/applicants/solicitation?nID=2028&locale=en
+  type: html
+  category: national_gap
+  why: Annual cycles open to foreign organizations (USD 0.5-1.5M, 1-3 yr); 7th cycle portal opens 2026-12-08,
+    pre-proposals due 2027-03-12.
+  enabled: true
+- id: prociencia-concytec-peru-prociencia-call-calendar
+  funder: PROCIENCIA / CONCYTEC (Peru)
+  name: PROCIENCIA call calendar 2027 (JSON feed behind calendario.prociencia.gob.pe)
+  url: https://calendario.prociencia.gob.pe/calendario/data?id_calendario=5
+  type: html
+  category: national_gap
+  why: Official 2027 calendar (15 calls) with open/close dates; 'Desafios para la solucion de Prioridades
+    Nacionales' and postdoc incorporation (Apr 2027) not yet published. Peruvian legal entities lead;
+    CIAT only as associated partner.
+  enabled: true
+- id: anid-chile-anid-concursos-fortalecimiento-de-la-ct
+  funder: ANID (Chile)
+  name: ANID concursos (Fortalecimiento de la CTCi y Colaboracion Internacional)
+  url: https://anid.cl/concursos/
+  type: html
+  category: national_gap
+  why: International cooperation / AmSud calls (Climat AmSud 2026 closed Oct 2026; 2027 round not announced).
+    Blocks default fetchers (403) - needs browser user-agent.
+  enabled: true
+- id: cnpq-brazil-cnpq-chamadas
+  funder: CNPq (Brazil)
+  name: CNPq chamadas
+  url: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas
+  type: html
+  category: national_gap
+  why: International chamadas (ProAfrica, BRICS STI, bilateral) with climate/food themes; Brazilian PI
+    required, CIAT as foreign partner.
+  enabled: true
+- id: confap-brazil-confap-editais-international-calls
+  funder: CONFAP (Brazil)
+  name: CONFAP editais / international calls
+  url: https://confap.org.br/pt/editais
+  type: html
+  category: national_gap
+  why: FAP-consortium international calls (CDTI, WBI, MSCA, Amazonia+10 'Desafios da Amazonia'); next
+    rounds expected 2027.
+  enabled: true
+- id: national-research-fund-kenya-nrf-kenya-grants-port
+  funder: National Research Fund Kenya
+  name: NRF Kenya grants portal - all calls
+  url: https://grantsportal.nrf.go.ke/all_calls.php
+  type: html
+  category: national_gap
+  why: Lists all NRF Kenya calls with status; all closed as of 2026-12-02; Kenyan institutions lead.
+  enabled: true
+- id: minciencias-colombia-minciencias-news-ocad-ctei-sg
+  funder: MinCiencias (Colombia)
+  name: MinCiencias news (OCAD CTeI / SGR plan de convocatorias 2027-2028)
+  url: https://minciencias.gov.co/sala-de-prensa/noticias
+  type: html
+  category: national_gap
+  why: New SGR biennium plan (2027-2028) and post-Conv. 56 calls will be announced here first; no 2027
+    plan published as of 2026-12-02.
+  enabled: true
+- id: seeding-the-future-foundation-welthungerhilfe-glob
+  funder: Seeding The Future Foundation / Welthungerhilfe
+  name: Global Food System Challenge
+  url: https://www.welthungerhilfe.org/global-food-system-challenge
+  type: html
+  category: philanthropy_new_donors
+  why: Annual challenge (USD 25k-250k; personnel eligible); 2027 window 1 Jan-15 Feb 2027.
+  enabled: true
+- id: l-b-foundation-leopold-bachmann-stiftung-agroecolo
+  funder: L.B. Foundation (Leopold Bachmann Stiftung)
+  name: Agroecology International
+  url: https://lb-foundation.ch/en/focus/agroecology-international
+  type: html
+  category: philanthropy_new_donors
+  why: Rolling, up to 3-year agroecology grants (salaries eligible, max 60% of budget) in India, Cambodia,
+    Malawi, Zambia, Zimbabwe, Bolivia, Ecuador, Peru; watch for Colombia reopening.
+  enabled: true
+- id: curt-bergfors-foundation-food-planet-prize
+  funder: Curt Bergfors Foundation
+  name: Food Planet Prize
+  url: https://foodplanetprize.org/prize/
+  type: html
+  category: philanthropy_new_donors
+  why: Year-round nominations; USD 1.5M winner; check annual theme.
+  enabled: true
+- id: alfred-p-sloan-foundation-exploratory-grantmaking
+  funder: Alfred P. Sloan Foundation
+  name: Exploratory Grantmaking in Technology (AI in Science)
+  url: https://sloan.org/programs/digital-technology/exploratory-grantmaking-in-technology
+  type: html
+  category: philanthropy_new_donors
+  why: Rolling LOIs on AI/foundation models in science; watch for international eligibility statements.
+  enabled: true
+- id: stiftung-fiat-panis-research-projects-special-call
+  funder: Stiftung fiat panis
+  name: Research projects / special calls
+  url: http://www.stiftung-fiat-panis.de/de/forschung/forschungsprojekte
+  type: html
+  category: philanthropy_new_donors
+  why: Rolling food-security research support and occasional special calls (German-institution leads).
+  enabled: true
+- id: prince-albert-ii-of-monaco-foundation-submit-a-pro
+  funder: Prince Albert II of Monaco Foundation
+  name: Submit a project (annual call)
+  url: https://fpa2.org/en/submit-a-project
+  type: html
+  category: philanthropy_new_donors
+  why: 'Annual pre-application session (2026: 1-30 June; funding from 2028) on climate, biodiversity,
+    water/desertification incl. Least Developed Countries; next session not yet announced.'
+  enabled: true
+- id: national-geographic-society-grants-and-investments
+  funder: National Geographic Society
+  name: Grants and investments (RFP model)
+  url: https://www.nationalgeographic.org/society/grants-and-investments/
+  type: html
+  category: philanthropy_new_donors
+  why: Moved to time-bound RFPs; 'We don't currently have any open opportunities' (2026-12-02).
+  enabled: true
+- id: fundacion-bbva-frontiers-of-knowledge-awards-clima
+  funder: Fundación BBVA
+  name: Frontiers of Knowledge Awards (Climate Change and Environmental Sciences)
+  url: https://www.premiosfronterasdelconocimiento.es/
+  type: html
+  category: philanthropy_new_donors
+  why: XIX edition closed; XX edition call (nominations typically Jan-June) not yet published. Prize,
+    not staff funding.
+  enabled: true
+- id: the-earthshot-prize-how-the-earthshot-prize-works
+  funder: The Earthshot Prize
+  name: How the Earthshot Prize works
+  url: https://earthshotprize.org/the-prize/how-the-earthshot-prize-works/
+  type: html
+  category: philanthropy_new_donors
+  why: GBP 1M prizes; nomination only via official nominators.
+  enabled: true
+- id: wri-global-nature-watch-ex-global-forest-watch-sma
+  funder: WRI / Global Nature Watch (ex-Global Forest Watch)
+  name: Small Grants Fund
+  url: https://globalnaturewatch.org/grants-and-fellowships/apply/
+  type: html
+  category: philanthropy_new_donors
+  why: 2026 call closed 6 Feb 2026; next call date not announced; civil-society focus, small grants for
+    forest/land monitoring.
+  enabled: true
+- id: stiftung-mercator-information-for-applicants
+  funder: Stiftung Mercator
+  name: Information for applicants
+  url: https://stiftung-mercator.de/en/how-we-support/information-for-applicants
+  type: html
+  category: philanthropy_new_donors
+  why: Rolling applications but excludes 'International projects with no discernible relevance to Germany';
+    watch Climate-resilient Society calls.
+  enabled: true
+- id: prima-foundation-prima-calls-for-proposals
+  funder: PRIMA Foundation
+  name: PRIMA calls for proposals
+  url: https://prima-med.org/submit-your-project/
+  type: html
+  category: watched_changes
+  why: 2026 calls closed; partnership extended to 2027 and PRIMA2 (2028-2034) in preparation - watch for
+    2027 call announcement (Bioversity Italy eligible as EU-based partner).
+  enabled: true
+- id: google-org-google-org-opportunities
+  funder: Google.org
+  name: Google.org opportunities
+  url: https://google.org/intl/en_uk/opportunities
+  type: html
+  category: watched_changes
+  why: Generative AI Accelerator / Impact Challenges recur; no 2027 call yet.
+  enabled: true
 api_queries:
   grants_gov:
   - agriculture climate international

@@ -1,0 +1,118 @@
+id: mitsui-co-ltd-mitsui-co-co-creation-fund-second-round-2026-solicitatio
+title: Mitsui & Co. Co-creation Fund - next solicitation (projects of JPY 10-100 million, 3 years, any
+  region; requires a Mitsui employee 'Co-creator')
+funder: Mitsui & Co., Ltd.
+funder_type: foundation
+program: Mitsui & Co. Co-creation Fund
+opportunity_type: grant
+themes:
+- climate_adaptation
+- climate_smart_ag
+- food_security
+- smallholders
+- digital_agriculture
+url: https://www.mitsui.com/jp/en/sustainability/contribution/co-creation_fund/index.html
+source_urls:
+- https://www.mitsui.com/jp/en/sustainability/contribution/topics/2026/1253599_15359.html
+- https://form.mitsui.com/webapp/form/16694_csy_20/index.do
+- https://www.mitsui.com/jp/en/sustainability/contribution/topics/2025/1252513_14863.html
+status: upcoming
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: 'Schedule table: submission deadline ''(1) End/May (2) End/Nov''. Latest solicitation:
+  ''The deadline of application is 30th of November 2026'' (now closed). Previous cycle: ''The deadline
+  of application is 29th of May 2026''.'
+funding_amount_min: 10000000
+funding_amount_max: 100000000
+currency: JPY
+funding_text: Approximately 10-100 million yen per project; two projects planned for selection each year.
+duration: A period of three years from the start of the grant period (annual reviews decide continuation).
+duration_months_max: 36
+covers_staff_costs: Not specified
+support_type: project_funding
+eligible_applicants: In principle, organisations/groups with juridical personality (NPOs, public interest
+  corporations, universities, general incorporated associations, companies, etc.); must be recommended
+  by a Mitsui & Co. officer/employee who agrees to act as Co-creator; head-of-organisation approval; able
+  to do an online interview.
+eligible_countries: 'No restriction: ''No restrictions on type of social issue or region (domestic or
+  overseas).'''
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: 'No nationality or institution-type exclusion stated; CIAT/Bioversity have juridical
+  personality. Hard requirement: a Mitsui & Co. employee (globally hired, incl. wholly owned subsidiaries)
+  must recommend and co-create the project. Mitsui has agri-food businesses and offices in LAC/Asia/Africa
+  that could host a Co-creator.'
+lead_applicant_requirements: Organisation with juridical personality; Mitsui employee Co-creator; approval
+  from head of organisation.
+geographic_restrictions: None stated.
+consortium_required: 'yes'
+consortium_details: Co-creation with a Mitsui & Co. officer/employee is mandatory.
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: Solving social issues through co-creation between 'issue finders' (social startups,
+  NPOs, researchers) and Mitsui employees; any social issue.
+required_documents: Not specified on public pages (contact via Mitsui sustainability inquiry form).
+application_procedure: Private solicitation based on recommendations by Mitsui officers/employees; organisations
+  may also enquire via the website but still need an employee to act as Co-creator. Review by Fund Team
+  (June/December), internal review board, Project Evaluation Committee and interview; selection notified
+  in September / the following March.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 2
+scientific_alignment_rationale: Open thematic scope; a digital-agriculture/climate-advisory project could
+  fit, but the fund is social-impact oriented rather than research.
+strategic_relevance: 3
+strategic_relevance_rationale: Large, 3-year budgets from a Japanese trading house with agri-food business;
+  researcher has Japan ties (PhD Univ. of Tokyo). Requires building a relationship with Mitsui staff.
+technical_feasibility: 3
+technical_feasibility_rationale: Deliverable if a Mitsui business unit co-designs the project.
+recommendation: 'Medium priority: make an exploratory contact now so a Mitsui Co-creator can be lined
+  up before the next end-May deadline (the current solicitation closed 30 Nov 2026). Confirm whether personnel
+  costs are eligible.'
+potential_partners: Mitsui & Co. agri-food business units and regional offices (Brazil, Colombia, SE Asia);
+  Japanese university collaborators
+next_action: Send an enquiry via Mitsui's Corporate Sustainability inquiry form describing an EO/AI climate-advisory
+  concept and asking for (a) a potential Co-creator and (b) eligible-cost rules; watch for the next solicitation
+  notice (pattern suggests opening around December with an end-May deadline - unconfirmed).
+evidence:
+  deadline_quote: 'The deadline of application is 30th of November 2026. (Schedule table: submission deadline
+    (1) End/May (2) End/Nov)'
+  eligibility_quote: Eligible Co-creators are globally hired employees of Mitsui & Co. ... In principle,
+    the applicant must belong to an organization or group with a juridical personality ... No restrictions
+    on type of social issue or region (domestic or overseas).
+  status_quote: Approximately 10-100 million yen per project ... A period of three years from the start
+    of the grant period.
+  staff_costs_quote: Not specified (public pages do not address eligible costs).
+unverified_fields:
+- covers_staff_costs
+- exact next deadline (only recurring 'End/May' schedule published)
+- international_orgs_eligible
+- required_documents
+verification_notes: Loaded official Co-creation Fund page and the 1 Jun 2026 solicitation notice (deadline
+  30 Nov 2026, selection end of March 2027) on 2026-12-02. Previous notice (offering from 1 Dec 2025,
+  deadline 29 May 2026) seen via search snippet of official mitsui.com page. No notice yet for a December
+  2026 offering, so status=upcoming based on the official recurring schedule. Funder already watched in
+  sources.yaml; no prior record.
+last_verified: '2026-12-02'
+verification_source: import:corporate_new_donors_2026-12-02.json
+first_seen: '2026-11-04'
+history:
+- date: 2026-11-04 09:15
+  event: added
+  detail: import:philanthropy_global_risk_gap_2026-11-04.json
+- date: 2026-12-01 00:42
+  event: closed
+  detail: deadline 2026-11-30T23:59 passed
+- date: 2026-12-02 11:37
+  event: reverified
+  detail: 'deadline: 2026-11-30T23:59 -> None; status: closed -> upcoming; eligible_applicants: In principle,
+    the applicant must belong to an organization or group with a juridical personality (NPO, public interest
+    corporation, university, company, government agency, etc.), with approval from the head/authorized
+    signatory; must be able to do an online interview. -> In principle, organisations/groups with juridical
+    personality (NPOs, public interest corporations, universities, general incorporated associations,
+    companies, etc.); must be recommended by a Mitsui & Co. officer/employee who agrees to act as Co-creator;
+    head-of-organisation approval; able to do an online interview.; eligible_countries: No restriction
+    stated: ''No restrictions on type of social issue or region (domestic or overseas)''. -> No restriction:
+    ''No restrictions on type of social issue or region (domestic or overseas).''; consortium_required:
+    no -> yes'

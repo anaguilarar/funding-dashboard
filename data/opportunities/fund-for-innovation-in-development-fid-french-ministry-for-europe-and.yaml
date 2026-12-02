@@ -1,0 +1,97 @@
+id: fund-for-innovation-in-development-fid-french-ministry-for-europe-and
+title: Fund for Innovation in Development (FID) - rolling call for projects (pilot, impact evaluation,
+  scale-up grants) - PARTNER OPPORTUNITY ONLY
+funder: Fund for Innovation in Development (FID) - French Ministry for Europe and Foreign Affairs / AFD,
+  with SDC
+funder_type: bilateral
+program: FID year-round call for projects
+opportunity_type: grant
+themes:
+- climate_adaptation
+- digital_agriculture
+- food_security
+- smallholders
+- ai_ml
+url: https://fundinnovation.dev/en/launch-project
+source_urls:
+- https://fundinnovation.dev/en/
+- https://fundinnovation.dev/en/faq
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: FID's call for projects is open all year round to select the most innovative projects.
+funding_amount_min: null
+funding_amount_max: null
+currency: EUR
+funding_text: Graduated grants across stages (preparation for a pilot / impact assessment, pilot, impact
+  evaluation, scale-up, deployment through public entities). Amounts per stage are not stated on the pages
+  loaded.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: partial
+support_type: project_funding
+eligible_applicants: Any legally constituted organisation (NGO, public institution, university, research
+  institute, company), alone or in a consortium. Individuals and international/multilateral public institutions
+  are not eligible.
+eligible_countries: Projects implemented in a low- or middle-income country on the OECD DAC list, except
+  Burkina Faso, Mali and Niger.
+international_orgs_eligible: 'no'
+cgiar_eligible: 'no'
+cgiar_eligibility_notes: CIAT/Bioversity are international organisations, so they are excluded as lead
+  applicants. They could take part only as a technical or research partner of an eligible national lead
+  (e.g., a Colombian/Kenyan university, NGO or agritech company). FID does not pay researcher salaries
+  for staff based outside eligible countries, except in justified exceptional cases. Whether a non-lead
+  international partner can receive any budget is not stated.
+lead_applicant_requirements: Legally constituted organisation, not an individual or an international/multilateral
+  public institution; preparation-grant applicants must be registered in an eligible country.
+geographic_restrictions: OECD DAC LMICs, excluding Burkina Faso, Mali, Niger.
+consortium_required: optional
+consortium_details: May apply independently or within a consortium.
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: Testing, rigorous impact evaluation and scaling of innovative development solutions
+  in any sector except emergency humanitarian aid or infrastructure per se.
+required_documents: Word application form, Excel budget template by activity, and a research protocol
+  for Impact Evaluation/Scale-up (FID template mandatory for Scale-up).
+application_procedure: Read the Call for Projects Guide, use the decision tree to pick a stage, then submit
+  through the online platform. Decision in about 3 months; first disbursement about 12 months later. Information
+  session announced for 20 January 2027.
+eligibility_assessment: confirmed_ineligible
+scientific_alignment: 3
+scientific_alignment_rationale: Good fit for impact evaluation and scaling of digital climate advisories
+  or EO-based services, but not for core methods research.
+strategic_relevance: 3
+strategic_relevance_rationale: Useful co-funding for national partners scaling Alliance-developed digital
+  tools, with evaluation.
+technical_feasibility: 3
+technical_feasibility_rationale: Depends on a strong national lead and an evaluation design. CIAT staff
+  costs are largely unfundable.
+recommendation: Do not apply as lead. Suggest it to national partners (universities, NGOs, agritech companies,
+  ministries of agriculture) that want to pilot, evaluate or scale Alliance advisory or EO tools, with
+  CIAT as an unpaid or partner technical advisor.
+potential_partners: National universities/NGOs/agritech start-ups in Colombia, Honduras, Kenya, Viet Nam
+  (not confirmed)
+next_action: Share with national partners; optionally attend the 20 Jan 2027 FID Q&A to ask whether international
+  organisations can be budgeted sub-partners.
+evidence:
+  deadline_quote: FID's call for projects is open all year round to select the most innovative projects.
+  eligibility_quote: International and multilateral public institutions are not eligible for funding
+  status_quote: Submissions are accepted year-round, with no deadline (FAQ)
+  staff_costs_quote: FID does not finance the salaries of researchers, nor those of doctoral or postdoctoral
+    students based outside eligible countries (except justified exceptional cases)
+unverified_fields:
+- funding_amount_max per stage
+- duration
+- whether international orgs can be budgeted non-lead partners
+verification_notes: Loaded fundinnovation.dev home, launch-project and FAQ on 2026-12-02. The /en/apply
+  URL returned 404. Funders are listed on the homepage as partners (French MEAE, French Ministry of Economy,
+  AFD, SDC). Stage amounts are in the Call for Projects Guide, which was not loaded.
+last_verified: '2026-12-02'
+verification_source: import:government_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:government_new_donors_2026-12-02.json

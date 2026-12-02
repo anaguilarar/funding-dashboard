@@ -1,0 +1,78 @@
+id: curt-bergfors-foundation-food-planet-prize-year-round-nominations-self
+title: Food Planet Prize - year-round nominations (self-nomination allowed) for food-system initiatives
+funder: Curt Bergfors Foundation
+funder_type: foundation
+program: Food Planet Prize
+opportunity_type: prize
+themes:
+- food_security
+- climate_smart_ag
+- climate_adaptation
+url: https://foodplanetprize.org/prize/
+source_urls:
+- https://foodplanetprize.org/
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: '''The nominations form is open year-round'' ... ''submit your nominations before May of
+  the current year'' to have a better chance of winning the following year.'
+funding_amount_min: 150000
+funding_amount_max: 1500000
+currency: USD
+funding_text: '2026 prize: USD 1.5 million to the winner and USD 150,000 to each finalist.'
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: Not specified
+support_type: prize
+eligible_applicants: Projects within the food system; commercial and non-commercial initiatives assessed
+  (organisation/individual rules not specified).
+eligible_countries: Not specified (global).
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: No restriction found; an Alliance initiative (e.g., a scaled climate-advisory
+  or agrobiodiversity programme) could be self-nominated.
+lead_applicant_requirements: Not specified
+geographic_restrictions: Not specified
+consortium_required: 'no'
+consortium_details: Not specified
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: Projects within the food system with potential for large-scale transformation.
+required_documents: Short online nomination form; further information requested during selection.
+application_procedure: Online nomination form; selection takes slightly over 12 months; nominees may remain
+  under consideration across multiple years.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 2
+scientific_alignment_rationale: Rewards proven, scalable food-system solutions; research tools count only
+  if they show large-scale impact.
+strategic_relevance: 3
+strategic_relevance_rationale: Very large prize; visibility for Alliance/CGIAR solutions; low cost to
+  nominate.
+technical_feasibility: 3
+technical_feasibility_rationale: Requires a mature solution with documented impact at scale (an Alliance
+  programme rather than a single researcher's tool).
+recommendation: Low-effort nomination; coordinate with Alliance communications to nominate a flagship
+  scaled solution before May 2027 for the 2028 cycle. Not staff/multi-year funding per se.
+potential_partners: Not specified
+next_action: Agree with Alliance leadership which initiative to nominate; submit via the online form before
+  May 2027.
+evidence:
+  deadline_quote: The nominations form is open year-round.
+  eligibility_quote: the Prize can only go to projects within the food system
+  status_quote: Nominate yourself or someone else, it takes three minutes
+  staff_costs_quote: Not specified (prize)
+unverified_fields:
+- next-cycle theme (2027 cycle reported by press as blue foods - not confirmed on official page)
+- eligible_applicants detail
+- covers_staff_costs
+verification_notes: Loaded foodplanetprize.org/prize/ on 2026-12-02. Press reports the 2027 cycle focuses
+  on blue foods; next-cycle theme not stated officially.
+last_verified: '2026-12-02'
+verification_source: import:philanthropy_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:philanthropy_new_donors_2026-12-02.json

@@ -1,0 +1,554 @@
+{
+  "group": "philanthropy_new_donors",
+  "searched_on": "2026-12-02",
+  "opportunities": [
+    {
+      "title": "Seeding The Future Global Food System Challenge 2027 (Seed / Growth grants and Grand Prizes)",
+      "funder": "Seeding The Future Foundation (hosted by Welthungerhilfe)",
+      "funder_type": "foundation",
+      "program": "Global Food System Challenge",
+      "opportunity_type": "challenge",
+      "themes": [
+        "food_security",
+        "climate_smart_ag",
+        "digital_agriculture",
+        "smallholders"
+      ],
+      "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application",
+      "source_urls": [
+        "https://www.welthungerhilfe.org/global-food-system-challenge",
+        "https://www.seedingthefuture.org/challenge"
+      ],
+      "status": "upcoming",
+      "status_basis": "official",
+      "published_date": "Not specified",
+      "deadline": "2027-02-15",
+      "deadline_timezone": "Not specified",
+      "deadline_text": "Apply between January 1st – February 15th 2027. (FAQ: 'January 1st 2027 – Applications open'; 'February 15th 2027 – Applications close')",
+      "funding_amount_min": 25000,
+      "funding_amount_max": 250000,
+      "currency": "USD",
+      "funding_text": "Seed Grants USD 25,000 each (up to eight); Growth Grants USD 100,000 each (up to three); Seeding The Future Grand Prizes USD 250,000 each (up to two). Indirect costs capped at 6% of Award Funds.",
+      "duration": "Not specified",
+      "duration_months_max": null,
+      "covers_staff_costs": "yes",
+      "support_type": "project_funding",
+      "eligible_applicants": "Non-profit or non-governmental organizations from any country; academic or research institutions; early-stage for-profit companies/social enterprises. Individuals not eligible (student/researcher teams may participate within an organization's submission).",
+      "eligible_countries": "Any country except those under comprehensive U.S. and/or German sanctions (list includes Afghanistan, Belarus, Cuba, Iran, Myanmar, Russia, Sudan, South Sudan, Syria, Venezuela and some Ukrainian regions).",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "International organizations are not explicitly addressed; CIAT/Bioversity plausibly qualify as 'academic or research institutions' / non-profits. Alternative: apply through a national partner (e.g., Colombian university, Kenyan NGO) with the Alliance as technical partner. Confirm with stf-globalfoodsystemchallenge(at)welthungerhilfe.de.",
+      "lead_applicant_requirements": "Organization (not individual); organizational verification documents (for non-profits: recent financial statement and proof of non-profit registration).",
+      "geographic_restrictions": "Sanctioned countries excluded (incl. Venezuela, Myanmar, Sudan).",
+      "consortium_required": "no",
+      "consortium_details": "Not specified",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Not specified",
+      "eligible_activities": "Innovations benefiting at least one domain of the Innovation Focus Area (safe and nutritious food, sustainable food production, equitable access to food); must be practicable, economically feasible and lead to significant benefit for people or the environment. Funds for direct expenses such as personnel, hardware, supplies, equipment and contracted services; not for patents or lobbying.",
+      "required_documents": "Answers to all application questions; project plan with scope, timeline and budget; organizational verification documents.",
+      "application_procedure": "Online portal gfsc-apply.whh.org during 1 Jan - 15 Feb 2027. Seed Grant recipients announced ~June 2027; Growth Grants and Grand Prizes ~July 2027.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 3,
+      "scientific_alignment_rationale": "Food-system innovation grant/prize; a digital advisory or EO-based yield/climate-risk tool for smallholders fits 'sustainable food production', but AI/RS is not a named priority.",
+      "strategic_relevance": 3,
+      "strategic_relevance_rationale": "New private funder, global, open to research institutions; modest amounts and short horizon, but personnel is an allowed cost and it can seed a scaling pilot (e.g., Honduras crop-modelling advisory).",
+      "technical_feasibility": 4,
+      "technical_feasibility_rationale": "Team has existing tools (site-specific crop modelling, EO pipelines) that could be packaged as an innovation with pilot results.",
+      "recommendation": "Pursue at Growth Grant (USD 100k) level with a mature, piloted digital-advisory/climate-risk tool; personnel allowed, but the 6% indirect cap is below CGIAR overhead rates - check internal approval.",
+      "potential_partners": "Not specified",
+      "next_action": "Confirm with WHH that an international organization/CGIAR center may apply and whether the 6% indirect cap applies as-is; prepare application for the 1 Jan 2027 opening; download the judging-criteria PDF.",
+      "evidence": {
+        "deadline_quote": "Apply between January 1st – February 15th 2027.",
+        "eligibility_quote": "Non-profit or non-governmental organizations from any country* ... academic or research institutions ... Individuals are not eligible to apply.",
+        "status_quote": "Applications open Jan 1, 2027.",
+        "staff_costs_quote": "The Award Funds may be used for direct expenses such as personnel ... the aggregate amount of indirect costs does not exceed 6% of the total Award Funds."
+      },
+      "unverified_fields": [
+        "duration",
+        "international_orgs_eligible",
+        "deadline_timezone",
+        "innovation focus area domains (shown only as a diagram)"
+      ],
+      "verification_notes": "Loaded welthungerhilfe.org/global-food-system-challenge (+FAQ), /your-application and seedingthefuture.org/challenge on 2026-12-02. Distinct from the MIT Solve 'Seeding the Future Prize' rejected in Nov 2026."
+    },
+    {
+      "title": "Leopold Bachmann (L.B.) Foundation - Agroecology International: rolling funding applications (India, Cambodia, Malawi, Zambia, Zimbabwe, Bolivia, Ecuador, Peru)",
+      "funder": "L.B. Foundation (Leopold Bachmann Stiftung), Zurich",
+      "funder_type": "foundation",
+      "program": "Agroecology International",
+      "opportunity_type": "grant",
+      "themes": [
+        "climate_smart_ag",
+        "multifunctional_landscapes",
+        "smallholders",
+        "food_security",
+        "biodiversity"
+      ],
+      "url": "https://lb-foundation.ch/en/funding/submit-a-funding-application",
+      "source_urls": [
+        "https://lb-foundation.ch/en/focus/agroecology-international",
+        "https://lb-foundation.ch/en/funding/funding-criteria",
+        "https://lb-foundation.ch/en/funding/funding-guidelines",
+        "https://lb-foundation.ch/en/funding/application-process"
+      ],
+      "status": "rolling",
+      "status_basis": "official",
+      "published_date": "Not specified",
+      "deadline": null,
+      "deadline_timezone": "Not specified",
+      "deadline_text": "No deadline stated; three-phase online process (project outline -> full proposal -> funding agreement) via the application portal.",
+      "funding_amount_min": null,
+      "funding_amount_max": null,
+      "currency": "CHF",
+      "funding_text": "Foundation 'covers a maximum of 60% of the total project budget'; no fixed amount stated on official pages.",
+      "duration": "Up to 3 years for new partnerships in Agroecology International (2 years for other areas).",
+      "duration_months_max": 36,
+      "covers_staff_costs": "yes",
+      "support_type": "project_funding",
+      "eligible_applicants": "Organizations (not individuals) that are legally recognized, well established (operating at least three years), well rooted locally, with stable structures, transparent and measuring impact.",
+      "eligible_countries": "Asia: India, Cambodia; Africa: Malawi, Zambia, Zimbabwe; South America: Bolivia, Ecuador, Peru. Colombia and Venezuela closed to new projects.",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "Foundation prioritises 'locally rooted organizations'; best route is a local implementing partner (farmer organisation/NGO in Peru, Ecuador, Bolivia, India or Malawi/Zambia/Zimbabwe) leading, with the Alliance providing applied research, EO-based monitoring and knowledge exchange. Colombia closed to new projects.",
+      "lead_applicant_requirements": "Legally recognized organization operating >=3 years, locally rooted; project must not have been running more than 6 months at application.",
+      "geographic_restrictions": "Only the focus countries listed above.",
+      "consortium_required": "optional",
+      "consortium_details": "Applicant may differ from implementing organization (rules apply for new implementers).",
+      "cofunding_required": "yes",
+      "cofunding_details": "Foundation covers max 60% of total project budget; remainder from other sources.",
+      "eligible_activities": "Agroecological and agroforestry practices integrating indigenous knowledge; market access and inclusive territorial market systems; knowledge exchange; 'applied research, knowledge transfer, and shared learning processes'. Excludes individuals, one-off measures, budget deficits/ongoing operational costs, emergency relief, pure infrastructure.",
+      "required_documents": "Project outline (phase 1), detailed project documentation (phase 2), funding-agreement information (phase 3) via portal.",
+      "application_procedure": "Register on application.lb-foundation.ch; submit outline; if invited, full proposal; then funding agreement.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 2,
+      "scientific_alignment_rationale": "Agroecology/agroforestry implementation with applied research; EO/AI and modelling would be a supporting monitoring component, not the core.",
+      "strategic_relevance": 3,
+      "strategic_relevance_rationale": "Multi-year (3-yr) funding with salaries eligible in Andean, South Asian and Southern African countries where the Alliance works; partner-led model fits the Alliance agroecology/landscape portfolio.",
+      "technical_feasibility": 3,
+      "technical_feasibility_rationale": "Feasible with a local partner; Alliance contributes landscape monitoring and impact measurement.",
+      "recommendation": "Worth a partner-led outline (e.g., Peru/Ecuador Andean agroecology or Malawi/Zambia agroforestry) where the Alliance adds EO-based monitoring and impact measurement; not a fit for the Alliance as sole lead.",
+      "potential_partners": "Local farmer organisations/NGOs in Peru, Ecuador, Bolivia, Malawi, Zambia; Swissaid (existing L.B. partner).",
+      "next_action": "Email info@lb-foundation.ch to ask whether an international research organization can apply or act as implementing partner, typical grant size, and whether research components are fundable; identify a local partner.",
+      "evidence": {
+        "deadline_quote": "(No deadline on official pages) 'Please submit your project outline via the application portal.'",
+        "eligibility_quote": "legally recognized and well established (operating for at least three years) ... well rooted locally",
+        "status_quote": "South America: Bolivia, Ecuador, Peru, Colombia and Venezuela (both closed to new projects)",
+        "staff_costs_quote": "Funded salaries must be based on local conditions, job requirements and the respective employees' qualifications."
+      },
+      "unverified_fields": [
+        "funding_amount_max",
+        "international_orgs_eligible",
+        "deadline"
+      ],
+      "verification_notes": "Loaded lb-foundation.ch pages (home, agroecology-international, funding-criteria, funding-guidelines, application-process, submit-a-funding-application) on 2026-12-02. Lead found via Kindora; Kindora's 'up to USD 125,000' figure NOT confirmed on official pages and not used."
+    },
+    {
+      "title": "Food Planet Prize - year-round nominations (self-nomination allowed) for food-system initiatives",
+      "funder": "Curt Bergfors Foundation",
+      "funder_type": "foundation",
+      "program": "Food Planet Prize",
+      "opportunity_type": "prize",
+      "themes": [
+        "food_security",
+        "climate_smart_ag",
+        "climate_adaptation"
+      ],
+      "url": "https://foodplanetprize.org/prize/",
+      "source_urls": [
+        "https://foodplanetprize.org/"
+      ],
+      "status": "rolling",
+      "status_basis": "official",
+      "published_date": "Not specified",
+      "deadline": null,
+      "deadline_timezone": "Not specified",
+      "deadline_text": "'The nominations form is open year-round' ... 'submit your nominations before May of the current year' to have a better chance of winning the following year.",
+      "funding_amount_min": 150000,
+      "funding_amount_max": 1500000,
+      "currency": "USD",
+      "funding_text": "2026 prize: USD 1.5 million to the winner and USD 150,000 to each finalist.",
+      "duration": "Not specified",
+      "duration_months_max": null,
+      "covers_staff_costs": "Not specified",
+      "support_type": "prize",
+      "eligible_applicants": "Projects within the food system; commercial and non-commercial initiatives assessed (organisation/individual rules not specified).",
+      "eligible_countries": "Not specified (global).",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "No restriction found; an Alliance initiative (e.g., a scaled climate-advisory or agrobiodiversity programme) could be self-nominated.",
+      "lead_applicant_requirements": "Not specified",
+      "geographic_restrictions": "Not specified",
+      "consortium_required": "no",
+      "consortium_details": "Not specified",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Not specified",
+      "eligible_activities": "Projects within the food system with potential for large-scale transformation.",
+      "required_documents": "Short online nomination form; further information requested during selection.",
+      "application_procedure": "Online nomination form; selection takes slightly over 12 months; nominees may remain under consideration across multiple years.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 2,
+      "scientific_alignment_rationale": "Rewards proven, scalable food-system solutions; research tools count only if they show large-scale impact.",
+      "strategic_relevance": 3,
+      "strategic_relevance_rationale": "Very large prize; visibility for Alliance/CGIAR solutions; low cost to nominate.",
+      "technical_feasibility": 3,
+      "technical_feasibility_rationale": "Requires a mature solution with documented impact at scale (an Alliance programme rather than a single researcher's tool).",
+      "recommendation": "Low-effort nomination; coordinate with Alliance communications to nominate a flagship scaled solution before May 2027 for the 2028 cycle. Not staff/multi-year funding per se.",
+      "potential_partners": "Not specified",
+      "next_action": "Agree with Alliance leadership which initiative to nominate; submit via the online form before May 2027.",
+      "evidence": {
+        "deadline_quote": "The nominations form is open year-round.",
+        "eligibility_quote": "the Prize can only go to projects within the food system",
+        "status_quote": "Nominate yourself or someone else, it takes three minutes",
+        "staff_costs_quote": "Not specified (prize)"
+      },
+      "unverified_fields": [
+        "next-cycle theme (2027 cycle reported by press as blue foods - not confirmed on official page)",
+        "eligible_applicants detail",
+        "covers_staff_costs"
+      ],
+      "verification_notes": "Loaded foodplanetprize.org/prize/ on 2026-12-02. Press reports the 2027 cycle focuses on blue foods; next-cycle theme not stated officially."
+    },
+    {
+      "title": "Alfred P. Sloan Foundation - Exploratory Grantmaking in Technology ('AI in Science'): rolling letters of inquiry",
+      "funder": "Alfred P. Sloan Foundation",
+      "funder_type": "foundation",
+      "program": "Technology program - Exploratory Grantmaking in Technology",
+      "opportunity_type": "grant",
+      "themes": [
+        "ai_ml",
+        "open_source_software",
+        "remote_sensing"
+      ],
+      "url": "https://sloan.org/programs/digital-technology/exploratory-grantmaking-in-technology",
+      "source_urls": [
+        "https://sloan.org/grants/apply",
+        "https://sloan.org/programs/digital-technology/open-source-in-science"
+      ],
+      "status": "rolling",
+      "status_basis": "official",
+      "published_date": "Not specified",
+      "deadline": null,
+      "deadline_timezone": "Not specified",
+      "deadline_text": "'The Alfred P. Sloan Foundation makes grants year-round'; LOI responses can take 'up to 8 weeks'; 'major grants (>$250K) are approved only quarterly.'",
+      "funding_amount_min": null,
+      "funding_amount_max": null,
+      "currency": "USD",
+      "funding_text": "No range stated; six recent grants listed on the programme page range from USD 30,000 to USD 580,000.",
+      "duration": "Not specified",
+      "duration_months_max": null,
+      "covers_staff_costs": "Not specified",
+      "support_type": "project_funding",
+      "eligible_applicants": "Not specified",
+      "eligible_countries": "Not specified",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "Eligibility of non-US organizations not stated on official pages; Sloan is largely US-focused. Most realistic as partner to a US university proposal on ML/foundation-model reproducibility in Earth-observation science.",
+      "lead_applicant_requirements": "Not specified",
+      "geographic_restrictions": "Not specified",
+      "consortium_required": "no",
+      "consortium_details": "Not specified",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Not specified",
+      "eligible_activities": "'AI in Science': reproducibility and transparency of machine-learning-enabled science; foundation models versus traditional ML for discovery; 'Automation in Science' (robotics, lab/field work). Workshops, landscape analyses, prototyping, protocols and standards, proof-of-concept. (Open Source in Science sub-programme does not fund individual open-source projects.)",
+      "required_documents": "Two-page letter of inquiry by email.",
+      "application_procedure": "Email a letter of inquiry (up to two pages) to the programme; invited full proposal follows.",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 3,
+      "scientific_alignment_rationale": "Geospatial foundation models vs traditional ML for crop/land mapping and reproducibility of EO-ML science fits the 'AI in Science' framing, but the programme is about science-of-AI-in-science, not agriculture.",
+      "strategic_relevance": 2,
+      "strategic_relevance_rationale": "New funder, but US-centric and not focused on Global South agriculture; exploratory one-off grants.",
+      "technical_feasibility": 4,
+      "technical_feasibility_rationale": "Researcher has direct expertise in EO deep learning and could lead a benchmarking/reproducibility study.",
+      "recommendation": "Only pursue via a joint LOI with a US university partner on reproducibility/benchmarking of geospatial foundation models for agriculture; low priority.",
+      "potential_partners": "Not specified",
+      "next_action": "Ask Sloan programme staff by email whether non-US international organizations are eligible; scope a 2-page LOI with a US academic partner.",
+      "evidence": {
+        "deadline_quote": "The Alfred P. Sloan Foundation makes grants year-round",
+        "eligibility_quote": "Not all programs accept unsolicited inquiries. (Non-US eligibility not stated.)",
+        "status_quote": "Interested grantseekers should email a letter of inquiry.",
+        "staff_costs_quote": "Not specified"
+      },
+      "unverified_fields": [
+        "eligible_countries",
+        "international_orgs_eligible",
+        "covers_staff_costs",
+        "funding_amount_max",
+        "duration"
+      ],
+      "verification_notes": "Loaded sloan.org/grants/apply and programme pages on 2026-12-02. The Nov 2026 bundle rejection of Sloan ('no open calls') is superseded for this programme: it invites LOIs, though fit and international eligibility are uncertain."
+    },
+    {
+      "title": "Stiftung fiat panis (successor to the Eiselen Foundation) - food-security research projects: informal rolling applications",
+      "funder": "Stiftung fiat panis (Ulm)",
+      "funder_type": "foundation",
+      "program": "Forschungsprojekte (research projects)",
+      "opportunity_type": "research_award",
+      "themes": [
+        "food_security",
+        "smallholders",
+        "climate_smart_ag"
+      ],
+      "url": "http://www.stiftung-fiat-panis.de/de/forschung/anfrage-und-antraege",
+      "source_urls": [
+        "http://www.stiftung-fiat-panis.de/de/forschung/forschungsprojekte"
+      ],
+      "status": "rolling",
+      "status_basis": "official",
+      "published_date": "Not specified",
+      "deadline": null,
+      "deadline_timezone": "Not specified",
+      "deadline_text": "No fixed deadline; 'Wir brauchen mindestens einen Monat zum Prüfen Ihrer Unterlagen.'",
+      "funding_amount_min": null,
+      "funding_amount_max": null,
+      "currency": "EUR",
+      "funding_text": "Not specified on official page (a 2022 special call offered EUR 25,000-50,000 per project - historical only).",
+      "duration": "Not specified",
+      "duration_months_max": null,
+      "covers_staff_costs": "Not specified",
+      "support_type": "project_funding",
+      "eligible_applicants": "'Anträge für Forschungsprojekte können von Professoren, Institutionsleitern, Doktorandenbetreuern u. ä. gestellt werden'; applicant should hold a doctorate. Not funded: study in Germany, individual doctoral/postdoctoral scholarships, grants to private individuals.",
+      "eligible_countries": "Not specified (no country restriction stated; past special calls restricted to German institutions).",
+      "international_orgs_eligible": "unclear",
+      "cgiar_eligible": "unclear",
+      "cgiar_eligibility_notes": "No explicit German-institution requirement on the current page, but recent special calls (2022, 2026) were for German institutions; safest route is a German partner (Univ. Hohenheim, ZEF Bonn) applying with the Alliance as field partner.",
+      "lead_applicant_requirements": "PhD holder in a supervisory/leadership role (professor, institute head, doctoral supervisor).",
+      "geographic_restrictions": "Not specified",
+      "consortium_required": "no",
+      "consortium_details": "Not specified",
+      "cofunding_required": "Not specified",
+      "cofunding_details": "Not specified",
+      "eligible_activities": "Innovative research projects in food security; projects not yet carried out. Master's scholarships mostly for research stays in developing countries.",
+      "required_documents": "Informal 2-page sketch (title, summary, methods, relevance for food security, cost and time plan, supervisor's name); researcher CV; supervisor's report (Gutachten).",
+      "application_procedure": "Informal submission; reviewed by a three-member research committee (Forschungsbeirat).",
+      "eligibility_assessment": "potentially_eligible",
+      "scientific_alignment": 3,
+      "scientific_alignment_rationale": "Food-security research broadly; crop modelling/EO for smallholder food security fits.",
+      "strategic_relevance": 2,
+      "strategic_relevance_rationale": "Small grants, mostly student/field research; useful to co-fund MSc/PhD students working with the Alliance rather than staff.",
+      "technical_feasibility": 4,
+      "technical_feasibility_rationale": "Low-effort 2-page sketch.",
+      "recommendation": "Low priority; use to co-fund a German MSc/PhD student's field research with the Alliance (e.g., with Univ. Hohenheim). Not a staff-salary source.",
+      "potential_partners": "Univ. Hohenheim (Hans-Ruthenberg-Institut), ZEF Bonn.",
+      "next_action": "Email the foundation to confirm whether non-German institutions can apply and the typical budget ceiling.",
+      "evidence": {
+        "deadline_quote": "Wir brauchen mindestens einen Monat zum Prüfen Ihrer Unterlagen.",
+        "eligibility_quote": "Anträge für Forschungsprojekte können von Professoren, lnstitutionsleitern, Doktorandenbetreuern u. ä. gestellt werden.",
+        "status_quote": "Das Antragsverfahren ist formlos",
+        "staff_costs_quote": "Not specified"
+      },
+      "unverified_fields": [
+        "funding_amount_max",
+        "covers_staff_costs",
+        "eligible_countries",
+        "duration"
+      ],
+      "verification_notes": "Loaded stiftung-fiat-panis.de research pages (German) on 2026-12-02; English page returned 404. Lead via Kindora."
+    }
+  ],
+  "monitor_sources": [
+    {
+      "funder": "Seeding The Future Foundation / Welthungerhilfe",
+      "name": "Global Food System Challenge",
+      "url": "https://www.welthungerhilfe.org/global-food-system-challenge",
+      "type": "html",
+      "why": "Annual challenge (USD 25k-250k; personnel eligible); 2027 window 1 Jan-15 Feb 2027."
+    },
+    {
+      "funder": "L.B. Foundation (Leopold Bachmann Stiftung)",
+      "name": "Agroecology International",
+      "url": "https://lb-foundation.ch/en/focus/agroecology-international",
+      "type": "html",
+      "why": "Rolling, up to 3-year agroecology grants (salaries eligible, max 60% of budget) in India, Cambodia, Malawi, Zambia, Zimbabwe, Bolivia, Ecuador, Peru; watch for Colombia reopening."
+    },
+    {
+      "funder": "Curt Bergfors Foundation",
+      "name": "Food Planet Prize",
+      "url": "https://foodplanetprize.org/prize/",
+      "type": "html",
+      "why": "Year-round nominations; USD 1.5M winner; check annual theme."
+    },
+    {
+      "funder": "Alfred P. Sloan Foundation",
+      "name": "Exploratory Grantmaking in Technology (AI in Science)",
+      "url": "https://sloan.org/programs/digital-technology/exploratory-grantmaking-in-technology",
+      "type": "html",
+      "why": "Rolling LOIs on AI/foundation models in science; watch for international eligibility statements."
+    },
+    {
+      "funder": "Stiftung fiat panis",
+      "name": "Research projects / special calls",
+      "url": "http://www.stiftung-fiat-panis.de/de/forschung/forschungsprojekte",
+      "type": "html",
+      "why": "Rolling food-security research support and occasional special calls (German-institution leads)."
+    },
+    {
+      "funder": "Prince Albert II of Monaco Foundation",
+      "name": "Submit a project (annual call)",
+      "url": "https://fpa2.org/en/submit-a-project",
+      "type": "html",
+      "why": "Annual pre-application session (2026: 1-30 June; funding from 2028) on climate, biodiversity, water/desertification incl. Least Developed Countries; next session not yet announced."
+    },
+    {
+      "funder": "National Geographic Society",
+      "name": "Grants and investments (RFP model)",
+      "url": "https://www.nationalgeographic.org/society/grants-and-investments/",
+      "type": "html",
+      "why": "Moved to time-bound RFPs; 'We don't currently have any open opportunities' (2026-12-02)."
+    },
+    {
+      "funder": "Fundación BBVA",
+      "name": "Frontiers of Knowledge Awards (Climate Change and Environmental Sciences)",
+      "url": "https://www.premiosfronterasdelconocimiento.es/",
+      "type": "html",
+      "why": "XIX edition closed; XX edition call (nominations typically Jan-June) not yet published. Prize, not staff funding."
+    },
+    {
+      "funder": "The Earthshot Prize",
+      "name": "How the Earthshot Prize works",
+      "url": "https://earthshotprize.org/the-prize/how-the-earthshot-prize-works/",
+      "type": "html",
+      "why": "GBP 1M prizes; nomination only via official nominators."
+    },
+    {
+      "funder": "WRI / Global Nature Watch (ex-Global Forest Watch)",
+      "name": "Small Grants Fund",
+      "url": "https://globalnaturewatch.org/grants-and-fellowships/apply/",
+      "type": "html",
+      "why": "2026 call closed 6 Feb 2026; next call date not announced; civil-society focus, small grants for forest/land monitoring."
+    },
+    {
+      "funder": "Stiftung Mercator",
+      "name": "Information for applicants",
+      "url": "https://stiftung-mercator.de/en/how-we-support/information-for-applicants",
+      "type": "html",
+      "why": "Rolling applications but excludes 'International projects with no discernible relevance to Germany'; watch Climate-resilient Society calls."
+    }
+  ],
+  "rejected_leads": [
+    {
+      "title": "Margaret A. Cargill Philanthropies (Environment)",
+      "url": "https://www.macphilanthropies.org/about/",
+      "reason": "Invitation-based grantmaking; no open call (official page not loaded directly; consistent across sources)."
+    },
+    {
+      "title": "William and Flora Hewlett Foundation - Environment",
+      "url": "https://hewlett.org/programs/environment",
+      "reason": "Environment Program no longer accepting unsolicited LOIs; no open RFP found; strategy under review in 2026."
+    },
+    {
+      "title": "ClimateWorks Foundation - Adaptation and Resilience Fund RFPs",
+      "url": "https://www.climateworks.org/programs/adaptation-and-resilience/fund/",
+      "reason": "Closed: 'This RFP is closed as of September 19, 2025'; no new RFP listed."
+    },
+    {
+      "title": "Skoll Foundation / Skoll Awards",
+      "url": "https://skoll.org/",
+      "reason": "Only nominations solicited from partner network; 'must reject all unsolicited nominations and referrals'."
+    },
+    {
+      "title": "Coefficient Giving (ex-Open Philanthropy) RFPs",
+      "url": "https://coefficientgiving.org/",
+      "reason": "Open/recent RFPs are on AI safety, biosecurity, forecasting, farm animal welfare, global health (Launchpad Funds) - none on climate adaptation/agriculture R&D."
+    },
+    {
+      "title": "Grantham Foundation / Sall Family Foundation / Porticus / Ballmer Group / Walton Family Foundation",
+      "url": "https://www.kindora.co/en/funders/sall-family-foundation",
+      "reason": "Invitation-only or out of scope (Ballmer US-only; Walton LAC = oceans/fisheries); no official open call found."
+    },
+    {
+      "title": "Schmidt Sciences opportunities",
+      "url": "https://www.schmidtsciences.org/opportunities/",
+      "reason": "No open call listed on 2026-12-02 ('We proactively seek out grant opportunities and do not accept unsolicited proposals'); VICC Phase 2 and VESRI calls closed Aug/Sep 2026."
+    },
+    {
+      "title": "Gordon and Betty Moore / David and Lucile Packard / Bloomberg Philanthropies",
+      "url": "https://www.packard.org/insights/news/",
+      "reason": "No open agriculture/climate call: Moore only aquatic symbiosis call; Packard only 'Reimagining Science's Social Compact' LOI (not relevant); Bloomberg no open RFP."
+    },
+    {
+      "title": "Arcadia Fund partner-run programmes",
+      "url": "https://arcadiafund.org.uk/grants-programmes",
+      "reason": "No direct applications; partner programmes are Europe-focused restoration/rivers, journalism or endangered culture - not relevant."
+    },
+    {
+      "title": "Fondation Ensemble calls for projects",
+      "url": "https://www.fondationensemble.org/",
+      "reason": "Last visible call is 2021; no current call found."
+    },
+    {
+      "title": "Fondation de France - Pafao (West African family farming)",
+      "url": "https://fondationdefrance.org/images/pdf/2025_aap_fdf/pafao25FR.pdf",
+      "reason": "2027 edition not published; programme targets West African farmer organisations (with CFSI), not research institutes."
+    },
+    {
+      "title": "Agropolis Fondation",
+      "url": "https://www.agropolis-fondation.fr/",
+      "reason": "No call since 2024 (per Oct 2026 review); small mobility grants."
+    },
+    {
+      "title": "Tinker Foundation institutional grants",
+      "url": "https://www.tinker.org/",
+      "reason": "Focus on democratic governance and education; 2026 cycle closed (per Oct 2026 review)."
+    },
+    {
+      "title": "Fundación Mapfre - Ayudas a la Investigación Ignacio H. de Larramendi 2026",
+      "url": "https://www.fundacionmapfre.org/media/premios-ayudas/investigacion-ignacio-larramendi/bases-larramendi-es-2026.pdf",
+      "reason": "Closed 22 Oct 2026; themes health promotion and insurance only; max EUR 30k."
+    },
+    {
+      "title": "Fundación Ramón Areces (CVM national competition, postdoc abroad)",
+      "url": "https://www.fundacionareces.es/",
+      "reason": "For Spanish centres / Spanish researchers; 2026 calls closed."
+    },
+    {
+      "title": "Leverhulme Trust Visiting Professorships",
+      "url": "https://www.leverhulme.ac.uk/",
+      "reason": "UK institution applies to host an eminent overseas researcher (3-12 months); does not fund Alliance staff; next round dates only from secondary sources."
+    },
+    {
+      "title": "Royal Society (UK) FLAIR / International Exchanges; Royal Society Te Aparangi Catalyst",
+      "url": "https://royalsociety.org/grants/flair",
+      "reason": "FLAIR page archived; other schemes require UK/NZ lead and are small."
+    },
+    {
+      "title": "Rufford Small Grants",
+      "url": "https://www.ruffordsmallgrants.org/",
+      "reason": "Individual early-career conservationists, GBP 7-18k; not institutional staff/multi-year funding."
+    },
+    {
+      "title": "Velux / Villum / Carlsberg / Jacobs Foundations",
+      "url": "https://villumfonden.dk/en/page/all-grant-areas",
+      "reason": "Danish/Swiss-centred eligibility or out-of-scope themes (marine Denmark, children's learning)."
+    },
+    {
+      "title": "Achmea Foundation Impact Fund (Sub-Saharan Africa food security)",
+      "url": "https://www.achmeafoundation.nl/impact-fund/aanvraag-indienen",
+      "reason": "'Alleen organisaties die gevestigd zijn in Nederland komen in aanmerking' (Dutch ANBI NGOs only); Alliance only via a Dutch NGO."
+    },
+    {
+      "title": "Keeling Curve Prize",
+      "url": "https://www.climatecurve.org/kcp",
+      "reason": "Mitigation-focused (USD 50k each, applications close January 15); low fit with adaptation/EO research; no staff/multi-year support."
+    },
+    {
+      "title": "Fiat panis 2026 special call (German institutions)",
+      "url": "https://myresearchconnect.com/foundation-fiat-panis-seeks-innovative-projects-in-global-food-security/",
+      "reason": "Closed 15 Aug 2026; German universities/non-profits only (secondary source)."
+    },
+    {
+      "title": "Earthshot Prize 2027",
+      "url": "https://earthshotprize.org/the-prize/how-the-earthshot-prize-works/",
+      "reason": "Nomination only via official nominators; no direct application (added to monitor)."
+    },
+    {
+      "title": "Frontiers Planet Prize 2027",
+      "url": "https://www.frontiersplanetprize.org/",
+      "reason": "Nominations via national representative bodies closed Oct-Dec 2026; individual researcher prize."
+    },
+    {
+      "title": "Fondation Hoffmann",
+      "url": "https://www.fundraiso.com/en/organisations/fondation-hoffmann",
+      "reason": "No evidence of environment/agriculture grantmaking or open calls."
+    }
+  ]
+}

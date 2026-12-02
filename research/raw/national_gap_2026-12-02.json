@@ -1,0 +1,216 @@
+{
+  "group": "national_gap",
+  "searched_on": "2026-12-02",
+  "opportunities": [
+    {
+      "title": "UAE Research Program for Rain Enhancement Science (UAEREP) - 7th Cycle (2027) research grants (foreign non-profits eligible; up to USD 1.5M / 3 years)",
+      "funder": "National Center of Meteorology (NCM), United Arab Emirates",
+      "funder_type": "national_agency",
+      "program": "UAEREP 7th Cycle Program Solicitation",
+      "opportunity_type": "grant",
+      "themes": [
+        "climate_adaptation",
+        "ai_ml",
+        "remote_sensing",
+        "climate_data_infrastructure"
+      ],
+      "url": "https://www.uaerep.ae/section/outreach/applicants/solicitation?nID=2028&locale=en",
+      "source_urls": [
+        "https://assets.ncm.gov.ae/assets/uaerep-2026-solicitation-c7.pdf",
+        "https://www.uaerep.ae/"
+      ],
+      "status": "upcoming",
+      "status_basis": "official",
+      "published_date": "Not specified",
+      "deadline": "2027-03-12T23:59",
+      "deadline_timezone": "GMT",
+      "deadline_text": "Portal Opening Date: December 08, 2026; Registration: Required before pre-proposal submission, Please register by March 05, 2027; Pre-Proposal: Required, Due Date: March 12, 2027 by Midnight Greenwich Mean Time (GMT); Full Proposal: Invitation Only, Due Date: August 28, 2027 by Midnight GMT",
+      "funding_amount_min": null,
+      "funding_amount_max": 1500000,
+      "currency": "USD",
+      "funding_text": "The 7th Cycle total available funding of USD 3M will be distributed among up to [five projects]: Category 1 <= USD 500k for 1-year project periods; Category 2 <= USD 1M for 2-year project periods; Category 3 <= USD 1.5M for 3-year project periods (three annual payments <= USD 500k). Indirect Cost (F&A): a maximum of 20% of the budgeted direct costs.",
+      "duration": "Cooperative Agreement - anticipated commitment of one to three years",
+      "duration_months_max": 36,
+      "covers_staff_costs": "Not specified",
+      "support_type": "project_funding",
+      "eligible_applicants": "Domestic (UAE) or foreign, public or private, non-profit or for-profit organizations; PI must have substantial research and management experience in the field; one award per organization and per PI per cycle.",
+      "eligible_countries": "Any country (no country restriction stated)",
+      "international_orgs_eligible": "yes",
+      "cgiar_eligible": "yes",
+      "cgiar_eligibility_notes": "Solicitation states foreign non-profit organizations are eligible to receive the cooperative agreement award, so the Alliance (CIAT or Bioversity) could lead or be a subawardee (lead institution pays collaborators via Subcontracts/Subawards). Practical fit requires a cloud-physics/atmospheric-science partner; the Alliance would most plausibly join as co-PI on AI/data, remote sensing or water/agriculture impact components.",
+      "lead_applicant_requirements": "Lead institution registers on the online portal (with <=500-word scope description) at least one week before the pre-proposal deadline; must demonstrate access to necessary facilities and agree to Program Secretariat fiscal arrangements.",
+      "geographic_restrictions": "None stated for applicants; research focus is rain enhancement for arid/semi-arid regions (UAE / Arabian Peninsula priority, e.g., SRT on Middle East reanalysis).",
+      "consortium_required": "optional",
+      "consortium_details": "Multi-institutional teams valued in review ('a demonstrated institutional commitment by the lead organization and any partnering institutions'); collaborating institutions submit separate budget sheets.",
+      "cofunding_required": "no",
+      "cofunding_details": "Not required; if additional support beyond UAEREP is needed, PI must document availability of those funds. Proposals must not already be funded or under review elsewhere.",
+      "eligible_activities": "Research in five thrust areas: Optimized Seeding Materials; Novel Cloud Formation/Rain Enhancement Systems; Unmanned Aerial Systems; Limited-Area Climate Interventions; Advanced Models, Software and Data (incl. hybrid physics+AI, AI weather/foundation models representing seeding effects, data assimilation, causal ML, remote sensing for detection/validation).",
+      "required_documents": "Portal registration; pre-proposal; (if invited) full proposal incl. budget and budget justification (Excel template per year and cumulative, collaborator budget sheets), conflict of interest form, senior personnel list.",
+      "application_procedure": "Two-stage via UAEREP online portal: register by 5 Mar 2027, pre-proposal by 12 Mar 2027 (midnight GMT); invited full proposals by 28 Aug 2027.",
+      "eligibility_assessment": "confirmed_eligible",
+      "scientific_alignment": 2,
+      "scientific_alignment_rationale": "Core topic is cloud seeding/rain enhancement (atmospheric science), not agriculture; overlap limited to the 'Advanced Models, Software and Data' thrust (AI/foundation weather models, causal ML, remote sensing validation) and the 'Limited-Area Climate Interventions' thrust, which echoes the researcher's Degrees Initiative climate-intervention impact work.",
+      "strategic_relevance": 2,
+      "strategic_relevance_rationale": "New Gulf donor relationship and dryland water-security angle, but geography (Arabian Peninsula) is outside Alliance LAC/Africa/Asia priorities; ICBA (Dubai) is a natural CGIAR-adjacent partner.",
+      "technical_feasibility": 2,
+      "technical_feasibility_rationale": "Alliance lacks cloud-microphysics/seeding expertise; feasible only as AI/EO/data partner in a consortium led by an atmospheric-science group.",
+      "recommendation": "Low-to-medium priority. Worth a pre-proposal only if a strong atmospheric-science lead (e.g., a group that has held UAEREP awards) wants an AI/EO/impact partner; the grant is sizable (up to USD 1.5M over 3 years) and explicitly open to foreign non-profits.",
+      "potential_partners": "Previous UAEREP awardee groups (e.g., University of Hohenheim, NCAR, University of Reading), ICBA (Dubai), Khalifa University.",
+      "next_action": "Re-check the portal once it opens (8 Dec 2026); confirm with the Program Secretariat that personnel salaries are allowable and how an international organization signs the cooperative agreement; identify an atmospheric-science lead before registering by 5 Mar 2027.",
+      "evidence": {
+        "deadline_quote": "Pre-Proposal:  Required, Due Date: March 12, 2027 by Midnight Greenwich Mean Time (GMT)",
+        "eligibility_quote": "Domestic (UAE) or foreign, public or private, non-profit or for-profit organizations are eligible to receive this cooperative agreement award.",
+        "status_quote": "Portal Opening Date: December 08, 2026",
+        "staff_costs_quote": "Not specified - solicitation only states 'The award is restricted to a maximum of 20% overhead for any institution, and budget items related to fees or profits will not be allowed.'"
+      },
+      "unverified_fields": [
+        "covers_staff_costs",
+        "published_date"
+      ],
+      "verification_notes": "Loaded www.uaerep.ae home page on 2026-12-02 ('7th Cycle Solicitation ... USD 3 million UAEREP 7th Cycle', 'Download PDF') and the official 57-page solicitation PDF at assets.ncm.gov.ae; quotes from PDF cover page, Section V (Eligibility) and 'Allowable Uses of Award Funds'. Personnel-cost eligibility is not explicitly stated (budget template available only via portal, opening 8 Dec 2026)."
+    }
+  ],
+  "monitor_sources": [
+    {
+      "funder": "National Center of Meteorology (UAE)",
+      "name": "UAEREP applicants - solicitation / timeline",
+      "url": "https://www.uaerep.ae/section/outreach/applicants/solicitation?nID=2028&locale=en",
+      "type": "html",
+      "why": "Annual cycles open to foreign organizations (USD 0.5-1.5M, 1-3 yr); 7th cycle portal opens 2026-12-08, pre-proposals due 2027-03-12."
+    },
+    {
+      "funder": "PROCIENCIA / CONCYTEC (Peru)",
+      "name": "PROCIENCIA call calendar 2027 (JSON feed behind calendario.prociencia.gob.pe)",
+      "url": "https://calendario.prociencia.gob.pe/calendario/data?id_calendario=5",
+      "type": "api",
+      "why": "Official 2027 calendar (15 calls) with open/close dates; 'Desafios para la solucion de Prioridades Nacionales' and postdoc incorporation (Apr 2027) not yet published. Peruvian legal entities lead; CIAT only as associated partner."
+    },
+    {
+      "funder": "ANID (Chile)",
+      "name": "ANID concursos (Fortalecimiento de la CTCi y Colaboracion Internacional)",
+      "url": "https://anid.cl/concursos/",
+      "type": "html",
+      "why": "International cooperation / AmSud calls (Climat AmSud 2026 closed Oct 2026; 2027 round not announced). Blocks default fetchers (403) - needs browser user-agent."
+    },
+    {
+      "funder": "CNPq (Brazil)",
+      "name": "CNPq chamadas",
+      "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas",
+      "type": "html",
+      "why": "International chamadas (ProAfrica, BRICS STI, bilateral) with climate/food themes; Brazilian PI required, CIAT as foreign partner."
+    },
+    {
+      "funder": "CONFAP (Brazil)",
+      "name": "CONFAP editais / international calls",
+      "url": "https://confap.org.br/pt/editais",
+      "type": "html",
+      "why": "FAP-consortium international calls (CDTI, WBI, MSCA, Amazonia+10 'Desafios da Amazonia'); next rounds expected 2027."
+    },
+    {
+      "funder": "National Research Fund Kenya",
+      "name": "NRF Kenya grants portal - all calls",
+      "url": "https://grantsportal.nrf.go.ke/all_calls.php",
+      "type": "html",
+      "why": "Lists all NRF Kenya calls with status; all closed as of 2026-12-02; Kenyan institutions lead."
+    },
+    {
+      "funder": "MinCiencias (Colombia)",
+      "name": "MinCiencias news (OCAD CTeI / SGR plan de convocatorias 2027-2028)",
+      "url": "https://minciencias.gov.co/sala-de-prensa/noticias",
+      "type": "html",
+      "why": "New SGR biennium plan (2027-2028) and post-Conv. 56 calls will be announced here first; no 2027 plan published as of 2026-12-02."
+    }
+  ],
+  "rejected_leads": [
+    {
+      "title": "MinCiencias new convocatorias after Conv. 53-56 / SGR plan de convocatorias 2027-2028",
+      "url": "https://minciencias.gov.co/convocatorias/todas",
+      "reason": "No new call after Conv. 54-56 and no 2027-2028 SGR plan published (listing loaded 2026-12-02; latest entries 53-56 and health call 1, all closed or in evaluation; Conv. 54/55 closed 13 Nov 2026, final results 10 Dec 2026)."
+    },
+    {
+      "title": "MinCiencias 'Milagro del Conocimiento' (Nov 2026)",
+      "url": "https://minciencias.gov.co/node/9639",
+      "reason": "Not funding: company visibility/showcase intake."
+    },
+    {
+      "title": "MinCiencias ColombIA Inteligente / MinTIC AI calls 2026",
+      "url": "https://minciencias.gov.co/convocatorias/convocatoria-colombia-inteligente-2026",
+      "reason": "Closed (Apr 2026); no new Colombian AI/bioeconomy research call found."
+    },
+    {
+      "title": "Fondo Accion convocatorias",
+      "url": "https://fondoaccion.org/convocatorias/",
+      "reason": "Only jobs, consultancies and procurement as of 2026-12-02; no research grant calls."
+    },
+    {
+      "title": "Agrosavia-linked calls 2026",
+      "url": "https://www.agrosavia.co",
+      "reason": "No official open partner/funding call found."
+    },
+    {
+      "title": "ANID IDeA I+D 2027 / Startup CTCI 2027",
+      "url": "https://anid.cl/concursos/",
+      "reason": "Open (close 12/14 Jan 2027) but restricted to Chilean institutions/companies; no international-org eligibility."
+    },
+    {
+      "title": "STIC/MATH/CLIMAT AmSud 2026",
+      "url": "https://euraxess.ec.europa.eu/worldwide/lac/news/france-stic-amsud/math-amsud/climat-amsud-2026-regional-programmes",
+      "reason": "Closed (coordinator submission 15 Oct 2026); mobility-only; 2027 round not announced."
+    },
+    {
+      "title": "CONICET PIP 2026-2028 / Agencia I+D+i PICT",
+      "url": "https://www.conicet.gov.ar/convocatoria-a-proyectos-de-investigacion-plurianuales-2026-2028/",
+      "reason": "PIP closed 16 Nov 2026 and requires at least 3 CONICET researchers; no current PICT call found (programme being redesigned)."
+    },
+    {
+      "title": "Amazonia+10 / CONFAP 'Programa Desafios da Amazonia'",
+      "url": "https://fapesp.br/18249/chamada-de-propostas-programa-desafios-da-amazonia",
+      "reason": "Pre-proposals closed 1 Sep 2026 (final proposals 8 Dec only for invited); Brazilian ICT networks."
+    },
+    {
+      "title": "PROCIENCIA (Peru) 2027 calls currently open (Desarrollo Tecnologico, Articulacion con el Sector Productivo, CDTI Espana)",
+      "url": "https://calendario.prociencia.gob.pe/",
+      "reason": "Technology-transfer/company-oriented, Peruvian legal entities as applicants; Investigacion Aplicada a Prioridades closed 19 Nov 2026."
+    },
+    {
+      "title": "SENACYT Panama / FONACYT Guatemala / SENESCYT Ecuador 2026-2027",
+      "url": "https://www.senacyt.gob.pa",
+      "reason": "No open research-project call verified; mostly scholarships; national institutions only."
+    },
+    {
+      "title": "SECIHTI (Mexico) ECOS Nord 2026 / Convocatoria Nacional 2026",
+      "url": "https://secihti.mx",
+      "reason": "Mexican institutions only; no international-org eligibility; no 2027 call found."
+    },
+    {
+      "title": "NRF South Africa Multilateral Call / Italy-South Africa ISARP 2027-2029",
+      "url": "https://www.esteri.it/wp-content/uploads/2026/10/Call_Italy_SouthAfrica_2027_2029-finale.pdf",
+      "reason": "Closed (25 Sep 2026 and 25 Nov 2026); SA/Italian institution PIs."
+    },
+    {
+      "title": "NRF Kenya calls",
+      "url": "https://grantsportal.nrf.go.ke/all_calls.php",
+      "reason": "All listed calls closed; Kenyan institutions only."
+    },
+    {
+      "title": "USDA FAS Borlaug / Cochran Fellowships FY2027; USDA NIFA AFRI; NSF international programs",
+      "url": "https://simpler.grants.gov/opportunity/bd5eb2ec-d0c0-4137-b0f2-185f37785dee",
+      "reason": "No FY2027 Borlaug/Cochran opportunity posted (FY2026 closed 14 Aug 2026; US institutions apply, fellows nominated via FAS); AFRI excludes foreign/international orgs; NSF funds US side only. fas.usda.gov blocks automated access (403)."
+    },
+    {
+      "title": "Taiwan ICDF",
+      "url": "https://www.icdf.org.tw",
+      "reason": "No open call for proposals found; projects are bilateral government-to-government."
+    },
+    {
+      "title": "ICBA / Mohamed bin Zayed initiatives (Al Miyah Challenge, Khalifa and Sheikh Mansour awards)",
+      "url": "https://biosaline.org/about-icba/requests/project-collaboration-request",
+      "reason": "ICBA has only a collaboration/technology-testing request form; MBZ Water Initiative challenge closed (finalists announced); others are prizes, not staff funding."
+    },
+    {
+      "title": "KAUST Global Fellowship Program Call 2027",
+      "url": "https://kgfp.kaust.edu.sa/how-to-apply",
+      "reason": "Individual postdoc at KAUST (PhD after Jan 2023), concept notes closed 1 Oct 2026; not an institutional grant. No KACST/RDIA international call found."
+    }
+  ]
+}

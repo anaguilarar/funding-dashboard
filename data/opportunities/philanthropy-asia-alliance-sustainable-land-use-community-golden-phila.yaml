@@ -1,0 +1,109 @@
+id: philanthropy-asia-alliance-sustainable-land-use-community-golden-phila
+title: 'Philanthropy Asia Alliance - Sustainable Land Use Community (SLC) Grant Call for Southeast Asia
+  (Temasek Foundation, Rockefeller Foundation, Golden Philanthropies, NO.17): regenerative rice, cocoa,
+  palm oil, horticulture and nature-based solutions'
+funder: 'Philanthropy Asia Alliance (Sustainable Land Use Community: Golden Philanthropies, NO.17, The
+  Rockefeller Foundation, Temasek Foundation)'
+funder_type: foundation
+program: Sustainable Land Use Community (SLC) inaugural grant call
+opportunity_type: grant
+themes:
+- climate_smart_ag
+- climate_mitigation
+- climate_adaptation
+- multifunctional_landscapes
+- food_security
+- smallholders
+url: https://philanthropyasiaalliance.org/insights/blog/sustainable-land-use-grant-call-for-southeast-asia
+source_urls:
+- https://forms.gle/K1R1W5eYc4ugqGbq8
+status: open
+status_basis: official
+published_date: '2026-09-10'
+deadline: 2026-12-31T23:59
+deadline_timezone: Not specified
+deadline_text: Applications open on 10 September 2026. The window closes on 31 December 2026.
+funding_amount_min: 200000
+funding_amount_max: null
+currency: SGD
+funding_text: Shortlisted projects can receive catalytic funding from S$200,000. Seed-stage and pilot
+  projects 'will receive flexible, catalytic capital to work through technical, regulatory, institutional,
+  or market barriers'; later-stage projects use funding for 'system interventions, resolve implementation
+  bottlenecks and address broader system obstacles'.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: Not specified
+support_type: project_funding
+eligible_applicants: Civil society and NGOs; community-based and locally led groups; government agencies
+  and public institutions; academic and research institutions; international organisations and UN agencies;
+  mission-aligned for-profit organisations incl. impact enterprises. Any stage from early pilots to market-ready
+  models.
+eligible_countries: Applicants from anywhere; project must be implemented in Southeast Asia
+international_orgs_eligible: 'yes'
+cgiar_eligible: 'yes'
+cgiar_eligibility_notes: '''International organisations and UN agencies'' and ''Academic and research
+  institutions'' are explicitly listed. The Alliance (Asia hub in Hanoi, Viet Nam) could lead a Southeast
+  Asia rice or cocoa project, ideally with local partners given the ''Local Leadership and Collaboration''
+  criterion.'
+lead_applicant_requirements: Initiative must be implemented in Southeast Asia; local leadership and collaboration
+  is an assessment criterion.
+geographic_restrictions: Southeast Asia only (implementation).
+consortium_required: optional
+consortium_details: Not required; 'Local Leadership and Collaboration' is one of six assessment criteria.
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: 'Nature-based Solutions (protecting, restoring and sustainably managing forests,
+  peatlands and mangroves) and Sustainable Agriculture (''sustainable and regenerative agricultural systems
+  for Rice, Palm Oil, Cocoa, and Horticultural Crops''). Not funded: ''standard follow-on capital to simply
+  expand already-proven models.'''
+required_documents: Online application form (Google Form); required content not published on the call
+  page.
+application_procedure: 'Submit via the online form linked from the call page (forms.gle/K1R1W5eYc4ugqGbq8).
+  Projects reviewed and shortlisted by SLC Committee members on: Innovativeness and Novelty; Systems approach;
+  Impact potential with Demonstrated Viability, Sustainability and Scalability; Local Leadership and Collaboration;
+  Feasibility; Learnings, Evidence and Safeguards. Shortlisted applicants notified by February 2027.'
+eligibility_assessment: confirmed_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Regenerative rice/cocoa systems in SE Asia match climate-smart agriculture
+  interests; EO/AI and crop modelling could underpin MRV of emissions, yield and landscape outcomes, but
+  the call is solution/implementation-oriented rather than research-oriented.
+strategic_relevance: 4
+strategic_relevance_rationale: New corporate-foundation coalition (Temasek Foundation) with Rockefeller;
+  rice methane and landscape work aligns with the Alliance Asia portfolio (Viet Nam, Mekong). Entry point
+  to the PAA funder network.
+technical_feasibility: 4
+technical_feasibility_rationale: Alliance Asia hub has rice (AWD, methane), cocoa and landscape projects
+  in SE Asia; EO-based monitoring is an existing capability.
+recommendation: 'Pursue: open now, explicitly eligible, about 4 weeks left. Frame a pilot such as EO/AI-enabled
+  MRV plus advisory for low-emission regenerative rice in the Mekong Delta or cocoa agroforestry in Indonesia/Philippines
+  with local partners. Staff-cost eligibility and duration are not stated - confirm with PAA.'
+potential_partners: Alliance Asia hub (Hanoi); IRRI; Vietnamese/Indonesian national research institutes;
+  local farmer cooperatives; Global Methane Hub rice accelerator partners
+next_action: Open the application form before mid-December to see required fields and budget rules; email
+  PAA to confirm grant duration and eligible costs (staff); draft concept and submit by 31 Dec 2026.
+evidence:
+  deadline_quote: Applications open on 10 September 2026. The window closes on 31 December 2026.
+  eligibility_quote: International organisations and UN agencies ... Academic and research institutions
+    ... The proposed initiative must be implemented in Southeast Asia.
+  status_quote: Shortlisted projects can receive catalytic funding from S$200,000. ... Shortlisted applicants
+    will be notified by February 2027.
+  staff_costs_quote: Not specified (call page describes 'flexible, catalytic capital'; no eligible-cost
+    rules published).
+unverified_fields:
+- covers_staff_costs
+- duration
+- funding_amount_max
+- deadline_timezone
+- required_documents (Google Form returned 401 to automated fetch)
+verification_notes: Loaded official PAA call page on 2026-12-02 (published 10 Sep 2026). Application form
+  link redirects to a Google Form that returned 401 to automated fetch, so form status could not be confirmed.
+  Temasek Foundation is linked to Temasek (Singapore investment company); classified here as a corporate-foundation
+  coalition. Temasek Foundation's own 'Liveability & Sustainability Innovations' call was checked separately
+  and rejected (Singapore-focused).
+last_verified: '2026-12-02'
+verification_source: import:corporate_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:corporate_new_donors_2026-12-02.json

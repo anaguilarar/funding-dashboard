@@ -1,0 +1,99 @@
+id: the-sumitomo-foundation-sumitomo-foundation-fy2027-grant-for-environme
+title: Sumitomo Foundation FY2027 Grant for Environmental Research Projects - Special Subject 'Interdisciplinary
+  and/or international research to explore Planetary Health' (partner route via a Japan-based PI)
+funder: The Sumitomo Foundation
+funder_type: foundation
+program: Grant for Environmental Research Projects (General / Special Subject)
+opportunity_type: grant
+themes:
+- climate_adaptation
+- food_security
+- biodiversity
+- multifunctional_landscapes
+url: https://www.sumitomo.or.jp/html/kankyo/kankyobosyukadai2027e.htm
+source_urls:
+- https://www.sumitomo.or.jp/e/
+- https://www.sumitomo.or.jp/e/other.htm
+- https://www.sumitomo.or.jp/pdf/kankyo/26_kankyo%20Boshu/kankyo_boshu%202026_en.pdf
+status: upcoming
+status_basis: official
+published_date: '2026-10-07'
+deadline: null
+deadline_timezone: JST
+deadline_text: 'FY2027 dates not yet published. Oct. 7, 2026 notice: ''FY2027 Special Subject of Environmental
+  Research Projects'' noticed in advance. FY2026 cycle was ''April 15 through June 30, 2026''.'
+funding_amount_min: null
+funding_amount_max: 10000000
+currency: JPY
+funding_text: 'FY2026 guide: General Research max JPY 5 mil per project (approx. 35 projects); Special
+  Subject Research max JPY 10 mil per project (approx. 3 projects). FY2027 amounts not yet published.'
+duration: 'FY2026 guide: General 1 or 2 years; Special Subject 2 or 3 years, extendable to a total of
+  3 and 4 years respectively.'
+duration_months_max: 48
+covers_staff_costs: 'no'
+support_type: project_funding
+eligible_applicants: 'FY2026 guide: (1) regardless of nationality, anyone belonging to a university, college
+  or research institution in Japan (with institutional approval); or (2) anyone with Japanese nationality
+  or permanent residence in Japan. Persons belonging to profit-making organisations are ineligible.'
+eligible_countries: Applicant must be Japan-based or Japanese national/PR; research may be international.
+international_orgs_eligible: 'no'
+cgiar_eligible: 'no'
+cgiar_eligibility_notes: Alliance staff (non-Japanese, outside Japan) cannot be applicant; can join as
+  collaborator in a project led by a Japan-based PI (e.g., University of Tokyo). Collaborator remuneration
+  is excluded.
+lead_applicant_requirements: Japan-based institution or Japanese national/PR; applicant manages finances
+  and reporting.
+geographic_restrictions: None on research location; applicant eligibility restricted as above.
+consortium_required: 'no'
+consortium_details: Sole researcher or research group; collaborators allowed.
+cofunding_required: Not specified
+cofunding_details: Not specified
+eligible_activities: 'Research on global environmental issues (global warming, decrease of species, food
+  and population, desertification, biodiversity, SDGs); FY2027 Special Subject: cross-disciplinary and/or
+  international research on Planetary Health (links between environmental conditions and human/social
+  health; Triple Planetary Crisis).'
+required_documents: 'FY2026: online application (Japanese or English) plus approval from affiliation;
+  research subject also in Japanese; Japanese-speaking contact person.'
+application_procedure: 'Online via the Foundation website during the application window (FY2026: 15 Apr
+  - 30 Jun); Board selection in October; grant from November.'
+eligibility_assessment: confirmed_ineligible
+scientific_alignment: 3
+scientific_alignment_rationale: Planetary Health framing could host climate-crop-nutrition (e.g., climate/SAI
+  impacts on maize and rice and food security) or EO landscape work, but it is a small environmental-research
+  grant.
+strategic_relevance: 2
+strategic_relevance_rationale: Useful mainly to deepen Japan collaboration (Univ. of Tokyo network); cannot
+  pay Alliance salaries.
+technical_feasibility: 4
+technical_feasibility_rationale: Researcher's Japan PhD network makes a Japan-led proposal with the Alliance
+  as international collaborator realistic.
+recommendation: Partner opportunity only (Alliance confirmed ineligible as applicant; remuneration excluded).
+  Pursue if a University of Tokyo or JIRCAS collaborator wants to lead a Planetary Health project with
+  LAC field sites.
+potential_partners: University of Tokyo (former PhD lab); JIRCAS; Japanese universities working on climate-food-health
+next_action: Share the FY2027 special subject with Japanese collaborators in Q1 2027; check sumitomo.or.jp/e/
+  in March 2027 for the FY2027 guide (FY2026 guide was posted 24 Mar 2026).
+evidence:
+  deadline_quote: 'Oct. 7, 2026: FY2027 Special Subject of Environmental Research Projects is noticed
+    in advance. (FY2026 application period: April 15 through June 30, 2026)'
+  eligibility_quote: (1) Regardless of the nationality, anyone who belongs to a university, a college
+    or a research institution in Japan ... (2) Anyone other than (1) above who has Japanese nationality
+    or a permission for permanent residence in Japan.
+  status_quote: 'FY2027 Special Subject: ''Interdisciplinary and/or international research to explore
+    Planetary Health'''
+  staff_costs_quote: Direct expenses for the proposed research project are applicable except the followings.
+    (i) Remuneration for services rendered by the Applicant and the Collaborator(s). (ii) Administrative
+    expenses incurred by research institutes ...
+unverified_fields:
+- FY2027 application dates
+- FY2027 amounts and durations (FY2026 values used)
+verification_notes: Loaded sumitomo.or.jp/e/ news (Oct 7, 2026 notice), FY2027 special subject page, and
+  FY2026 Application Guide PDF (text extracted) on 2026-12-02. Funder already watched in sources.yaml;
+  no prior record in the dashboard.
+last_verified: '2026-12-02'
+verification_source: import:corporate_new_donors_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:corporate_new_donors_2026-12-02.json

@@ -1,0 +1,93 @@
+id: european-space-agency-esa-esa-living-planet-fellowship-next-call-annou
+title: ESA Living Planet Fellowship - next call (announced for early 2027)
+funder: European Space Agency (ESA)
+funder_type: multilateral
+program: ESA Earth Observation Science for Society - Living Planet Fellowship
+opportunity_type: fellowship
+themes:
+- remote_sensing
+- climate_adaptation
+- ai_ml
+- climate_data_infrastructure
+- capacity_building
+url: https://eo4society.esa.int/communities/scientists/living-planet-fellowship/
+source_urls:
+- https://eo4society.esa.int/communities/scientists/living-planet-fellowship/living-planet-fellowship-alumni/
+- https://eo4society.esa.int/lpfs-active/
+status: upcoming
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: There is currently no active Call. Stay tuned for a new Call in early 2027.
+funding_amount_min: null
+funding_amount_max: null
+currency: EUR
+funding_text: Not specified on the current official page for the 2027 call.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: Not specified
+support_type: fellowship_salary
+eligible_applicants: 'Young researchers who have a doctoral degree (official page: "an ESA initiative
+  to support young researchers who have a doctoral degree"). Further rules for the 2027 call not yet published.'
+eligible_countries: Not specified
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: Past LPF calls required the host institution to be in an ESA Member/participating
+  State and (at least in 2022) the candidate to be an ESA Member State national; these past rules could
+  not be confirmed on an official page today. Bioversity International is registered in Italy (ESA Member
+  State), so the Alliance could potentially act as host via its Rome entity if the 2027 rules allow; a
+  Colombian national candidate may be excluded if a nationality rule persists. Verify when the 2027 call
+  is published.
+lead_applicant_requirements: Not specified (2027 call not yet published)
+geographic_restrictions: Not specified (historically ESA Member/participating States)
+consortium_required: 'no'
+consortium_details: Individual fellow + host institution (based on programme design; 2027 details not
+  yet published).
+cofunding_required: Not specified
+cofunding_details: Not specified for 2027 (secondary sources describe a past 70% ESA / 30% host split;
+  not confirmed on an official page today).
+eligible_activities: Postdoctoral EO science research using ESA/Copernicus data (programme scope; 2027
+  call text not yet published).
+required_documents: Not specified
+application_procedure: Not specified - await the call package on eo4society.esa.int.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 5
+scientific_alignment_rationale: EO-science fellowship directly matching Sentinel/Landsat remote sensing,
+  ML and climate/agriculture applications.
+strategic_relevance: 3
+strategic_relevance_rationale: Links the Alliance to ESA EO science community; benefit depends on hosting
+  through Bioversity Italy.
+technical_feasibility: 4
+technical_feasibility_rationale: Team has strong EO/ML capacity; main constraint is eligibility (host
+  location/nationality), not capability.
+recommendation: Monitor; when the early-2027 call opens, check host-country and nationality rules and
+  whether Bioversity International (Rome) can host. Could also host an ESA-national postdoc at the Rome
+  office.
+potential_partners: Bioversity International (Rome) as host; European EO groups (e.g., ESA Phi-lab collaborators).
+next_action: Watch the LPF page in Jan-Mar 2027; on release, extract eligibility, ESA contribution cap,
+  duration and salary coverage.
+evidence:
+  deadline_quote: Stay tuned for a new Call in early 2027.
+  eligibility_quote: an ESA initiative to support young researchers who have a doctoral degree
+  status_quote: There is currently no active Call.
+  staff_costs_quote: Not specified
+unverified_fields:
+- deadline
+- funding_amount_max
+- duration_months_max
+- covers_staff_costs
+- eligible_countries
+- cofunding_details
+- nationality rule
+- host institution rule
+verification_notes: Loaded the official LPF page on 2026-12-02 (WebFetch). Past-call details (70% ESA
+  cap, ESA Member State host/nationality rules, EUR 150k 2025 cap) came only from search snippets; the
+  2025 call pages returned 404, so they are not reported as facts.
+last_verified: '2026-12-02'
+verification_source: import:watched_changes_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:37
+  event: added
+  detail: import:watched_changes_2026-12-02.json

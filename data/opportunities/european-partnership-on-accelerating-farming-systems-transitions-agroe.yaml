@@ -1,0 +1,100 @@
+id: european-partnership-on-accelerating-farming-systems-transitions-agroe
+title: AGROECOLOGY Partnership 4th co-funded call (AGROECOLOGY4 2027) - Accelerating systemic agroecological
+  transitions for resilient and competitive agricultural and food systems
+funder: European Partnership on Accelerating Farming Systems Transitions - Agroecology Living Labs and
+  Research Infrastructures (AGROECOLOGY), co-funded by the European Union
+funder_type: research_partnership
+program: Horizon Europe co-funded European Partnership AGROECOLOGY - 4th joint call
+opportunity_type: consortium_call
+themes:
+- climate_smart_ag
+- multifunctional_landscapes
+- food_security
+- climate_adaptation
+- biodiversity
+url: https://www.agroecologypartnership.eu/en/news/pre-announcement-of-the-agroecology-partnership-4th-co-funded-call
+source_urls:
+- https://anr.fr/en/call-for-proposals-details/call/pre-announcement-agroecology4-2027-accelerating-systemic-agroecological-transitions-for-resilient/
+- https://www.uni-hohenheim.de/uploads/media/2025_12_08_AGROECOLOGY%20Call%20Announcement%20Call3_v1.1_01.pdf
+status: upcoming
+status_basis: official
+published_date: '2026-10-27'
+deadline: null
+deadline_timezone: Not specified
+deadline_text: 'Tentative: Launch December 2026; Pre-proposal submission February 2027; Full proposal
+  submission July 2027; Selection October 2027; Start of projects early 2028'
+funding_amount_min: null
+funding_amount_max: null
+currency: EUR
+funding_text: Indicative budget of 25M EUR; 19 participating countries and regions (preliminary list,
+  status October 2026).
+duration: 'Not specified (3rd call precedent: maximum 3 years)'
+duration_months_max: null
+covers_staff_costs: Not specified
+support_type: project_funding
+eligible_applicants: Universities and other higher education institutions, public research institutions,
+  profit and non-profit organisations, consumers/citizens, civil society representatives, private companies,
+  and Living Labs with legal entity status; 'Participation is subject to specific funder regulations.'
+eligible_countries: 'Preliminary list (ANR page): Belgium, Estonia, Finland, France (incl. Pays de la
+  Loire), Germany, Hungary, Ireland, Israel, Italy (Autonomous Province of Bolzano only), Lithuania, Netherlands,
+  Norway, Portugal, Romania, Slovakia, Spain, Turkiye.'
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: Italy participates only via the Province of Bolzano, so Bioversity (Rome) is
+  unlikely to be funded; Colombia/Kenya are not funders. In the 3rd call 'Applicants, not requesting funding
+  from any Funder are defined as Associated Partner and are welcome to participate in consortia' - the
+  Alliance could join self-funded if the 4th call keeps this rule (not yet confirmed).
+lead_applicant_requirements: 'Not specified for 4th call (3rd call: coordinator must be a partner requesting
+  funding; associated partners cannot coordinate).'
+geographic_restrictions: Funding only through participating national/regional funders.
+consortium_required: 'yes'
+consortium_details: At least three eligible partners requesting funding from at least three different
+  countries contributing funds to the call.
+cofunding_required: Not specified
+cofunding_details: Per national funder rules.
+eligible_activities: Topic 1 'Systemic redesign pathways for agroecological transition' (designing, testing
+  and implementing agroecological innovations across farming systems); Topic 2 'Agroecology for resilience,
+  food security and enabling transition frameworks'.
+required_documents: Not specified (call documents to be published at launch).
+application_procedure: Two-stage (pre-proposal Feb 2027, full proposal Jul 2027); call secretariat at
+  FZ Juelich (ptj-agroecology-call-office@fz-juelich.de).
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Agroecology, resilience and food security at farm and landscape level;
+  EO/modelling could support assessment of agroecological transitions but are not the core.
+strategic_relevance: 4
+strategic_relevance_rationale: Agroecology is a flagship Alliance/CGIAR theme; links with European living
+  labs and research infrastructures.
+technical_feasibility: 3
+technical_feasibility_rationale: Feasible as self-funded associated partner contributing landscape monitoring
+  and modelling; no direct funding route identified.
+recommendation: Monitor the December 2026 launch; worthwhile only as associated partner with French/Dutch/Spanish
+  leads unless the final call adds an eligible funder for Bioversity/CIAT.
+potential_partners: INRAE/CIRAD (France), WUR (Netherlands), CSIC (Spain), Agroecology TPP partners.
+next_action: Download the official call text at launch (Dec 2026) and check associated-partner and third-country
+  rules; French NCP aap-agroecology@anr.fr.
+evidence:
+  deadline_quote: 'Launch: December 2026; Pre-proposal submission: February 2027; Full proposal submission:
+    July 2027'
+  eligibility_quote: Consortia must include at least three eligible partners requesting funding from at
+    least three different countries contributing funds to the call. Participation is subject to specific
+    funder regulations.
+  status_quote: Pre-announcement of the Agroecology Partnership 4th co-funded call (27/10/2026) - indicative
+    budget of 25M EUR
+  staff_costs_quote: Not stated in the pre-announcement.
+unverified_fields:
+- deadline (exact date)
+- duration_months_max
+- covers_staff_costs
+- associated-partner rules for 4th call
+- international_orgs_eligible
+verification_notes: Loaded the official AGROECOLOGY partnership pre-announcement page and the ANR pre-announcement
+  page on 2026-12-02; 3rd-call announcement PDF used only as precedent on associated partners. Not in
+  existing records.
+last_verified: '2026-12-02'
+verification_source: import:eu_multilateral_2026-12-02.json
+first_seen: '2026-12-02'
+history:
+- date: 2026-12-02 11:38
+  event: added
+  detail: import:eu_multilateral_2026-12-02.json
