@@ -1,8 +1,8 @@
 {
  "european-commission-eu-funding-tenders-portal-hori": {
-  "last_checked": "2026-12-03T14:13:21",
+  "last_checked": "2026-12-04T20:09:10",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:21",
+  "last_ok": "2026-12-04T20:09:10",
   "hash": "25d21a6a559431d994cec49586d9a11710ccbe8ef9c1717ffe9d48cb9cbd7da9",
   "links": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/data/topic-list.html"
@@ -10,9 +10,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='ec.europa.eu', port=443): Max retries exceeded with url: /info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals (Caused by NameResolutionError(\"H"
  },
  "european-commission-horizon-europe-work-programme": {
-  "last_checked": "2026-12-03T14:13:23",
+  "last_checked": "2026-12-04T20:09:12",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:23",
+  "last_ok": "2026-12-04T20:09:12",
   "hash": "c7e27797b5fb55e7c9f1ae56868e256414d738ebcb2595a1b77325880c2b3d19",
   "links": [
    "http://www.linkedin.com/company/european-commission",
@@ -95,9 +95,9 @@
   "last_error": "HTTP 429"
  },
  "prima-foundation-prima-calls-awp-2027-expected-by": {
-  "last_checked": "2026-12-03T14:13:25",
+  "last_checked": "2026-12-04T20:09:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:25",
+  "last_ok": "2026-12-04T20:09:14",
   "hash": "a585444f4e5c2509e573cebe57e15a060cc5fe920ef8136c8163332a8007aa70",
   "links": [
    "https://fit4reuse.org/",
@@ -161,8 +161,8 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='prima-med.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='prima-med.org', port=443): Failed to resolve 'prima-med.org'"
  },
  "esa-eo4society-living-planet-fellowship-eo-africa": {
-  "last_checked": "2026-12-03T14:13:26",
-  "failures": 0,
+  "last_checked": "2026-12-04T20:09:45",
+  "failures": 1,
   "last_ok": "2026-12-03T14:13:26",
   "hash": "2804608f3b6ba4d99202b4ff0dc31a4a40ef184c1af05ef0e1b415451ee719b4",
   "links": [
@@ -235,12 +235,12 @@
    "https://eo4society.esa.int/virtual-labs/",
    "https://twitter.com/EO_OPEN_SCIENCE?ref_src=twsrc%5Etfw"
   ],
-  "last_error": "ConnectionError: HTTPSConnectionPool(host='eo4society.esa.int', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='eo4society.esa.int', port=443): Failed to resolve 'eo4s"
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='eo4society.esa.int', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='eo4society.esa.int', port=443) at 0x76c33a83f860>, 'Con"
  },
  "danida-fellowship-centre-calls-for-research-applic": {
-  "last_checked": "2026-12-03T14:13:27",
+  "last_checked": "2026-12-04T20:09:45",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:27",
+  "last_ok": "2026-12-04T20:09:45",
   "hash": "07e772182f0a0eb2e868ddaf438cc5923b3ab332a3ca260c603e049e3e42b143",
   "links": [
    "https://amg.um.dk/policies-and-strategies/stategy-for-danish-development-cooperation",
@@ -317,9 +317,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='dfcentre.com', port=443): Max retries exceeded with url: /research/calls-for-applications/ (Caused by NameResolutionError(\"HTTPSConnection(host='dfcentre.com', port=443): Fai"
  },
  "belmont-forum-collaborative-research-actions": {
-  "last_checked": "2026-12-03T14:13:29",
+  "last_checked": "2026-12-04T20:09:47",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:29",
+  "last_ok": "2026-12-04T20:09:47",
   "hash": "04f69303a814b83f875424d8cfd7b11fa118b1356dac192f760c1283a20ca565",
   "links": [
    "https://belmontforum.org/",
@@ -352,7 +352,7 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='belmontforum.org', port=443): Max retries exceeded with url: /cras (Caused by NameResolutionError(\"HTTPSConnection(host='belmontforum.org', port=443): Failed to resolve 'belm"
  },
  "ukri-ukri-funding-finder-rss": {
-  "last_checked": "2026-12-03T14:13:32",
+  "last_checked": "2026-12-04T20:09:48",
   "failures": 0,
   "items": [
    "https://www.ukri.org/opportunity/2026-to-2027-strategic-longer-and-larger-slola-outlines/",
@@ -385,6 +385,7 @@
    "https://www.ukri.org/opportunity/experimental-medicine/",
    "https://www.ukri.org/opportunity/first-of-a-kind-foak-builder-programme-entry/",
    "https://www.ukri.org/opportunity/full-adopt-grant-round-10/",
+   "https://www.ukri.org/opportunity/full-adopt-grant-round-11/",
    "https://www.ukri.org/opportunity/future-data-services-transforming-discovery-and-access-invite-only/",
    "https://www.ukri.org/opportunity/gambling-harms-research-and-innovation-partnerships-phase-two/",
    "https://www.ukri.org/opportunity/growth-cohorts-next-gen-low-carbon-concrete-cohort-entry-round-2/",
@@ -426,9 +427,9 @@
   ]
  },
  "snsf-sdc-sor4d-programme": {
-  "last_checked": "2026-12-03T14:13:33",
+  "last_checked": "2026-12-04T20:09:49",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:33",
+  "last_ok": "2026-12-04T20:09:49",
   "hash": "a644f3ae698b278e2dc37e77500917ae7f311424da24fd952e34b631c231b4af",
   "links": [
    "https://api.whatsapp.com/send?text=",
@@ -521,9 +522,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.snf.ch', port=443): Max retries exceeded with url: /en/A7KYBOFbiGirvsj1/news/new-solution-oriented-research-for-development-sor4d-call-launched (Caused by NameResolutionE"
  },
  "biodiversa-biodivfuture-2026-2027-joint-call-novel": {
-  "last_checked": "2026-12-03T14:13:34",
+  "last_checked": "2026-12-04T20:09:51",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:34",
+  "last_ok": "2026-12-04T20:09:51",
   "hash": "e63a740c4972b4f7927c2d4180c9403a5201a998e7da76ae77e70d342274c3f1",
   "links": [
    "https://cookiedatabase.org/tcf/purposes/",
@@ -583,9 +584,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.biodiversa.eu', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.biodiversa.eu', port=443): Failed to resolve 'www.bi"
  },
  "wellcome-climate-and-health-funding-climate-impact": {
-  "last_checked": "2026-12-03T14:13:35",
+  "last_checked": "2026-12-04T20:09:52",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:35",
+  "last_ok": "2026-12-04T20:09:52",
   "hash": "0f4db365e99ff81c8ea79945b4d914af20419938ef7eea01faf74379d8b137c5",
   "links": [
    "http://browser-update.org/update.html?force_outdated=true",
@@ -686,17 +687,17 @@
   "last_error": "HTTP 403"
  },
  "global-methane-hub-gmh-news-rice-methane-innovatio": {
-  "last_checked": "2026-12-03T14:13:37",
+  "last_checked": "2026-12-04T20:09:54",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:37",
-  "hash": "88afed447c8ecf55d9ff7447f93209dacd58696d84b89b17937b23d897fb296b",
+  "last_ok": "2026-12-04T20:09:54",
+  "hash": "a151db8685f8e97400f64d102758f338fda75a0c2ad770b3627e53613423052b",
   "links": [
    "https://www.carbonbrief.org/scientists-concerned-by-record-high-global-methane-emissions/",
    "https://www.ccacoalition.org/short-lived-climate-pollutants/methane",
    "https://www.ccacoalition.org/sites/default/files/resources//2021_Global-Methane_Assessment_full_0.pdf",
    "https://www.climatepolicyinitiative.org/publication/landscape-of-methane-abatement-finance-2023/",
    "https://www.globalmethanehub.org/#programs-nav",
-   "https://www.globalmethanehub.org/2026/11/23/cop31-reflections/",
+   "https://www.globalmethanehub.org/2026/12/03/africarice-andglobal-methane-hub-launch-africas-first-pan-african-rice-greenhouse-gas-emission-laboratory/",
    "https://www.globalmethanehub.org/about",
    "https://www.globalmethanehub.org/about/",
    "https://www.globalmethanehub.org/about/#careers",
@@ -705,7 +706,7 @@
    "https://www.globalmethanehub.org/about/#values",
    "https://www.globalmethanehub.org/agriculture",
    "https://www.globalmethanehub.org/agriculture/",
-   "https://www.globalmethanehub.org/cdn-cgi/l/email-protection#0f666169604f6863606d6e63626a7b676e616a677a6d21607d68",
+   "https://www.globalmethanehub.org/cdn-cgi/l/email-protection#caa3a4aca58aada6a5a8aba6a7afbea2aba4afa2bfa8e4a5b8ad",
    "https://www.globalmethanehub.org/data-research/",
    "https://www.globalmethanehub.org/energy",
    "https://www.globalmethanehub.org/energy/",
@@ -724,9 +725,9 @@
   "last_error": "HTTP 403"
  },
  "bezos-earth-fund-news-and-insights": {
-  "last_checked": "2026-12-03T14:13:38",
+  "last_checked": "2026-12-04T20:09:55",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:38",
+  "last_ok": "2026-12-04T20:09:55",
   "hash": "4d0d97de236c4bd151fdcb652a180a34c1f5296b5fa7ea69f7389343228825f3",
   "links": [
    "https://www.bezosearthfund.org/",
@@ -769,14 +770,14 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.bezosearthfund.org', port=443): Max retries exceeded with url: /news-and-insights (Caused by NameResolutionError(\"HTTPSConnection(host='www.bezosearthfund.org', port=443)"
  },
  "gates-foundation-global-grand-challenges-listing": {
-  "last_checked": "2026-12-03T14:13:40",
+  "last_checked": "2026-12-04T20:09:57",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:40",
+  "last_ok": "2026-12-04T20:09:57",
   "hash": "25dec0da96a02cfcd1d9a5e2cb9396ec1d67ace8f98e8ca1dfb2913fde52500f",
   "links": [
    "https://gcgh.grandchallenges.org/",
    "https://gcgh.grandchallenges.org/about",
-   "https://gcgh.grandchallenges.org/cdn-cgi/l/email-protection#cbacb9aaa5afa8a3aaa7a7aea5acaeb88bacaabfaeb8ada4bea5afaabfa2a4a5e5a4b9ac",
+   "https://gcgh.grandchallenges.org/cdn-cgi/l/email-protection#197e6b78777d7a717875757c777e7c6a597e786d7c6a7f766c777d786d70767737766b7e",
    "https://gcgh.grandchallenges.org/challenge/2026-grand-challenges-annual-meeting-call-action",
    "https://gcgh.grandchallenges.org/challenge/ai-enabled-consumer-engagement-advance-family-planning",
    "https://gcgh.grandchallenges.org/challenge/breakthrough-solutions-and-cost-disruptive-innovations-screening-and-diagnosis",
@@ -807,9 +808,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='gcgh.grandchallenges.org', port=443): Max retries exceeded with url: /challenges (Caused by NameResolutionError(\"HTTPSConnection(host='gcgh.grandchallenges.org', port=443): F"
  },
  "cambridge-africa-mastercard-foundation-cambridge-a": {
-  "last_checked": "2026-12-03T14:13:41",
+  "last_checked": "2026-12-04T20:09:58",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:41",
+  "last_ok": "2026-12-04T20:09:58",
   "hash": "02a9d759efb86fd099855c14312ad704707b116e43a3fba85114881209e1fc64",
   "links": [
    "http://eepurl.com/hvr62n",
@@ -901,9 +902,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.cambridge-africa.cam.ac.uk', port=443): Max retries exceeded with url: /initiatives/mastercard-foundation-and-university-of-cambridge-climate-resilience-and-sustainabilit"
  },
  "climate-change-ai-innovation-grants": {
-  "last_checked": "2026-12-03T14:13:43",
+  "last_checked": "2026-12-04T20:10:00",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:43",
+  "last_ok": "2026-12-04T20:10:00",
   "hash": "17f06d71c182a324660622613b5d2aa14bff6253b9dc37dcb690aac274a71d4a",
   "links": [
    "https://community.climatechange.ai/",
@@ -981,9 +982,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.climatechange.ai', port=443): Max retries exceeded with url: /innovation_grants (Caused by NameResolutionError(\"HTTPSConnection(host='www.climatechange.ai', port=443): Fa"
  },
  "lacuna-fund-apply-open-upcoming-rfps": {
-  "last_checked": "2026-12-03T14:13:44",
+  "last_checked": "2026-12-04T20:10:01",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:44",
+  "last_ok": "2026-12-04T20:10:01",
   "hash": "909f168a8d9cf073c029b660b35d9a57b935ff4576bcde105c858b7c2bcfee4c",
   "links": [
    "https://acts-net.org/",
@@ -1004,9 +1005,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='lacunafund.org', port=443): Max retries exceeded with url: /apply/ (Caused by NameResolutionError(\"HTTPSConnection(host='lacunafund.org', port=443): Failed to resolve 'lacuna"
  },
  "global-innovation-fund-apply-for-funding": {
-  "last_checked": "2026-12-03T14:13:47",
+  "last_checked": "2026-12-04T20:10:05",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:47",
+  "last_ok": "2026-12-04T20:10:05",
   "hash": "e3ea24ce4c2edbaa55ef9e6d00321aa69d92475525e0c9ef665e9c674d7e26e9",
   "links": [
    "https://boundless-glider.files.svdcdn.com/production/uploads/PDF-Documents/Strategy/GIF-Strategy-Document.pdf?dm=1784801357",
@@ -1039,9 +1040,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.globalinnovation.fund', port=443): Max retries exceeded with url: /apply-for-funding (Caused by NameResolutionError(\"HTTPSConnection(host='www.globalinnovation.fund', por"
  },
  "fondation-botnar-funding-opportunities": {
-  "last_checked": "2026-12-03T14:13:48",
+  "last_checked": "2026-12-04T20:10:06",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:48",
+  "last_ok": "2026-12-04T20:10:06",
   "hash": "6b5c72fd1be8350bd653645bf91b8a04c93eed7644465347fe72e68a8b8aaeed",
   "links": [
    "https://fondationbotnar.my.site.com/Grantmaking/login",
@@ -1063,9 +1064,9 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='www.fondationbotnar.org', port=443): Max retries exceeded with url: /funding-opportunities/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fondationbotnar.org', po"
  },
  "mcknight-foundation-global-collaboration-for-resil": {
-  "last_checked": "2026-12-03T14:13:49",
+  "last_checked": "2026-12-04T20:10:07",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:49",
+  "last_ok": "2026-12-04T20:10:07",
   "hash": "14cb39017ca2e410e4b9d1022abfdb224605dda4baeceb0a645dfbf14ee36ede",
   "links": [
    "http://www.ccrp.org/contact/",
@@ -1100,9 +1101,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.ccrp.org', port=443): Max retries exceeded with url: /faq/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.ccrp.org', port=443): Failed to resolve 'www.ccrp.org"
  },
  "schmidt-sciences-opportunities": {
-  "last_checked": "2026-12-03T14:13:51",
+  "last_checked": "2026-12-04T20:10:09",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:51",
+  "last_ok": "2026-12-04T20:10:09",
   "hash": "9b656ba90e31ed0b6439a14c799d7266d8851e2f033307b1f1ef8c013f00e72a",
   "links": [
    "https://cookiedatabase.org/tcf/purposes/",
@@ -1139,9 +1140,9 @@
   "last_error": "HTTP 403"
  },
  "ffar-grants-funding": {
-  "last_checked": "2026-12-03T14:13:52",
+  "last_checked": "2026-12-04T20:10:10",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:52",
+  "last_ok": "2026-12-04T20:10:10",
   "hash": "ae8fa0d54f08d11c592eb94c9d6af3cb1a2fba8b834835ec7078b2bd17012f66",
   "links": [
    "https://foundationfar.org",
@@ -1218,9 +1219,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='foundationfar.org', port=443): Max retries exceeded with url: /grants-funding/ (Caused by NameResolutionError(\"HTTPSConnection(host='foundationfar.org', port=443): Failed to "
  },
  "google-org-google-org-impact-challenges-listing": {
-  "last_checked": "2026-12-03T14:13:53",
+  "last_checked": "2026-12-04T20:10:11",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:53",
+  "last_ok": "2026-12-04T20:10:11",
   "hash": "23d7177e9e858ce2a98ad3680bfcc5a9228dc68aadda284a39cfd17dd7d1dabc",
   "links": [
    "https://about.google/",
@@ -1256,10 +1257,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.google.org', port=443): Max retries exceeded with url: /impact-challenges/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.google.org', port=443): Failed to res"
  },
  "google-org-google-org-accelerator-generative-ai": {
-  "last_checked": "2026-12-03T14:13:56",
+  "last_checked": "2026-12-04T20:10:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:56",
-  "hash": "e62717dd989855b1bc5a89fb2152bb10ca5be732e64ea63baa337aa584b4300c",
+  "last_ok": "2026-12-04T20:10:14",
+  "hash": "d761025b0123442a8184b4c9e228534f91ab294b36cbd5e741929c7fedb25d68",
   "links": [
    "https://3is.org/",
    "https://ai.google/",
@@ -1314,9 +1315,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='impactchallenge.withgoogle.com', port=443): Max retries exceeded with url: /genaiaccelerator/ (Caused by NameResolutionError(\"HTTPSConnection(host='impactchallenge.withgoogle"
  },
  "google-research-google-academic-research-awards-ga": {
-  "last_checked": "2026-12-03T14:13:57",
+  "last_checked": "2026-12-04T20:10:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:57",
+  "last_ok": "2026-12-04T20:10:14",
   "hash": "d5485a7642942360e9df80652ee4853837740013ed6cb26ffb396910191abd49",
   "links": [
    "https://about.google/",
@@ -1394,9 +1395,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='research.google', port=443): Max retries exceeded with url: /programs-and-events/google-academic-research-awards/ (Caused by NameResolutionError(\"HTTPSConnection(host='resear"
  },
  "google-deepmind-google-deepmind-accelerator-ai-for": {
-  "last_checked": "2026-12-03T14:13:58",
+  "last_checked": "2026-12-04T20:10:16",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:58",
+  "last_ok": "2026-12-04T20:10:16",
   "hash": "85647b7aecfc1c416920443d47dd6074f2ae620add3cb3440077b9f372037156",
   "links": [
    "http://farmersforforests.org",
@@ -1480,9 +1481,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='deepmind.google', port=443): Max retries exceeded with url: /accelerators/ai-for-the-planet/ (Caused by NameResolutionError(\"HTTPSConnection(host='deepmind.google', port=443)"
  },
  "google-research-agricultural-landscape-understandi": {
-  "last_checked": "2026-12-03T14:13:59",
+  "last_checked": "2026-12-04T20:10:18",
   "failures": 0,
-  "last_ok": "2026-12-03T14:13:59",
+  "last_ok": "2026-12-04T20:10:18",
   "hash": "c050d18b4138f762c614c9706737fbf750ff6b7cf3e0ce2e5d6e971ac072e98f",
   "links": [
    "https://ai.google.dev/",
@@ -1564,20 +1565,20 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='developers.google.com', port=443): Max retries exceeded with url: /agricultural-understanding/api (Caused by NameResolutionError(\"HTTPSConnection(host='developers.google.com'"
  },
  "meta-meta-research-requests-for-proposals": {
-  "last_checked": "2026-12-03T14:14:01",
+  "last_checked": "2026-12-04T20:10:19",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:01",
+  "last_ok": "2026-12-04T20:10:19",
   "hash": "98d593a3bbcad2b15acd4c62379d42bb3d0310144acb73fd03b7ffbb1a3386c1",
   "links": [
    "http://ai.facebook.com/",
    "https://about.facebook.com/",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Fengineering.fb.com%2F&h=AUAUnMzmdJBni-LH7BTJIGCMpW_m3Ht3vIDRkHW9hDQdNvrcQ-GuwVwBK2S5PL6SagqU59fPz-RXhTN3PIHKWOAWjjMiC9eMcisqrfi931uEOeQvW0AwlrYDMVIOyYi7nxxI8t-cncSFVfHg",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Ffort.fb.com%2Fresearcher-datasets&h=AUBirsJ3cU5Anwg7zbLtkwH5zahqcLFseF-ag5S00ZxypPSVd6goj1MofDVqSkxd_pc8AiGIQ6iM8CzCifzbef0l4b1gbG2QAo2IDd6UXmvcoMnm9-D4sDiQ1TkuPTVp2XnPBNDHJ6P9jkAu",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Ftech.fb.com%2F&h=AUDH8W7zHCHrUOVFIIBOu3G8Reo6LdjERGUcttmOyMaRPPogivGXzE4YIUphtvUMP0-3iTFWCb2pQPrkkTTjnkGoZ061kmJwaMl-KAeVMdO4wP7PkXCAHCkcrJMY_CVMW5_Hu6HfBMyzsXOo",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fresearchtools%2Fmeta-content-library&h=AUABPLJ0cvHOZupiqJbsauSqQZmpUwPiUim-PButGqV-SPw0wMmL8iKLSe8UOQVhjGYdiJnZ1XdtKI5sLu0loJdzD6cTYui_yYCDCLBisVYVmdNL8nLdxTErwAomxUtbbJkkocRC2DHcpSVt",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.metacareers.com%2F&h=AUDxBeRG1O9dRn5F9ag_LmdxpOWBhFVSDgsE2jjWPZER19ZYELBG-KWrEwfwCFbV-dJ-99Lqk3XnnnJS0dS7rPeDYI0AasERqqTz9NWn8rWXbbs7fEa9DO7W45klt2ZALHP7-5v_hLsM_nvy",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.metacareers.com%2Fareas-of-work%2Fresearch%2F%3Fp%5Bteams%5D%5B0%5D%3DResearch%26teams%5B0%5D%3DResearch&h=AUAXzzLWONUg95v1VQnpqWZ00buFfSHN-z_KAV_Xbx-b9xqeBB7uhe0IgDe0ARtdRuyqP3og5FsZkYI6fE1hyIR79uiJsZH7vRfrrQUckqu-RU5fohvthAzqT6xZZc3hoAKK69NzcqtjuIKH",
-   "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.metacareers.com%2Fareas-of-work%2Fresearch%2F%3Fp%5Bteams%5D%5B0%5D%3DResearch%26teams%5B0%5D%3DResearch&h=AUDoUN75OIR5bzF8u-I4GOUk_ZKsajhEHgQjnshOGTQYzHdZ3_vZaETY21O5_-8TkQVQuhuJnS0IQ2jYQgx58KNzsxKN4xNO06DMpDwRtOjU_R7U-KDgvbLt1TlBlFp0sH9tgFDAM0s-b-vJ",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Fengineering.fb.com%2F&h=AUDkwN4b0Yy_ae-0Pwrk0Zqioe2w2ZunVGBFrww3DDToe64yf4Ab1IkFkku_6WxYSR6CRxZO-X0eEN5pF5tmSTrnTWqQxAuSeTRXJfJRM9dw9gaRHOlj4OvQNV91Ilj15iILB-F5svFv1jn4",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Ffort.fb.com%2Fresearcher-datasets&h=AUD4-Rha_5oTdkJea-tdHUsK4ij1Dh7j2gyXAcAkt_81H-M5AP1rbp_i-dYqbm7t6qIZeAqBauaHVoIu7Cn7shuWbONTDI04bWDIwi76fM72MgsIf2Ri3n6PxHrJ6AH0jT1N18pJkxS8UBA0",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Ftech.fb.com%2F&h=AUCsf268ZTPqEpeHjTB-aojqOcX2hr6zTVK-dtj8scJewVd_XqSfk8P0i0C_bVl2HmRjutT5fpryxQ4aBVku7kyDU-HOp1iJJNA5eiWMy5a-2MNIL1zPg0Weje_C1pdh3agSzHBjDxDeZdQ0",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fresearchtools%2Fmeta-content-library&h=AUCvietigJkcasKC5H4T1asX70fUy2H1cUNYSy9Av-Or0FMAZFJQZcKoYkP2zlN1jM2d8Yx2pDzUZQtsj3roo7G8Fotq0_DGkHNpzsMG8m0GJMrkqf5diH52yM8KzJvE1E2qkKyysOAqFX30",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.metacareers.com%2F&h=AUAIahXthyUQY2Pm7-d0ch8xWTrA6RG12UNdxCuKiS8VLbP2q5nzuyUo8o3IEXxmgsISqJf5A_r9H-rravQQvnSmrNEJGnKqNeeAEz-OwFSyuEUw9sVSV-X1Z4N_WK7x9S6vPYKMO6VOmT4g",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.metacareers.com%2Fareas-of-work%2Fresearch%2F%3Fp%5Bteams%5D%5B0%5D%3DResearch%26teams%5B0%5D%3DResearch&h=AUC3RRjYqbf7Db1_m6jYmmMGgcmQtQbmg70lSwSSNnwNtvtAPSMGGuNwZZ1JYV-Sg3LuuOyaNHiTLRugW6FLcJLkvyw3Ga1IQlIQGDsU67HEGPtnenCv_DGSZkduY0bfkPDRWaPSREGlEctB",
+   "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.metacareers.com%2Fareas-of-work%2Fresearch%2F%3Fp%5Bteams%5D%5B0%5D%3DResearch%26teams%5B0%5D%3DResearch&h=AUDMi9sC6GNK1nG0gyqWO3do70J4BheNkQwtIi1Z7OXrnRQ8kyNzauLmIS9BGnEwn808MD7f8gXTCWSDOX5lgr3RJmv7jBqrxQz6JQSYxbpzRknHye0C1V52UW2THsNV_KVI_Bds7EYdQw-c",
    "https://oculus.com/blog/",
    "https://research.facebook.com/",
    "https://research.facebook.com/blog",
@@ -1598,9 +1599,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='research.facebook.com', port=443): Max retries exceeded with url: /research-awards/ (Caused by NameResolutionError(\"HTTPSConnection(host='research.facebook.com', port=443): F"
  },
  "meta-llama-ai-innovation-llama-impact-grants": {
-  "last_checked": "2026-12-03T14:14:03",
+  "last_checked": "2026-12-04T20:10:21",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:03",
+  "last_ok": "2026-12-04T20:10:21",
   "hash": "617cf68a0881762c0db34ca87d4604eca3980193b0200a342a87210f9bceb044",
   "links": [
    "https://about.fb.com/news/2024/10/meta-hugging-face-and-scaleway-unveil-the-5-winners-of-the-european-ai-startup-program-at-station-f/",
@@ -1659,6 +1660,7 @@
    "https://digitalgreen.org/",
    "https://doses.ai/",
    "https://eers.surge.sh/#home",
+   "https://enterprise.atmeta.com/muse-models/",
    "https://events.atmeta.com/llamaimpactacceleratorssa",
    "https://factlymedia.com/",
    "https://farmerchat.digitalgreen.org/",
@@ -1694,9 +1696,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='dev.meta.ai', port=443): Max retries exceeded with url: /llama/llama-ai-innovation/ (Caused by NameResolutionError(\"HTTPSConnection(host='dev.meta.ai', port=443): Failed to r"
  },
  "microsoft-ai-for-good-lab-open-call": {
-  "last_checked": "2026-12-03T14:14:04",
+  "last_checked": "2026-12-04T20:10:22",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:04",
+  "last_ok": "2026-12-04T20:10:22",
   "hash": "bc4279d314604b811722c0c203c5df20fae74c2329f6f7f287668a73d84eea36",
   "links": [
    "https://about.ads.microsoft.com/en-us?s_cid=dig-src_uhfcomm",
@@ -1841,9 +1843,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.microsoft.com', port=443): Max retries exceeded with url: /en-us/research/academic-program/ai-for-good-lab-open-call/ (Caused by NameResolutionError(\"HTTPSConnection(host"
  },
  "microsoft-azure-for-academic-research-credits-cont": {
-  "last_checked": "2026-12-03T14:14:05",
+  "last_checked": "2026-12-04T20:10:24",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:05",
+  "last_ok": "2026-12-04T20:10:24",
   "hash": "5736178a98226babe6d3367fa1c8b3e74217db7caae6b09d7119f20219927dd0",
   "links": [
    "https://account.microsoft.com/",
@@ -1945,9 +1947,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.microsoft.com', port=443): Max retries exceeded with url: /en-us/azure-academic-research/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.microsoft.com', port=4"
  },
  "nvidia-academic-grant-program": {
-  "last_checked": "2026-12-03T14:14:07",
+  "last_checked": "2026-12-04T20:10:25",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:07",
+  "last_ok": "2026-12-04T20:10:25",
   "hash": "77fb25398c704b4ae6dde639442f3cdac26fbd90ec7f6a35e9e9285f15d38584",
   "links": [
    "http://ai.nvidia.com",
@@ -2138,9 +2140,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.nvidia.com', port=443): Max retries exceeded with url: /en-us/industries/higher-education-research/academic-grant-program/ (Caused by NameResolutionError(\"HTTPSConnection"
  },
  "ibm-ibm-sustainability-accelerator": {
-  "last_checked": "2026-12-03T14:14:10",
+  "last_checked": "2026-12-04T20:10:28",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:10",
+  "last_ok": "2026-12-04T20:10:28",
   "hash": "7730caa527f14d1c85a472ea3ad45e5185b815173175cba9c7b8bb94d3e01bb9",
   "links": [
    "https://blogs.worldbank.org/en/voices/we-can-do-more-help-countries-deal-climate-disasters",
@@ -2165,9 +2167,9 @@
   "last_error": "HTTP 403"
  },
  "anthropic-claude-for-nonprofits": {
-  "last_checked": "2026-12-03T14:14:10",
+  "last_checked": "2026-12-04T20:10:28",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:10",
+  "last_ok": "2026-12-04T20:10:28",
   "hash": "f545fea9d87fcbb1c77cb13031166118272a4ecd38df03e19fe3286b84927f31",
   "links": [
    "https://academy.claude.com/",
@@ -2299,9 +2301,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='claude.com', port=443): Max retries exceeded with url: /solutions/nonprofits (Caused by NameResolutionError(\"HTTPSConnection(host='claude.com', port=443): Failed to resolve '"
  },
  "esri-esri-nonprofit-program": {
-  "last_checked": "2026-12-03T14:14:11",
+  "last_checked": "2026-12-04T20:10:29",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:11",
+  "last_ok": "2026-12-04T20:10:29",
   "hash": "713f8e4dc99c79efd958cfed1cb6fbba316d60d4fd449a037098c9333902cc43",
   "links": [
    "https://app.ngok.techsoup.org/Default.aspx?vendorAppId=06b0c7d4-075c-458f-a5b7-d2b1409ffd9d",
@@ -2330,9 +2332,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.esri.com', port=443): Max retries exceeded with url: /en-us/industries/nonprofit/nonprofit-program (Caused by NameResolutionError(\"HTTPSConnection(host='www.esri.com', po"
  },
  "planet-planet-science-nonprofit-programs": {
-  "last_checked": "2026-12-03T14:14:13",
+  "last_checked": "2026-12-04T20:10:31",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:13",
+  "last_ok": "2026-12-04T20:10:31",
   "hash": "e85cc0408ffe51c5dbc4b5519ec459e2b549c148f69179f7e003a11ebbf02acb",
   "links": [
    "http://community.planet.com/",
@@ -2450,9 +2452,9 @@
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.planet.com', port=443): Read timed out. (read timeout=30)"
  },
  "idrc-idrc-funding-calls": {
-  "last_checked": "2026-12-03T14:14:14",
+  "last_checked": "2026-12-04T20:10:32",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:14",
+  "last_ok": "2026-12-04T20:10:32",
   "hash": "9e6a492d04f16e8a75acd55cd2f38d375a887dddd600e8acd6fb1c5a03322fed",
   "links": [
    "https://idl-bnc-idrc.dspacedirect.org/?locale-attribute=en",
@@ -2521,9 +2523,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='idrc-crdi.ca', port=443): Max retries exceeded with url: /en/funding (Caused by NameResolutionError(\"HTTPSConnection(host='idrc-crdi.ca', port=443): Failed to resolve 'idrc-c"
  },
  "jst-satreps-call-announcements": {
-  "last_checked": "2026-12-03T14:14:16",
+  "last_checked": "2026-12-04T20:10:34",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:16",
+  "last_ok": "2026-12-04T20:10:34",
   "hash": "b0af03ee77949b4db34d40c73067dfff03af13a9feacfad52949c3b559700e44",
   "links": [
    "https://form2.jst.go.jp/s/satreps_question",
@@ -2576,9 +2578,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.jst.go.jp', port=443): Max retries exceeded with url: /global/english/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.jst.go.jp', port=443): Failed to resolve "
  },
  "jsps-invitational-fellowships-application": {
-  "last_checked": "2026-12-03T14:14:18",
+  "last_checked": "2026-12-04T20:10:36",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:18",
+  "last_ok": "2026-12-04T20:10:36",
   "hash": "c70957ca6b320b2bb04decef3103e019185b2f31477bd98597998a6f37db1355",
   "links": [
    "https://warp.ndl.go.jp/info:ndljp/pid/12354299/www.jsps.go.jp/english/e-inv/index.html",
@@ -2658,10 +2660,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.jsps.go.jp', port=443): Max retries exceeded with url: /english/e-inv/application/index.html (Caused by NameResolutionError(\"HTTPSConnection(host='www.jsps.go.jp', port=4"
  },
  "nasa-roses-solicitations-sara": {
-  "last_checked": "2026-12-03T14:14:19",
+  "last_checked": "2026-12-04T20:10:37",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:19",
-  "hash": "bae918b1e8cc7dfed41ac03676b78f05d4e5fd9ab7ea291a7d9dedc86974df45",
+  "last_ok": "2026-12-04T20:10:37",
+  "hash": "f8d2f8ab2b337dcd711810c6cc15b635e983c046baa9ec6da46550db272ce4cd",
   "links": [
    "http://oig.nasa.gov/",
    "https://assets.science.nasa.gov/content/dam/science/cds/researchers/library-and-useful-links/2025/How_to_Subscribe_to_the_ROSES-2025_Due_Date_Calendars-tagged.pdf",
@@ -2695,11 +2697,11 @@
    "https://science.nasa.gov/about/",
    "https://science.nasa.gov/aeronautics/",
    "https://science.nasa.gov/asteroids-comets-meteors/",
+   "https://science.nasa.gov/astrobiology/missions/",
    "https://science.nasa.gov/astromaterials/",
    "https://science.nasa.gov/astrophysics/",
    "https://science.nasa.gov/biological-physical/",
-   "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
-   "https://science.nasa.gov/blogs/honors/2026/10/15/time-best-inventions-of-2026/",
+   "https://science.nasa.gov/blogs/escapade/2026/11/23/nasas-escapade-captures-parting-images-of-earth-on-its-way-to-mars/",
    "https://science.nasa.gov/citizen-science/",
    "https://science.nasa.gov/climate-change/",
    "https://science.nasa.gov/dark-energy/",
@@ -2709,13 +2711,12 @@
    "https://science.nasa.gov/earth/",
    "https://science.nasa.gov/earth/data/",
    "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-   "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-   "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
+   "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
    "https://science.nasa.gov/earth/explore/",
    "https://science.nasa.gov/earth/facts/",
    "https://science.nasa.gov/earth/in-action/",
    "https://science.nasa.gov/earth/multimedia/",
-   "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+   "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
    "https://science.nasa.gov/es/",
    "https://science.nasa.gov/exoplanets/",
    "https://science.nasa.gov/for-everyone/",
@@ -2731,10 +2732,12 @@
    "https://science.nasa.gov/mercury/",
    "https://science.nasa.gov/mission/hubble/",
    "https://science.nasa.gov/mission/osiris-rex/",
+   "https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/",
    "https://science.nasa.gov/mission/webb/",
    "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
    "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
    "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
+   "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
    "https://science.nasa.gov/moon/",
    "https://science.nasa.gov/multimedia/",
    "https://science.nasa.gov/nasa-missions/",
@@ -2763,7 +2766,6 @@
    "https://science.nasa.gov/researchers/sara/library-and-useful-links/",
    "https://science.nasa.gov/researchers/science-information-policy/",
    "https://science.nasa.gov/researchers/solicitations/roses-2025/",
-   "https://science.nasa.gov/researchers/solicitations/roses-2025/a-17-hydrosphere-corrections/",
    "https://science.nasa.gov/researchers/solicitations/roses-2025/amendment-84-e-3-space-biology-research-studies-space-crop-biosensors/",
    "https://science.nasa.gov/researchers/suborbital/",
    "https://science.nasa.gov/researchers/volunteer-review-panels/",
@@ -2806,6 +2808,7 @@
    "https://www.nasa.gov/aeronautics/science-in-the-air/",
    "https://www.nasa.gov/aeronautics/supersonic-flight/",
    "https://www.nasa.gov/apps/",
+   "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
    "https://www.nasa.gov/budgets-plans-and-reports/",
    "https://www.nasa.gov/careers/",
    "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/",
@@ -2822,8 +2825,7 @@
    "https://www.nasa.gov/espanol/aeronautica-en-espanol/",
    "https://www.nasa.gov/events/",
    "https://www.nasa.gov/foia/",
-   "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
-   "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
+   "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
    "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
    "https://www.nasa.gov/get-involved/",
    "https://www.nasa.gov/history/",
@@ -2869,7 +2871,7 @@
    "https://www.nasa.gov/nasa-newsletters/",
    "https://www.nasa.gov/nasa-organization/",
    "https://www.nasa.gov/nasa-web-privacy-policy-and-important-notices/",
-   "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "https://www.nasa.gov/news-release/send-your-name-to-titan-aboard-nasas-dragonfly-mission/",
    "https://www.nasa.gov/news/",
    "https://www.nasa.gov/news/nasa-media-contacts/",
    "https://www.nasa.gov/news/recently-published/",
@@ -2890,6 +2892,7 @@
    "https://www.nasa.gov/technology-transfer-spinoffs/",
    "https://www.nasa.gov/technology/",
    "https://www.nasa.gov/technology/joining-demonstrations-in-space/",
+   "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
    "https://www.youtube.com/watch?v=FdnnUpWBlrk",
    "https://www.youtube.com/watch?v=R56T457HdDI",
    "https://youtu.be/62QqJ2Nnlzc"
@@ -2902,10 +2905,10 @@
   "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
  },
  "minciencias-convocatorias-minciencias": {
-  "last_checked": "2026-12-03T14:14:21",
+  "last_checked": "2026-12-04T20:10:39",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:21",
-  "hash": "2f3132b28fbc1ca5e1d005a87fc352bb76f8cccae097fc256fab5fbcbc51289e",
+  "last_ok": "2026-12-04T20:10:39",
+  "hash": "e14e6d4736de4719fae8b3c05f9e1c8cd9b4f1b3b69b46509a3431e749831eca",
   "links": [
    "https://minciencias.gov.co/atencion-al-ciudadano",
    "https://minciencias.gov.co/atencion-al-ciudadano/preguntas-frecuentes",
@@ -3030,10 +3033,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.minciencias.gov.co', port=443): Max retries exceeded with url: /convocatorias/todas (Caused by NameResolutionError(\"HTTPSConnection(host='www.minciencias.gov.co', port=44"
  },
  "minciencias-plan-de-convocatorias-actei-2025-2026": {
-  "last_checked": "2026-12-03T14:14:22",
+  "last_checked": "2026-12-04T20:10:40",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:22",
-  "hash": "468aa06a67ababbf16ecca4e78493261caf3188b018b7d6aadc4452a52fd01c3",
+  "last_ok": "2026-12-04T20:10:40",
+  "hash": "0d3caa992c25f34046eb692d0e7c0faa93a19241132111c7dc5cc2b4f4d5f30d",
   "links": [
    "https://minciencias.gov.co/",
    "https://minciencias.gov.co/atencion-al-ciudadano",
@@ -3165,9 +3168,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='minciencias.gov.co', port=443): Max retries exceeded with url: /plan-convocatorias-actei-2025-2026-0 (Caused by NameResolutionError(\"HTTPSConnection(host='minciencias.gov.co'"
  },
  "fapesp-calls-for-proposals-2026": {
-  "last_checked": "2026-12-03T14:14:25",
+  "last_checked": "2026-12-04T20:10:42",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:25",
+  "last_ok": "2026-12-04T20:10:42",
   "hash": "60755ca94acbaf8e8258f7dcb40fd5bf8fd48caf836ac85a9a5dc28c5442981b",
   "links": [
    "http://agencia.fapesp.br/en/",
@@ -3332,9 +3335,9 @@
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='fapesp.br', port=443): Max retries exceeded with url: /en/17334/call-for-proposals-2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='fapesp.br', port=443) at 0x1d967"
  },
  "grand-challenges-canada-apply-for-funding": {
-  "last_checked": "2026-12-03T14:14:25",
+  "last_checked": "2026-12-04T20:10:43",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:25",
+  "last_ok": "2026-12-04T20:10:43",
   "hash": "ca04e9706542e0b52b382775cfdbd03a9c631fdede5a015ec9176f6534ae8f3f",
   "links": [
    "http://www.beinginitiative.org/",
@@ -3385,10 +3388,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.grandchallenges.ca', port=443): Max retries exceeded with url: /apply-for-funding/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.grandchallenges.ca', port=443"
  },
  "nsfc-nsfc-international-cooperation-guides": {
-  "last_checked": "2026-12-03T14:14:29",
+  "last_checked": "2026-12-04T20:10:45",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:29",
-  "hash": "dc947e7ec57fa41adc927fae945fd42c98076cf3eec33edfaf67d798fd51ddf8",
+  "last_ok": "2026-12-04T20:10:45",
+  "hash": "9b2a76936ab532d5e3b7e2e5ac8fa68acef24e212d5f778563c8cb047a5c4e7d",
   "links": [
    "http://grants.nsfc.gov.cn/egrantweb/help-center?nTabs=fzr",
    "https://cgzh.nsfc.cn",
@@ -3406,8 +3409,7 @@
    "https://mp.weixin.qq.com/s/u2_h_yWZzU-ZbvmBHpBtBQ",
    "https://mp.weixin.qq.com/s/yR9eI-rQAFbuZ2DmpBinog",
    "https://service.most.gov.cn/",
-   "https://www.gov.cn/yaowen/liebiao/202612/content_7087749.htm",
-   "https://www.gov.cn/yaowen/liebiao/202612/content_7087807.htm",
+   "https://www.gov.cn/yaowen/liebiao/202612/content_7087933.htm",
    "https://www.news.cn/politics/leaders/20261119/e36c00c334714fcda0f1145882c695cc/c.html",
    "https://www.news.cn/politics/leaders/20261120/39f7d1ad23f3469f9d9b5003a9cda75b/c.html",
    "https://www.news.cn/politics/leaders/20261120/699f5c485e014d5aad89756f0f20b78d/c.html",
@@ -3534,9 +3536,9 @@
   "last_error": "SSLError: HTTPSConnectionPool(host='www.nsfc.gov.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: una"
  },
  "usda-fas-borlaug-fellowship-program-grants-gov": {
-  "last_checked": "2026-12-03T14:14:30",
+  "last_checked": "2026-12-04T20:10:46",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:30",
+  "last_ok": "2026-12-04T20:10:46",
   "hash": "39a3c0b7188828982c5939a9938cfd85dd8ca3ee815cef6056a102c3a025bc5b",
   "links": [
    "https://files.simpler.grants.gov/opportunities/bd5eb2ec-d0c0-4137-b0f2-185f37785dee/attachments/1039d67f-e9bd-4f4c-b4ca-5ef995806c2b/FY26_BFP_NOFO_FINAL.pdf",
@@ -3576,9 +3578,9 @@
   "last_error": "HTTP 403"
  },
  "secihti-mexico-convocatorias-secihti": {
-  "last_checked": "2026-12-03T14:14:32",
+  "last_checked": "2026-12-04T20:10:48",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:32",
+  "last_ok": "2026-12-04T20:10:48",
   "hash": "10efa10b06861abd2e07ba0abf41511fc1d1868111ee49da76338dc39bbb763c",
   "links": [
    "http://outlook.com/owa/secihiti.mx",
@@ -3637,9 +3639,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='secihti.mx', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='secihti.mx', port=443): Failed to resolve 'secihti.mx' ([Errno "
  },
  "green-climate-fund-cgiar-system-organization-accre": {
-  "last_checked": "2026-12-03T14:14:33",
+  "last_checked": "2026-12-04T20:10:49",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:33",
+  "last_ok": "2026-12-04T20:10:49",
   "hash": "a73a1e1473eb6d63f6abcca390f8f3fd5f66f01c70bf70b637d8a87466f64f3c",
   "links": [
    "https://apps.gcfund.org",
@@ -3706,6 +3708,8 @@
    "https://www.greenclimate.fund/document/enhancing-sustainable-land-management-and-climate-resilient-agri-food-systems-cote-divoire-laraci",
    "https://www.greenclimate.fund/document/gender-action-plan-fp304-enhancing-sustainable-land-management-and-climate-resilient-agri-food-systems-cote-divoire-laraci",
    "https://www.greenclimate.fund/document/gender-assessment-fp304-enhancing-sustainable-land-management-and-climate-resilient-agri-food-systems-cote-divoire-laraci",
+   "https://www.greenclimate.fund/node/89829",
+   "https://www.greenclimate.fund/node/89830",
    "https://www.greenclimate.fund/partners",
    "https://www.greenclimate.fund/partners/accredited-entities",
    "https://www.greenclimate.fund/partners/accredited-entities/cgiar#documents",
@@ -3751,9 +3755,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.greenclimate.fund', port=443): Max retries exceeded with url: /partners/accredited-entities/cgiar (Caused by NameResolutionError(\"HTTPSConnection(host='www.greenclimate.f"
  },
  "green-climate-fund-readiness-and-preparatory-suppo": {
-  "last_checked": "2026-12-03T14:14:34",
+  "last_checked": "2026-12-04T20:10:50",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:34",
+  "last_ok": "2026-12-04T20:10:50",
   "hash": "2c7dcbe9762eb200c4e1b523843ae44cd3b1ec54dc5e18f56a5ed81bf39973be",
   "links": [
    "https://apps.gcfund.org",
@@ -3830,6 +3834,8 @@
    "https://www.greenclimate.fund/document/guide-direct-access-entities-strategic-planning-readiness-support",
    "https://www.greenclimate.fund/document/readiness-strategy-2024-2027",
    "https://www.greenclimate.fund/document/revised-readiness-results-management-framework-rrmf",
+   "https://www.greenclimate.fund/node/89829",
+   "https://www.greenclimate.fund/node/89830",
    "https://www.greenclimate.fund/partners",
    "https://www.greenclimate.fund/partners/accredited-entities",
    "https://www.greenclimate.fund/partners/investors",
@@ -3867,9 +3873,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.greenclimate.fund', port=443): Max retries exceeded with url: /access-funding/readiness-preparatory-support (Caused by NameResolutionError(\"HTTPSConnection(host='www.gree"
  },
  "adaptation-fund-apply-for-funding-innovation-lla-w": {
-  "last_checked": "2026-12-03T14:14:36",
+  "last_checked": "2026-12-04T20:10:52",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:36",
+  "last_ok": "2026-12-04T20:10:52",
   "hash": "a474b424caed0b4305101dd1d6c389927fccc6b95d54e5b9657895fc9f6ec7f8",
   "links": [
    "https://act.unfoundation.org/onlineactions/ql-Plvl-8UyPnR2kZ52-XQ2",
@@ -4020,8 +4026,8 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.adaptation-fund.org', port=443): Max retries exceeded with url: /apply-funding/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.adaptation-fund.org', port=443):"
  },
  "wfp-innovation-accelerator-adaptation-fund-adaptat": {
-  "last_checked": "2026-12-03T14:14:37",
-  "failures": 4,
+  "last_checked": "2026-12-04T20:10:54",
+  "failures": 5,
   "last_ok": "2026-11-28T19:24:19",
   "hash": "2ddb8514a77f8433b5d5e9345339f6e25e1dff83860d53fd6ccf3b445c2a8d27",
   "links": [
@@ -4067,9 +4073,9 @@
   "last_error": "HTTP 403"
  },
  "un-ctcn-unep-adaptation-fund-afcia-technical-assis": {
-  "last_checked": "2026-12-03T14:14:39",
+  "last_checked": "2026-12-04T20:10:55",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:39",
+  "last_ok": "2026-12-04T20:10:55",
   "hash": "0a271486d25764b5403691097d3776f116a81f0a17f33395653591a2ea438c6b",
   "links": [
    "https://forms.microsoft.com/e/mJ1XfUsd02",
@@ -4098,8 +4104,8 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.ctc-n.org', port=443): Max retries exceeded with url: /whats-happening/events/climate-adaptation-innovation-latin-america-and-caribbean (Caused by NameResolutionError(\"HT"
  },
  "wfp-wfp-innovation-apply": {
-  "last_checked": "2026-12-03T14:14:40",
-  "failures": 4,
+  "last_checked": "2026-12-04T20:10:56",
+  "failures": 5,
   "last_ok": "2026-11-28T19:24:21",
   "hash": "de7e9f9d773e3164876489d9271b03695cbd4cf29d1911ca8818f92ca23e33fd",
   "links": [
@@ -4122,9 +4128,9 @@
   "last_error": "HTTP 403"
  },
  "gef-gef-council-meetings-work-programs": {
-  "last_checked": "2026-12-03T14:14:42",
+  "last_checked": "2026-12-04T20:10:58",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:42",
+  "last_ok": "2026-12-04T20:10:58",
   "hash": "efe92d6e317910c79ccc1f5d50614018a8d83fc99506744b3d6cac7e46b6e73a",
   "links": [
    "https://gefportal.worldbank.org",
@@ -4365,9 +4371,9 @@
   "last_error": "HTTP 403"
  },
  "inter-american-development-bank-idb-lab-idb-calls": {
-  "last_checked": "2026-12-03T14:14:43",
+  "last_checked": "2026-12-04T20:10:59",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:43",
+  "last_ok": "2026-12-04T20:10:59",
   "hash": "d0b1f5c88d752262a031e0b62288751088169e283988bcf7a24601a54e32ebdd",
   "links": [
    "https://events.iadb.org/calendar/?lang=en",
@@ -4419,9 +4425,9 @@
   "last_error": "HTTP 503"
  },
  "fontagro-idb-iica-fontagro-annual-call": {
-  "last_checked": "2026-12-03T14:14:45",
+  "last_checked": "2026-12-04T20:11:01",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:45",
+  "last_ok": "2026-12-04T20:11:01",
   "hash": "155c8ddab30dc92bc3e10aeeccdf58e816ee999ba6e1e7b17a7d91838c526cb2",
   "links": [
    "https://fontagro.org/en/alianzas",
@@ -4454,10 +4460,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='fontagro.org', port=443): Max retries exceeded with url: /en/iniciativas/convocatorias/convocatoria-2026 (Caused by NameResolutionError(\"HTTPSConnection(host='fontagro.org', "
  },
  "itu-ai-for-good-geoai-challenge-ai-for-climate-inn": {
-  "last_checked": "2026-12-03T14:14:48",
+  "last_checked": "2026-12-04T20:11:04",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:48",
-  "hash": "3a19f6f195e05e50ed59101571365a85c9acf6cfd9c8fe0d468aa585c72f722c",
+  "last_ok": "2026-12-04T20:11:04",
+  "hash": "56013cd66cf56beef144af3840ad11284e76fe7b976ba765bf452848eef863dc",
   "links": [
    "https://2027summit.aiforgood.itu.int/",
    "https://2027summit.aiforgood.itu.int/passes",
@@ -4503,9 +4509,9 @@
    "https://aiforgood.itu.int/event/ai-for-good-sandbox-hackathon-united-arab-emirates/",
    "https://aiforgood.itu.int/event/an-agentic-platform-for-earth-intelligence-earth-virtual-experts-community-driven-model-context-protocol-registry/",
    "https://aiforgood.itu.int/event/geogpt-multimodal-ai-for-earth-data-analysis-and-sustainable-development/",
+   "https://aiforgood.itu.int/event/international-ai-open-innovation-conference/",
    "https://aiforgood.itu.int/event/introduction-to-terratorch/",
    "https://aiforgood.itu.int/event/launch-of-2026-itu-geoai-challenge-reaching-new-heights-with-geofm-embeddings/",
-   "https://aiforgood.itu.int/event/trust-in-action-putting-context-and-control-to-work/",
    "https://aiforgood.itu.int/eventcat/discovery-geoai/",
    "https://aiforgood.itu.int/global-initiative-on-ai-for-agri-food-systems/",
    "https://aiforgood.itu.int/innovate-for-impact",
@@ -4560,9 +4566,9 @@
   "last_error": "HTTP 403"
  },
  "world-bank-global-data-facility": {
-  "last_checked": "2026-12-03T14:14:48",
+  "last_checked": "2026-12-04T20:11:04",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:48",
+  "last_ok": "2026-12-04T20:11:04",
   "hash": "bd3cc84e2314eaa1a8908ebf1a58cbeddfd7b0f7bc95e4935bc30faf650440b8",
   "links": [
    "https://blogs.worldbank.org/team/maria-gabriela-tercero-gomez",
@@ -4596,9 +4602,9 @@
   "last_error": "HTTP 403"
  },
  "climate-investment-funds-cif-news-calls-for-expres": {
-  "last_checked": "2026-12-03T14:14:50",
+  "last_checked": "2026-12-04T20:11:06",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:50",
+  "last_ok": "2026-12-04T20:11:06",
   "hash": "32f170bcaf20a26b1ea761186952bb844958f30a8000774f338c788c3bbfdad7",
   "links": [
    "https://www.cif.org/contact-us",
@@ -4636,9 +4642,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.cif.org', port=443): Max retries exceeded with url: /news (Caused by NameResolutionError(\"HTTPSConnection(host='www.cif.org', port=443): Failed to resolve 'www.cif.org' ("
  },
  "soff-wmo-undp-unep-soff-access": {
-  "last_checked": "2026-12-03T14:14:52",
+  "last_checked": "2026-12-04T20:11:09",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:52",
+  "last_ok": "2026-12-04T20:11:09",
   "hash": "3a665b04a2e694bec78146ff282d9e74884bfa39fc58f16ef9a949685dd5c9fe",
   "links": [
    "https://earlywarningsforall.org",
@@ -4702,9 +4708,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.un-soff.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.un-soff.org', port=443): Failed to resolve 'www.un-sof"
  },
  "fontagro-convocatorias-listing-incl-convocatoria-2": {
-  "last_checked": "2026-12-03T14:14:53",
+  "last_checked": "2026-12-04T20:11:09",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:53",
+  "last_ok": "2026-12-04T20:11:09",
   "hash": "3f647fb2792020426ce922dd827fb9495b7b13b8245247ac7d45886f8f254bac",
   "links": [
    "https://fontagro.org/en/alianzas",
@@ -4746,9 +4752,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='fontagro.org', port=443): Max retries exceeded with url: /en/iniciativas/convocatorias/ (Caused by NameResolutionError(\"HTTPSConnection(host='fontagro.org', port=443): Failed"
  },
  "fontagro-news": {
-  "last_checked": "2026-12-03T14:14:54",
+  "last_checked": "2026-12-04T20:11:10",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:54",
+  "last_ok": "2026-12-04T20:11:10",
   "hash": "1f141900eb5058d0c5a94b67977876cdc81163e815c06dd3849f6c3831d461c9",
   "links": [
    "https://fontagro.org/es/alianzas",
@@ -4770,10 +4776,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='fontagro.org', port=443): Max retries exceeded with url: /es/noticias (Caused by NameResolutionError(\"HTTPSConnection(host='fontagro.org', port=443): Failed to resolve 'fonta"
  },
  "apn-calls-for-proposals": {
-  "last_checked": "2026-12-03T14:14:57",
+  "last_checked": "2026-12-04T20:11:13",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:57",
-  "hash": "6aba2268460945f8e578f82d4e1bb6d0495be401019235801066b9d85ddaa0a5",
+  "last_ok": "2026-12-04T20:11:13",
+  "hash": "1f6e32e72d62632bcab7a3b49d6e314189666489ad9816236104274efa95a2c5",
   "links": [
    "https://donate.apn-gcr.org/",
    "https://ja.apn-gcr.org",
@@ -4833,9 +4839,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.apn-gcr.org', port=443): Max retries exceeded with url: /opportunities/calls-for-proposals/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.apn-gcr.org', port=4"
  },
  "inter-american-institute-for-global-change-researc": {
-  "last_checked": "2026-12-03T14:14:57",
+  "last_checked": "2026-12-04T20:11:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:57",
+  "last_ok": "2026-12-04T20:11:14",
   "hash": "345fff1cf80d8241f1864e5ee27861be5e9b3df9fedcf278a3062eb1c1a7be73",
   "links": [
    "http://iai.int/pdf/en/iai-open-data-policy-e.pdf",
@@ -4882,9 +4888,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.iai.int', port=443): Max retries exceeded with url: /en/post/detail/Call-for-applicants (Caused by NameResolutionError(\"HTTPSConnection(host='www.iai.int', port=443): Fai"
  },
  "iai-seed-grant-programme": {
-  "last_checked": "2026-12-03T14:14:59",
+  "last_checked": "2026-12-04T20:11:15",
   "failures": 0,
-  "last_ok": "2026-12-03T14:14:59",
+  "last_ok": "2026-12-04T20:11:15",
   "hash": "b76b59d1f135d65d2b1c58185db0f894a486d3400e43bda300bdb57b2dc6fdbe",
   "links": [
    "http://iai.int/pdf/en/iai-open-data-policy-e.pdf",
@@ -4948,8 +4954,8 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.iai.int', port=443): Max retries exceeded with url: /en/capacity-building/seed-grant (Caused by NameResolutionError(\"HTTPSConnection(host='www.iai.int', port=443): Failed"
  },
  "geo-mountains-geo-work-programme-mri-cnr-isac-sdc": {
-  "last_checked": "2026-12-03T14:15:23",
-  "failures": 1,
+  "last_checked": "2026-12-04T20:11:39",
+  "failures": 2,
   "last_ok": "2026-12-02T09:52:03",
   "hash": "9a14be20e2500243183d6b74c384783b8e8eadd31cf4c8f08a37c8aa7cd157b3",
   "links": [
@@ -5038,10 +5044,10 @@
   "last_error": "HTTP 503"
  },
  "group-on-earth-observations-geo-get-involved-event": {
-  "last_checked": "2026-12-03T14:15:24",
+  "last_checked": "2026-12-04T20:11:40",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:24",
-  "hash": "56eb160deac1fd3f056218fc73db6ed93c688a140774a9fba178910e0b97690b",
+  "last_ok": "2026-12-04T20:11:40",
+  "hash": "99b4fada1690fdc0701071cb2f7a6822ba616c98e00dc23b2cd746855aa7ea19",
   "links": [
    "https://earthobservations.org/",
    "https://earthobservations.org/about-us",
@@ -5089,7 +5095,6 @@
    "https://earthobservations.org/storage/documents/Vacancies/202511_ToR_Events Officer.pdf",
    "https://earthobservations.org/storage/documents/Vacancies/202511_ToR_GEO Work Programme Analyst.pdf",
    "https://earthobservations.org/storage/documents/Vacancies/202511_ToR_Member Services Associate.pdf",
-   "https://earthobservations.org/storage/documents/Vacancies/202511_ToR_Partnerships Coordinator_GEO POs and Associates.pdf",
    "https://earthobservations.org/storage/documents/Vacancies/202511_ToR_Partnerships Coordinator_Youth_Industry_Indigenous Peoples.pdf",
    "https://earthobservations.org/storage/members/Membership%20guidelines%20for%20Regional%20GEOs%20and%20countries.pdf",
    "https://earthobservations.org/terms-of-service",
@@ -5105,10 +5110,10 @@
   "last_error": "HTTP 403"
  },
  "cgiar-iaes-spia-iaes-news-and-calls": {
-  "last_checked": "2026-12-03T14:15:24",
+  "last_checked": "2026-12-04T20:11:40",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:24",
-  "hash": "91c9276a6d36781fc12463a2335559347c19445cbe17cd4d2f65aff9fd064829",
+  "last_ok": "2026-12-04T20:11:40",
+  "hash": "28f8b2a78620d977631afee11b63f265ab09f710ad49b94b6fb948e0eb40d1c4",
   "links": [
    "https://iaes.cgiar.org/",
    "https://iaes.cgiar.org/#main-content",
@@ -5150,7 +5155,6 @@
    "https://iaes.cgiar.org/isdc/publications",
    "https://iaes.cgiar.org/isdc/publications/ai-independent-science-advice-assessing-role-large-language-models-isdc-review",
    "https://iaes.cgiar.org/isdc/publications/cgiar-futures-study-nutrition-health-and-food-security",
-   "https://iaes.cgiar.org/isdc/publications/enhancing-isdc-advice-assessing-awareness-perceptions-and-use-isdc-advice-across",
    "https://iaes.cgiar.org/isdc/publications/foresight-and-trade-implications-one-cgiar-overview",
    "https://iaes.cgiar.org/isdc/review-25-30-portfolio",
    "https://iaes.cgiar.org/isdc/team",
@@ -5174,6 +5178,7 @@
    "https://iaes.cgiar.org/spia/news/when-doing-good-doesnt-pay",
    "https://iaes.cgiar.org/spia/our-mandate",
    "https://iaes.cgiar.org/spia/publications",
+   "https://iaes.cgiar.org/spia/publications/hard-realities-impact-evidence-why-reliable-disappointments-are-institutionally",
    "https://iaes.cgiar.org/spia/replication-files",
    "https://iaes.cgiar.org/spia/rigorously-speaking-spia-newsletter",
    "https://iaes.cgiar.org/spia/spia-affiliate-network",
@@ -5192,10 +5197,10 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='iaes.cgiar.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='iaes.cgiar.org', port=443): Failed to resolve 'iaes.cgiar.o"
  },
  "cgiar-scaling-for-impact-program-page": {
-  "last_checked": "2026-12-03T14:15:26",
+  "last_checked": "2026-12-04T20:11:42",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:26",
-  "hash": "1715edb3c4c457981b0f4f897c2770e484b03ea526a809fcc938e17e4e0e0794",
+  "last_ok": "2026-12-04T20:11:42",
+  "hash": "44cd7ea54be3c31dd66133fd122c8360f6e77f62ebf7e2818e3b2cc6c47aee7c",
   "links": [
    "https://alliancebioversityciat.org/",
    "https://cgspace.cgiar.org/bitstreams/aba369fe-d42d-4b5b-8a81-00495075aebd/download",
@@ -5411,8 +5416,8 @@
    "https://www.cgiar.org/news",
    "https://www.cgiar.org/news-events",
    "https://www.cgiar.org/news-events/news/delta-talks-explores-regional-approaches-food-system-transitions",
+   "https://www.cgiar.org/news-events/news/delta-talks-rethinks-climate-narratives-ganges-brahmaputra-meghna-delta",
    "https://www.cgiar.org/news-events/news/making-womens-empowerment-status-visible",
-   "https://www.cgiar.org/news-events/news/scaling-agroclimatic-advisories-climate-resilient-farming-viet-nam",
    "https://www.cgiar.org/news-events/news/scaling-climate-smart-mapping-and-adaptation-planning-resilient-agriculture",
    "https://www.cgiar.org/news?f%5B0%5D=news_science_program%3AScaling+for+Impact",
    "https://www.cgiar.org/ombuds-office",
@@ -5458,16 +5463,16 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.cgiar.org', port=443): Max retries exceeded with url: /cgiar-research-portfolio-2025-2030/scaling-impact (Caused by NameResolutionError(\"HTTPSConnection(host='www.cgiar.o"
  },
  "global-research-alliance-on-agricultural-ghgs-clif": {
-  "last_checked": "2026-12-03T14:15:33",
+  "last_checked": "2026-12-04T20:11:51",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:33",
+  "last_ok": "2026-12-04T20:11:51",
   "hash": "906818b1936e807deaf3b731961c1c319a3420b3e306f13a7a275b359651543f",
   "links": [
    "http://www.blacksheepdesign.co.nz",
    "https://confirmsubscription.com/h/d/A3031E9B310D0BFA",
    "https://globalresearchalliance.org/about/",
    "https://globalresearchalliance.org/awards-and-fellowships",
-   "https://globalresearchalliance.org/cdn-cgi/l/email-protection#82f1a7b4b7e1a4a1b3b3b6b9a7b4b7f6a4a1bbb5b9a7b5b0a4a1b3b2b7b9e3a4a1b3b3b4b9a7b6b2e5a4a1b3b2bab9a7b4e4a7b4b0a7b4b3eea7b5b0a4a1b3b2b3b9f1a7b4b7e3a4a1b3b3b6b9a4a1bbbbb9eaa7b4b3eea4a1b3b2bab9ebe3eca4a1bbbbb9e7a7b0e7eda4a1b3b3b6b9a7b4b5",
+   "https://globalresearchalliance.org/cdn-cgi/l/email-protection#0b2d283a3a3e306e2d283232302e3c392d283a3b3a302d283a3a3d302d28323c302e3c39622e3d3a7f2d283d3f302d283a3b38302d283a3b3330642e3d396a2d283a3b3330792e3d3e2d283a3a3e302d283a3b3a302e3d3a792d283232302e3d336a6767622e3d3a652d283232302d283a3b3a302d283f3d302d283a3a3a302d283a3a3f302d283a3b3830",
    "https://globalresearchalliance.org/community/",
    "https://globalresearchalliance.org/e-learning",
    "https://globalresearchalliance.org/events",
@@ -5488,9 +5493,9 @@
   "last_error": "ChunkedEncodingError: Response ended prematurely"
  },
  "climatelaunchpad-climate-kic-colombia-country-page": {
-  "last_checked": "2026-12-03T14:15:34",
+  "last_checked": "2026-12-04T20:11:52",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:34",
+  "last_ok": "2026-12-04T20:11:52",
   "hash": "f5163f18a29f2145dc49507d6ab5a0da7e929af75f92e8909ae4a40e44d3e26c",
   "links": [
    "https://climatelaunchpad.org/about-climatelaunchpad/",
@@ -5522,9 +5527,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='africa.ai4d.ai', port=443): Max retries exceeded with url: /calls/ (Caused by NameResolutionError(\"HTTPSConnection(host='africa.ai4d.ai', port=443): Failed to resolve 'africa"
  },
  "nsfc-nsfc-project-guide-notices": {
-  "last_checked": "2026-12-03T14:15:36",
+  "last_checked": "2026-12-04T20:11:53",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:36",
+  "last_ok": "2026-12-04T20:11:53",
   "hash": "921ddbec54339101bb3c28cbd69cf1d4dbf1de870eb6fe731d72d34756bf50fb",
   "links": [
    "https://www.nsfc.gov.cn/",
@@ -5563,9 +5568,9 @@
   "last_error": "SSLError: HTTPSConnectionPool(host='www.nsfc.gov.cn', port=443): Max retries exceeded with url: /p1/3381/2824/zntg.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certific"
  },
  "nsfc-nsfc-english-international-cooperation": {
-  "last_checked": "2026-12-03T14:15:37",
+  "last_checked": "2026-12-04T20:11:55",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:37",
+  "last_ok": "2026-12-04T20:11:55",
   "hash": "93c4992b8abb57532e110d2e2e78e61eec966e4054ff728a1a7d5144051d1899",
   "links": [
    "https://www.nsfc.gov.cn/english/site_1/about/10.html",
@@ -5591,9 +5596,9 @@
   "last_error": "SSLError: HTTPSConnectionPool(host='www.nsfc.gov.cn', port=443): Max retries exceeded with url: /english/site_1/international/D6/2026/01-20/502.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIF"
  },
  "kunming-biodiversity-fund-unep-kbf-page": {
-  "last_checked": "2026-12-03T14:15:39",
+  "last_checked": "2026-12-04T20:11:57",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:39",
+  "last_ok": "2026-12-04T20:11:57",
   "hash": "3620209a6104595182576be42ff7a293401fa8bd8cae8cb194fde714d4e02d46",
   "links": [
    "https://pixabay.com/users/pasja1000-6355831/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=4183977",
@@ -5682,9 +5687,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.unep.org', port=443): Max retries exceeded with url: /topics/nature-action/kunming-biodiversity-fund-kbf (Caused by NameResolutionError(\"HTTPSConnection(host='www.unep.or"
  },
  "cas-pifi-portal": {
-  "last_checked": "2026-12-03T14:15:42",
+  "last_checked": "2026-12-04T20:12:00",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:42",
+  "last_ok": "2026-12-04T20:12:00",
   "hash": "35d810c4299bac0e5fb28f4655e20135ece7d49b9bf801bd7f0702b4d21c0294",
   "links": [
    "http://en.ustc.edu.cn",
@@ -5718,9 +5723,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='pifi.cas.cn', port=443): Max retries exceeded with url: /front/mobi/PIFI.html (Caused by NameResolutionError(\"HTTPSConnection(host='pifi.cas.cn', port=443): Failed to resolve"
  },
  "anso-anso-announcements-and-open-calls": {
-  "last_checked": "2026-12-03T14:15:44",
+  "last_checked": "2026-12-04T20:12:02",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:44",
+  "last_ok": "2026-12-04T20:12:02",
   "hash": "b381192b6135f762cdf24bd64920bb88b04703d162d18e3d1a233fe97b0078df",
   "links": [
    "https://www.anso.org.cn",
@@ -5768,9 +5773,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.anso.org.cn', port=443): Max retries exceeded with url: /Announcements/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.anso.org.cn', port=443): Failed to resol"
  },
  "cbas-cbas-news": {
-  "last_checked": "2026-12-03T14:15:47",
+  "last_checked": "2026-12-04T20:12:06",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:47",
+  "last_ok": "2026-12-04T20:12:06",
   "hash": "8775ab17f2075c897b4c912f4c1aac85076190551db9549e42f32dc1cd97d720",
   "links": [
    "http://www.aircas.cas.cn/ways_nomination_form/",
@@ -5862,10 +5867,10 @@
   "last_error": "SSLError: HTTPSConnectionPool(host='tysp.cstec.org.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: c"
  },
  "most-national-s-t-management-information-system": {
-  "last_checked": "2026-12-03T14:15:49",
+  "last_checked": "2026-12-04T20:12:08",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:49",
-  "hash": "203e616393dee132347de40420ca49e57d5a63e5847018c11629abbb51302ffd",
+  "last_ok": "2026-12-04T20:12:08",
+  "hash": "a5a3577ac87b862e6dfdbcb0b13277a33255edce1907feb28864f37f93f97d03",
   "links": [
    "https://service.most.gov.cn/u/cms/static/202205/å¥åºä¸å®¶åºæ¬æ å_20220531223134.pdf",
    "https://service.most.gov.cn/u/cms/static/202205/å½å®¶ç§æä¸å®¶åºç®¡çåæ³_20220531223134.pdf",
@@ -5875,9 +5880,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='service.most.gov.cn', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='service.most.gov.cn', port=443): Failed to resolve 'se"
  },
  "fao-fao-china-south-south-cooperation-gateway": {
-  "last_checked": "2026-12-03T14:15:49",
+  "last_checked": "2026-12-04T20:12:08",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:49",
+  "last_ok": "2026-12-04T20:12:08",
   "hash": "aa1b59e070c03c15a6ea4fcb9922fda30132d0b2bc33de2e8f7832fde224d14c",
   "links": [
    "https://fao.org/contact-us/data-protection-and-privacy/en/",
@@ -5944,9 +5949,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.fao.org', port=443): Max retries exceeded with url: /sstc-gateway/topics/fao-china-ssc (Caused by NameResolutionError(\"HTTPSConnection(host='www.fao.org', port=443): Fail"
  },
  "corteva-agriscience-corteva-open-innovation-challe": {
-  "last_checked": "2026-12-03T14:15:51",
+  "last_checked": "2026-12-04T20:12:10",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:51",
+  "last_ok": "2026-12-04T20:12:10",
   "hash": "8e9d34d24bfdbd74707363bef9e657de07ac7b33eb1bbe29e8bdea566b344c52",
   "links": [
    "https://privacyrequest.us.corteva.com/",
@@ -5971,17 +5976,17 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='openinnovation.corteva.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='openinnovation.corteva.com', port=443): Failed "
  },
  "bayer-crop-science-bayer-crop-science-on-halo-gran": {
-  "last_checked": "2026-12-03T14:15:53",
+  "last_checked": "2026-12-04T20:12:11",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:53",
+  "last_ok": "2026-12-04T20:12:11",
   "hash": "60f7d311c6ecdf22cf415f9b4a3968e1ad756f1853cbb755ef67156c7e91f2f8",
   "links": [],
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.halo.science', port=443): Max retries exceeded with url: /company/bayer-crop-science (Caused by NameResolutionError(\"HTTPSConnection(host='www.halo.science', port=443): F"
  },
  "syngenta-group-shoots-by-syngenta-live-challenges": {
-  "last_checked": "2026-12-03T14:15:54",
+  "last_checked": "2026-12-04T20:12:13",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:54",
+  "last_ok": "2026-12-04T20:12:13",
   "hash": "34a51647bcdbb47258a9d74a17c48fd08d1c1a382ed71aa331736ccbe9683fd4",
   "links": [
    "https://shootsbysyngenta.com/",
@@ -6019,9 +6024,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.shootsbysyngenta.com', port=443): Max retries exceeded with url: /challenges (Caused by NameResolutionError(\"HTTPSConnection(host='www.shootsbysyngenta.com', port=443): F"
  },
  "world-coffee-research-wcr-news": {
-  "last_checked": "2026-12-03T14:15:55",
+  "last_checked": "2026-12-04T20:12:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:55",
+  "last_ok": "2026-12-04T20:12:14",
   "hash": "5ba3e1464ac8e27470ec2bdb0668edc2d713e70d4dbe8177cc7c34f45d736f9c",
   "links": [
    "https://cafeclima.worldcoffeeresearch.org/",
@@ -6062,9 +6067,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='worldcoffeeresearch.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='worldcoffeeresearch.org', port=443): Failed to res"
  },
  "idh-idh-news-latte-coffee-cocoa-landscapes": {
-  "last_checked": "2026-12-03T14:15:59",
+  "last_checked": "2026-12-04T20:12:17",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:59",
+  "last_ok": "2026-12-04T20:12:17",
   "hash": "00e41d7ef17d7817a5bfd5119612ccc595fac00625afb25d70b0d014cdc70130",
   "links": [
    "https://farmfitinsightshub.org/",
@@ -6136,9 +6141,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='idh.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='idh.org', port=443): Failed to resolve 'idh.org' ([Errno 11001] ge"
  },
  "ab-inbev-and-partners-100-accelerator-faq-cohort-c": {
-  "last_checked": "2026-12-03T14:15:59",
+  "last_checked": "2026-12-04T20:12:18",
   "failures": 0,
-  "last_ok": "2026-12-03T14:15:59",
+  "last_ok": "2026-12-04T20:12:18",
   "hash": "6e19eb75cf5f934d658af966958d54d5e03dad36dfa1926b8bc8da89641aeee4",
   "links": [
    "https://mailchi.mp/100accelerator/100-sing-up-page",
@@ -6155,15 +6160,15 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.100accelerator.com', port=443): Max retries exceeded with url: /faq (Caused by NameResolutionError(\"HTTPSConnection(host='www.100accelerator.com', port=443): Failed to re"
  },
  "ffar-agmission-corporate-co-funded-rfas-ffar-grant": {
-  "last_checked": "2026-12-03T14:16:01",
-  "failures": 31,
+  "last_checked": "2026-12-04T20:12:19",
+  "failures": 32,
   "last_error": "HTTP 404"
  },
  "axa-foundation-for-human-progress-calls-for-projec": {
-  "last_checked": "2026-12-03T14:16:03",
+  "last_checked": "2026-12-04T20:12:21",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:03",
-  "hash": "5a0e00a77b9a9923b03f5c22d15fb97ebedb3858e0a85df8e76eaa5c6f3f5c1a",
+  "last_ok": "2026-12-04T20:12:21",
+  "hash": "c2422348e688f944a8bf32a98b4d2f0fd567b56e54244949e0fa718224ce98fd",
   "links": [
    "https://axafoundation.org/en/about-foundation",
    "https://axafoundation.org/en/accessibility-statement",
@@ -6176,9 +6181,9 @@
    "https://axafoundation.org/en/legal-mentions",
    "https://axafoundation.org/en/news",
    "https://axafoundation.org/en/news/in-conversation-elsa-da-costa-managing-director-ashoka-france-making-room-for-young-people-is-first-and-foremost-a-matter-of-intergenerational-dialogue",
-   "https://axafoundation.org/en/news/new-gen-standing-by-young-researchers",
    "https://axafoundation.org/en/news/sante-france-partners-day-hosted-by-the-axa-foundation-for-human-progress",
    "https://axafoundation.org/en/news/the-axa-foundation-becomes-lead-partner-of-monuments-nationauxs-natural-heritage",
+   "https://axafoundation.org/en/news/the-claude-bebear-grand-prize-supporting-equal-opportunities-and-civic-engagement",
    "https://axafoundation.org/en/news/villa-albertine-and-albertine-foundation-launch-the-villa-albertine-fund-for-the-arts",
    "https://axafoundation.org/en/newsletter",
    "https://axafoundation.org/en/our-areas-of-action/art-culture-heritage",
@@ -6197,9 +6202,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='axafoundation.org', port=443): Max retries exceeded with url: /en/calls-for-projects (Caused by NameResolutionError(\"HTTPSConnection(host='axafoundation.org', port=443): Fail"
  },
  "the-branco-weiss-fellowship-application-timelines": {
-  "last_checked": "2026-12-03T14:16:04",
+  "last_checked": "2026-12-04T20:12:22",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:04",
+  "last_ok": "2026-12-04T20:12:22",
   "hash": "7fac221357ab1c04c048a8bdf77927b6d0b066ab4e40aabdd44c6c8ab897ca70",
   "links": [
    "https://brancoweissfellowship.org/",
@@ -6237,13 +6242,13 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='brancoweissfellowship.org', port=443): Max retries exceeded with url: /who-should-apply/timelines/ (Caused by NameResolutionError(\"HTTPSConnection(host='brancoweissfellowship"
  },
  "novo-nordisk-foundation-east-africa-mission-food-s": {
-  "last_checked": "2026-12-03T14:16:06",
+  "last_checked": "2026-12-04T20:12:24",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:06",
+  "last_ok": "2026-12-04T20:12:24",
   "hash": "0eb4627005e19f830dc5394d5ac5f12be92734746f4003c51b77935e071cd2fb",
   "links": [
    "https://branding.novonordiskfonden.dk/",
-   "https://novonordiskfonden.dk/cdn-cgi/l/email-protection#721b1c141d321c1d041d1c1d00161b0119141d1c16171c5c1619",
+   "https://novonordiskfonden.dk/cdn-cgi/l/email-protection#d0b9beb6bf90bebfa6bfbebfa2b4b9a3bbb6bfbeb4b5befeb4bb",
    "https://novonordiskfonden.dk/en/careers-and-jobs",
    "https://novonordiskfonden.dk/en/committees",
    "https://novonordiskfonden.dk/en/electronic-invoicing",
@@ -6317,24 +6322,24 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='novonordiskfonden.dk', port=443): Max retries exceeded with url: /en/who-we-are/east-africa/ (Caused by NameResolutionError(\"HTTPSConnection(host='novonordiskfonden.dk', port"
  },
  "noaa-grants-gov-search-api-noaa-baas-and-cpo-compe": {
-  "last_checked": "2026-12-03T14:16:06",
-  "failures": 31,
+  "last_checked": "2026-12-04T20:12:25",
+  "failures": 32,
   "last_error": "HTTP 403"
  },
  "noaa-climate-program-office-cpo-funding-opportunit": {
-  "last_checked": "2026-12-03T14:16:08",
-  "failures": 31,
+  "last_checked": "2026-12-04T20:12:27",
+  "failures": 32,
   "last_error": "HTTP 403"
  },
  "u-s-department-of-state-office-of-the-spokesman-re": {
-  "last_checked": "2026-12-03T14:16:09",
-  "failures": 31,
+  "last_checked": "2026-12-04T20:12:28",
+  "failures": 32,
   "last_error": "HTTP 403"
  },
  "u-s-department-of-state-feed-the-future-innovation": {
-  "last_checked": "2026-12-03T14:16:13",
+  "last_checked": "2026-12-04T20:12:30",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:13",
+  "last_ok": "2026-12-04T20:12:30",
   "hash": "9c4338d57dd48d8daf2ce25cbfbc2dc0709df0464907ddf6b1a99843f5254c4d",
   "links": [
    "https://files.simpler.grants.gov/opportunities/7b148400-3d26-4af7-ab04-cb82c2799a97/attachments/07cab512-cb38-401d-9b06-b03612921f2c/Feed_the_Future_Innovation_Labs_Statement_of_Interest_-_QA.pdf",
@@ -6371,14 +6376,14 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='simpler.grants.gov', port=443): Max retries exceeded with url: /opportunity/7b148400-3d26-4af7-ab04-cb82c2799a97 (Caused by NameResolutionError(\"HTTPSConnection(host='simpler"
  },
  "nasa-roses-solicitations-page": {
-  "last_checked": "2026-12-03T14:16:14",
-  "failures": 31,
+  "last_checked": "2026-12-04T20:12:32",
+  "failures": 32,
   "last_error": "HTTP 404"
  },
  "nih-fogarty-international-center-geohealth-program": {
-  "last_checked": "2026-12-03T14:16:15",
-  "failures": 14,
-  "last_ok": "2026-11-18T19:50:10",
+  "last_checked": "2026-12-04T20:12:33",
+  "failures": 0,
+  "last_ok": "2026-12-04T20:12:33",
   "hash": "335570679aa926a01c282770c2b03dd048db8fe7c0cae43fc0baeff1ffbbe13f",
   "links": [
    "http://blog.grants.gov/",
@@ -6411,14 +6416,14 @@
   "last_error": "SSLError: HTTPSConnectionPool(host='www.grants.gov', port=443): Max retries exceeded with url: /search-results-detail/363873 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] cer"
  },
  "usda-foreign-agricultural-service-food-for-progres": {
-  "last_checked": "2026-12-03T14:16:16",
-  "failures": 31,
+  "last_checked": "2026-12-04T20:12:34",
+  "failures": 32,
   "last_error": "HTTP 403"
  },
  "usda-fas-food-for-progress-fy2026-nofo-reference-f": {
-  "last_checked": "2026-12-03T14:16:18",
+  "last_checked": "2026-12-04T20:12:36",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:18",
+  "last_ok": "2026-12-04T20:12:36",
   "hash": "d02ca621183f2e105bd4f83f9065f3e66afb2a43afb610413bb58a9293a4e401",
   "links": [
    "https://apps.fas.usda.gov/fais/webapp",
@@ -6464,9 +6469,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='simpler.grants.gov', port=443): Max retries exceeded with url: /opportunity/362536 (Caused by NameResolutionError(\"HTTPSConnection(host='simpler.grants.gov', port=443): Faile"
  },
  "european-commission-funding-tenders-portal-msca-20": {
-  "last_checked": "2026-12-03T14:16:19",
+  "last_checked": "2026-12-04T20:12:37",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:19",
+  "last_ok": "2026-12-04T20:12:37",
   "hash": "25d21a6a559431d994cec49586d9a11710ccbe8ef9c1717ffe9d48cb9cbd7da9",
   "links": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/data/topic-list.html"
@@ -6474,13 +6479,13 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='ec.europa.eu', port=443): Max retries exceeded with url: /info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-DN-01-01 (Caused by N"
  },
  "european-commission-horizon-europe-search-api-fort": {
-  "last_checked": "2026-12-03T14:16:51",
-  "failures": 31,
-  "last_error": "ReadTimeout: HTTPSConnectionPool(host='api.tech.ec.europa.eu', port=443): Read timed out. (read timeout=30)"
+  "last_checked": "2026-12-04T20:12:40",
+  "failures": 32,
+  "last_error": "HTTP 405"
  },
  "european-space-agency-living-planet-fellowship-eo": {
-  "last_checked": "2026-12-03T14:16:52",
-  "failures": 0,
+  "last_checked": "2026-12-04T20:13:10",
+  "failures": 1,
   "last_ok": "2026-12-03T14:16:52",
   "hash": "4adc6730316ef290c94a38b31661e837019771088d25248a2a769bd90d377b96",
   "links": [
@@ -6575,12 +6580,12 @@
    "https://eo4society.esa.int/virtual-labs/",
    "https://twitter.com/EO_OPEN_SCIENCE?ref_src=twsrc%5Etfw"
   ],
-  "last_error": "ConnectionError: HTTPSConnectionPool(host='eo4society.esa.int', port=443): Max retries exceeded with url: /communities/scientists/living-planet-fellowship/ (Caused by NameResolutionError(\"HTTPSConnection(host='eo4soci"
+  "last_error": "ConnectTimeout: HTTPSConnectionPool(host='eo4society.esa.int', port=443): Max retries exceeded with url: /communities/scientists/living-planet-fellowship/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='eo4soci"
  },
  "bmz-giz-fonds-foerderung-internationale-agrarforsc": {
-  "last_checked": "2026-12-03T14:16:55",
+  "last_checked": "2026-12-04T20:13:13",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:55",
+  "last_ok": "2026-12-04T20:13:13",
   "hash": "fb8913b557161864ff9cb94618eeddf50158065e31071c8304297a85590405ad",
   "links": [
    "http://www.icipe.org/research",
@@ -6693,9 +6698,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.giz.de', port=443): Max retries exceeded with url: /de/projekte/fonds-foerderung-internationale-agrarforschung-fia (Caused by NameResolutionError(\"HTTPSConnection(host='w"
  },
  "bmukn-germany-zug-iki-large-grants-2026-in-prepara": {
-  "last_checked": "2026-12-03T14:16:56",
+  "last_checked": "2026-12-04T20:13:13",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:56",
+  "last_ok": "2026-12-04T20:13:13",
   "hash": "2fafaf1dd694e78560f177f09ca8c39c74ab9bd77de9d09e3138a15f8df1f2e0",
   "links": [
    "https://bsky.app/profile/iki-germany.bsky.social",
@@ -6778,9 +6783,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.international-climate-initiative.com', port=443): Max retries exceeded with url: /en/project-funding/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.internatio"
  },
  "biodiversa-biodiversa-open-call-page": {
-  "last_checked": "2026-12-03T14:16:57",
+  "last_checked": "2026-12-04T20:13:15",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:57",
+  "last_ok": "2026-12-04T20:13:15",
   "hash": "2b48e8d802cc3671ced69c2f8e280552503598189b8b61acd02a07365ae45daf",
   "links": [
    "https://cookiedatabase.org/tcf/purposes/",
@@ -6861,9 +6866,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.biodiversa.eu', port=443): Max retries exceeded with url: /2026/06/09/2026-2027-joint-call/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.biodiversa.eu', port"
  },
  "alexander-von-humboldt-foundation-georg-forster-re": {
-  "last_checked": "2026-12-03T14:16:59",
+  "last_checked": "2026-12-04T20:13:17",
   "failures": 0,
-  "last_ok": "2026-12-03T14:16:59",
+  "last_ok": "2026-12-04T20:13:17",
   "hash": "4d58dcac2660168e5756552328a79d29018e4463c0087a15626c95ce23aaa325",
   "links": [
    "http://gepris.dfg.de/gepris/OCTOPUS?language=en/",
@@ -6952,9 +6957,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.humboldt-foundation.de', port=443): Max retries exceeded with url: /en/apply/sponsorship-programmes/georg-forster-research-fellowship (Caused by NameResolutionError(\"HTTP"
  },
  "w-k-kellogg-foundation-wkkf-mexico-page-grantee-sp": {
-  "last_checked": "2026-12-03T14:17:00",
+  "last_checked": "2026-12-04T20:13:18",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:00",
+  "last_ok": "2026-12-04T20:13:18",
   "hash": "ef456692bf8b21ec29c7dde81bfcc1c2cfbf594f0e5202bdb0ed6c650367b755",
   "links": [
    "https://www.facebook.com/KelloggFoundation",
@@ -7010,9 +7015,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.wkkf.org', port=443): Max retries exceeded with url: /where-we-work/mexico/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.wkkf.org', port=443): Failed to reso"
  },
  "world-cocoa-foundation-wcf-news-resources-cfi-carb": {
-  "last_checked": "2026-12-03T14:17:02",
+  "last_checked": "2026-12-04T20:13:19",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:02",
+  "last_ok": "2026-12-04T20:13:19",
   "hash": "378e1f137bbd38e77b6124f85604934d247286f2359979e712ff2b28ed8ebdd7",
   "links": [
    "https://worldcocoa.us16.list-manage.com/subscribe?u=a7f5c1243d3172c0f53ee3e00&id=4da3b20ae9",
@@ -7104,9 +7109,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='worldcocoafoundation.org', port=443): Max retries exceeded with url: /news-and-resources (Caused by NameResolutionError(\"HTTPSConnection(host='worldcocoafoundation.org', port"
  },
  "fondo-accion-colombia-fondo-accion-convocatorias": {
-  "last_checked": "2026-12-03T14:17:03",
+  "last_checked": "2026-12-04T20:13:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:03",
+  "last_ok": "2026-12-04T20:13:20",
   "hash": "e1a277b275a043140b1b1734aee55913820ddb5475708182d442007eb243b143",
   "links": [
    "http://instagram.com/fondoaccion",
@@ -7167,9 +7172,9 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='fondoaccion.org', port=443): Max retries exceeded with url: /convocatorias/ (Caused by NameResolutionError(\"HTTPSConnection(host='fondoaccion.org', port=443): Failed to resol"
  },
  "global-coffee-platform-gcp-latest": {
-  "last_checked": "2026-12-03T14:17:06",
+  "last_checked": "2026-12-04T20:13:23",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:06",
+  "last_ok": "2026-12-04T20:13:23",
   "hash": "f1a13c732f5eb3c1743c0234aa872c64800ff0e5fdab32f4dd7984d8cbf8979c",
   "links": [
    "https://www.facebook.com/GlobalCoffeePlatform?ref=hl",
@@ -7257,8 +7262,8 @@
   "last_error": "ConnectionError: HTTPSConnectionPool(host='www.globalcoffeeplatform.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.globalcoffeeplatform.org', port=443): Fai"
  },
  "forest-future-alliance-ex-1t-org-wef-forest-future": {
-  "last_checked": "2026-12-03T14:17:07",
-  "failures": 2,
+  "last_checked": "2026-12-04T20:13:24",
+  "failures": 3,
   "last_ok": "2026-12-01T00:46:02",
   "hash": "4f9c63e29c5f5a85c883fdef12b4296eb35f12993d0b5ed7245154d4a1afaf5f",
   "links": [
@@ -7282,19 +7287,19 @@
   "last_error": "HTTP 403"
  },
  "bayer-crop-science-grants4ag": {
-  "last_checked": "2026-12-03T14:17:08",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:26",
+  "failures": 26,
   "last_error": "HTTP 403"
  },
  "nestle-foundation-lausanne-research-grants-for-lmi": {
-  "last_checked": "2026-12-03T14:17:09",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:27",
+  "failures": 26,
   "last_error": "HTTP 403"
  },
  "microsoft-ai-for-good-lab": {
-  "last_checked": "2026-12-03T14:17:11",
+  "last_checked": "2026-12-04T20:13:29",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:11",
+  "last_ok": "2026-12-04T20:13:29",
   "hash": "016069502bdddfd8df082af22c9e2c65a2204aa33901605dff94b7fe6cdf90b7",
   "links": [
    "https://about.ads.microsoft.com/en-us?s_cid=dig-src_uhfcomm",
@@ -7464,10 +7469,10 @@
   ]
  },
  "amazon-amazon-research-awards": {
-  "last_checked": "2026-12-03T14:17:12",
+  "last_checked": "2026-12-04T20:13:30",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:12",
-  "hash": "3d573be8697d9c37933f5af787c6d2b2056ce1a27a5651beb44443be81b2ca46",
+  "last_ok": "2026-12-04T20:13:30",
+  "hash": "c8816578a1ff57e8b585f35f1f79415c18ba215ac98becc25d7567c107f5a5ea",
   "links": [
    "https://aws.amazon.com/blogs",
    "https://bsky.app/profile/amazon.science",
@@ -7478,16 +7483,16 @@
    "https://www.amazon.com",
    "https://www.amazon.com/gp/help/customer/display.html/ref=footer_cou?ie=UTF8&nodeId=508088",
    "https://www.amazon.com/gp/help/customer/display.html?nodeId=468496",
-   "https://www.amazon.jobs/jobs/10617553/data-scientist-ii-international-seller-services?cmpid=bsp-amazon-science",
    "https://www.amazon.jobs/jobs/10618298/economist-iii--amz?cmpid=bsp-amazon-science",
    "https://www.amazon.jobs/jobs/10618302/data-scientist-iii--amz?cmpid=bsp-amazon-science",
-   "https://www.amazon.jobs/jobs/10618466/applied-scientist-iii-sequence-models?cmpid=bsp-amazon-science",
    "https://www.amazon.jobs/jobs/10618478/member-of-technical-staff-frontier-ai--robotics-far?cmpid=bsp-amazon-science",
-   "https://www.amazon.jobs/jobs/10618645/senior-applied-science-manager-fba-science--analytics?cmpid=bsp-amazon-science",
-   "https://www.amazon.jobs/jobs/10618909/applied-scientist-ii-amz?cmpid=bsp-amazon-science",
-   "https://www.amazon.jobs/jobs/10619323/manager-iii-applied-science-alexa-sensitive-content-intelligence-asci?cmpid=bsp-amazon-science",
+   "https://www.amazon.jobs/jobs/10619448/manager-iii-data-science--amz?cmpid=bsp-amazon-science",
    "https://www.amazon.jobs/jobs/10619546/applied-scientist-reinforcement-learning-agi?cmpid=bsp-amazon-science",
-   "https://www.amazon.jobs/jobs/10619815/applied-scientist-cross-border-science-and-analytics?cmpid=bsp-amazon-science",
+   "https://www.amazon.jobs/jobs/10619847/senior-applied-scientist-alexa-ads?cmpid=bsp-amazon-science",
+   "https://www.amazon.jobs/jobs/10619921/applied-scientist-prime-video--ads-science?cmpid=bsp-amazon-science",
+   "https://www.amazon.jobs/jobs/10619922/senior-applied-scientist-prime-video--ads-science?cmpid=bsp-amazon-science",
+   "https://www.amazon.jobs/jobs/10620508/senior-applied-scientist-device-connectivity-?cmpid=bsp-amazon-science",
+   "https://www.amazon.jobs/jobs/10620667/applied-scientist-fauna?cmpid=bsp-amazon-science",
    "https://www.amazon.science/about",
    "https://www.amazon.science/academic-engagements",
    "https://www.amazon.science/academic-engagements/amazon-and-johns-hopkins-announce-new-ai-institute",
@@ -7554,9 +7559,9 @@
   ]
  },
  "openai-foundation-news": {
-  "last_checked": "2026-12-03T14:17:14",
+  "last_checked": "2026-12-04T20:13:32",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:14",
+  "last_ok": "2026-12-04T20:13:32",
   "hash": "b8df286bbbf6d3c15bc8f925a4133051bb407d8b23da9b3e28b4c28e307e8bb4",
   "links": [
    "https://openaifoundation.org/careers",
@@ -7578,9 +7583,9 @@
   ]
  },
  "louis-dreyfus-foundation-foundation-site": {
-  "last_checked": "2026-12-03T14:17:17",
+  "last_checked": "2026-12-04T20:13:34",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:17",
+  "last_ok": "2026-12-04T20:13:34",
   "hash": "00047f299bd42205a983dd04cf62f251221f800e20986923844e4f165411b283",
   "links": [
    "http://www.ldc.com",
@@ -7614,19 +7619,19 @@
   ]
  },
  "rabo-foundation-rabo-foundation": {
-  "last_checked": "2026-12-03T14:17:17",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:35",
+  "failures": 26,
   "last_error": "HTTP 403"
  },
  "european-commission-funding-tenders-portal-search": {
-  "last_checked": "2026-12-03T14:17:33",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:36",
+  "failures": 26,
   "last_error": "HTTP 405"
  },
  "danida-fellowship-centre-dfc-research-calls-ffu": {
-  "last_checked": "2026-12-03T14:17:34",
+  "last_checked": "2026-12-04T20:13:39",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:34",
+  "last_ok": "2026-12-04T20:13:39",
   "hash": "07e772182f0a0eb2e868ddaf438cc5923b3ab332a3ca260c603e049e3e42b143",
   "links": [
    "https://amg.um.dk/policies-and-strategies/stategy-for-danish-development-cooperation",
@@ -7702,9 +7707,9 @@
   ]
  },
  "snsf-sdc-sor4d-programme-x": {
-  "last_checked": "2026-12-03T14:17:35",
+  "last_checked": "2026-12-04T20:13:40",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:35",
+  "last_ok": "2026-12-04T20:13:40",
   "hash": "08da86a2a457207f8087158a6d7228d70b3f7b91d400a46542ed96c6aec343e7",
   "links": [
    "https://bsky.app/profile/snsf.ch",
@@ -7794,9 +7799,9 @@
   ]
  },
  "bmukn-iki-iki-find-funding": {
-  "last_checked": "2026-12-03T14:17:37",
+  "last_checked": "2026-12-04T20:13:41",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:37",
+  "last_ok": "2026-12-04T20:13:41",
   "hash": "2fafaf1dd694e78560f177f09ca8c39c74ab9bd77de9d09e3138a15f8df1f2e0",
   "links": [
    "https://bsky.app/profile/iki-germany.bsky.social",
@@ -7878,15 +7883,15 @@
   ]
  },
  "prima-foundation-prima-calls": {
-  "last_checked": "2026-12-03T14:17:39",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:43",
+  "failures": 26,
   "last_error": "HTTP 404"
  },
  "research-council-of-norway-calls-for-proposals": {
-  "last_checked": "2026-12-03T14:17:40",
+  "last_checked": "2026-12-04T20:13:45",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:40",
-  "hash": "3908f5792f5a4fdf62dcaf96575cf1e4ad994ac69d39e7b68b70410a095857f6",
+  "last_ok": "2026-12-04T20:13:45",
+  "hash": "9609bc06f13afd04e21a5168982edce94939d05704e27e7c92c458d20d12281d",
   "links": [
    "https://identitet.forskningsradet.no/verktoykasse",
    "https://prosjektbanken.forskningsradet.no/en",
@@ -7914,6 +7919,7 @@
    "https://www.forskningsradet.no/en/call-for-proposals/2026/collaborative-project-to-meet-challenges-in-the-maritime-industry/",
    "https://www.forskningsradet.no/en/call-for-proposals/2026/competence-building-project-industry/#results",
    "https://www.forskningsradet.no/en/call-for-proposals/2026/democracy-as-a-form-of-government-and-way-of-life/",
+   "https://www.forskningsradet.no/en/call-for-proposals/2026/energy-transition-energy-security-or-energy-related-circular-solutions-industrial-sector/",
    "https://www.forskningsradet.no/en/call-for-proposals/2026/follow-up-on-the-truth-and-reconciliation-commissions-report/",
    "https://www.forskningsradet.no/en/call-for-proposals/2026/green-platform-initiative-2026/",
    "https://www.forskningsradet.no/en/call-for-proposals/2026/how-coastal-fish-stocks-are-affected-by-changes-in-climate-and-the-environment/",
@@ -7979,9 +7985,9 @@
   ]
  },
  "erc-erc-calls-stg-cog-adg": {
-  "last_checked": "2026-12-03T14:17:41",
+  "last_checked": "2026-12-04T20:13:46",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:41",
+  "last_ok": "2026-12-04T20:13:46",
   "hash": "07c724f6092ba7c5a414933eddbaa529297893024fb6044b7a9a9ab610aa2fed",
   "links": [
    "https://bsky.app/profile/erc.europa.eu",
@@ -8055,20 +8061,20 @@
   ]
  },
  "nasa-roses-25-table-2-earth-science-due-dates": {
-  "last_checked": "2026-12-03T14:17:43",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:47",
+  "failures": 26,
   "last_error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
  },
  "gates-foundation-grand-challenges-grand-challenges": {
-  "last_checked": "2026-12-03T14:17:44",
+  "last_checked": "2026-12-04T20:13:48",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:44",
+  "last_ok": "2026-12-04T20:13:48",
   "hash": "c10fcecfcda0edcd7c92762b14ad5c82dc1f293a4aaeee2755c64baa8c2868a6",
   "links": [
    "http://www.gatesfoundation.org/How-We-Work/General-Information/Grant-Opportunities",
    "https://gcgh.grandchallenges.org/",
    "https://gcgh.grandchallenges.org/about",
-   "https://gcgh.grandchallenges.org/cdn-cgi/l/email-protection#ec8b9e8d82888f848d808089828b899fac8b8d98899f8a839982888d98858382c2839e8b",
+   "https://gcgh.grandchallenges.org/cdn-cgi/l/email-protection#f19683909f959299909d9d949f969482b19690859482979e849f959085989e9fdf9e8396",
    "https://gcgh.grandchallenges.org/challenges",
    "https://gcgh.grandchallenges.org/champions",
    "https://gcgh.grandchallenges.org/champions/filtered",
@@ -8090,8 +8096,8 @@
   ]
  },
  "mcknight-foundation-global-collaboration-for-resil-x": {
-  "last_checked": "2026-12-03T14:17:46",
-  "failures": 1,
+  "last_checked": "2026-12-04T20:13:50",
+  "failures": 2,
   "last_ok": "2026-12-02T09:53:46",
   "hash": "eebdbb009008c76a889250de17dde0bc1774260dd5d17b724802614545d2f327",
   "links": [
@@ -8174,9 +8180,9 @@
   "last_error": "HTTP 403"
  },
  "climate-change-ai-ccai-calls": {
-  "last_checked": "2026-12-03T14:17:47",
+  "last_checked": "2026-12-04T20:13:51",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:47",
+  "last_ok": "2026-12-04T20:13:51",
   "hash": "558503d94edaff6ada89c7e64796d9104992431be6c8c600e39b8b0ea00fbcdd",
   "links": [
    "https://community.climatechange.ai/",
@@ -8221,9 +8227,9 @@
   ]
  },
  "rockefeller-foundation-rockefeller-foundation-home": {
-  "last_checked": "2026-12-03T14:17:48",
+  "last_checked": "2026-12-04T20:13:53",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:48",
+  "last_ok": "2026-12-04T20:13:53",
   "hash": "8373eef69ab217271c602e98c76f2606e1df330cf645e60e148accd8f2291d62",
   "links": [
    "https://impactreport.rockefellerfoundation.org/",
@@ -8290,14 +8296,14 @@
   ]
  },
  "usda-fas-borlaug-fellowship-program": {
-  "last_checked": "2026-12-03T14:17:50",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:13:55",
+  "failures": 26,
   "last_error": "HTTP 403"
  },
  "ausgleichsstiftung-landwirtschaft-und-umwelt-foerd": {
-  "last_checked": "2026-12-03T14:17:52",
+  "last_checked": "2026-12-04T20:13:56",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:52",
+  "last_ok": "2026-12-04T20:13:56",
   "hash": "ed8eecabd9cacb1e4408508996e98dba46e85b07f60fce617f070bfcadcb02fd",
   "links": [
    "http://www.ausgleichsstiftung.org/",
@@ -8313,9 +8319,9 @@
   ]
  },
  "ecmwf-ecmwf-grants-arcx-sewa-listing": {
-  "last_checked": "2026-12-03T14:17:54",
+  "last_checked": "2026-12-04T20:13:59",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:54",
+  "last_ok": "2026-12-04T20:13:59",
   "hash": "39c9108dfea9da8ec9995dad53b587e2d0a41baac4ed03612bfe022553d2ea4d",
   "links": [
    "https://events.ecmwf.int/category/2/",
@@ -8377,10 +8383,10 @@
   ]
  },
  "minciencias-colombia-convocatorias-minciencias-tod": {
-  "last_checked": "2026-12-03T14:17:55",
+  "last_checked": "2026-12-04T20:14:00",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:55",
-  "hash": "2f3132b28fbc1ca5e1d005a87fc352bb76f8cccae097fc256fab5fbcbc51289e",
+  "last_ok": "2026-12-04T20:14:00",
+  "hash": "e14e6d4736de4719fae8b3c05f9e1c8cd9b4f1b3b69b46509a3431e749831eca",
   "links": [
    "https://minciencias.gov.co/",
    "https://minciencias.gov.co/atencion-al-ciudadano",
@@ -8504,9 +8510,9 @@
   ]
  },
  "belmont-forum-belmont-forum-home-open-calls": {
-  "last_checked": "2026-12-03T14:17:56",
+  "last_checked": "2026-12-04T20:14:01",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:56",
+  "last_ok": "2026-12-04T20:14:01",
   "hash": "94526eb99903414922769d1c457d39cb62b5e7cb23c81b7b96a836e2762b9ac3",
   "links": [
    "https://belmontforum.org/",
@@ -8544,9 +8550,9 @@
   ]
  },
  "fontagro-fontagro-convocatoria-2027": {
-  "last_checked": "2026-12-03T14:17:58",
+  "last_checked": "2026-12-04T20:14:02",
   "failures": 0,
-  "last_ok": "2026-12-03T14:17:58",
+  "last_ok": "2026-12-04T20:14:02",
   "hash": "1d9bd147bc658358d5c80e63462f141defd53a9f73fb2ddf9309466730ae8f67",
   "links": [
    "https://fontagro.org/en/alianzas",
@@ -8576,14 +8582,14 @@
   ]
  },
  "caf-caf-calls": {
-  "last_checked": "2026-12-03T14:17:59",
-  "failures": 25,
+  "last_checked": "2026-12-04T20:14:03",
+  "failures": 26,
   "last_error": "SSLError: HTTPSConnectionPool(host='www.caf.com', port=443): Max retries exceeded with url: /en/work-with-us/calls (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate v"
  },
  "idb-idb-calls-for-proposals": {
-  "last_checked": "2026-12-03T14:18:01",
+  "last_checked": "2026-12-04T20:14:05",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:01",
+  "last_ok": "2026-12-04T20:14:05",
   "hash": "d0b1f5c88d752262a031e0b62288751088169e283988bcf7a24601a54e32ebdd",
   "links": [
    "https://events.iadb.org/calendar/?lang=en",
@@ -8635,14 +8641,14 @@
   "last_error": "HTTP 503"
  },
  "fondation-daniel-et-nina-carasso-calls-for-project": {
-  "last_checked": "2026-12-03T14:18:02",
-  "failures": 23,
+  "last_checked": "2026-12-04T20:14:07",
+  "failures": 24,
   "last_error": "HTTP 403"
  },
  "oak-foundation-grant-making-process-letter-of-enqu": {
-  "last_checked": "2026-12-03T14:18:04",
+  "last_checked": "2026-12-04T20:14:09",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:04",
+  "last_ok": "2026-12-04T20:14:09",
   "hash": "d5c2dd6a2f76f4fc5b7faecf02ffdce2434d67353d82fc9b88518c3f20d35f57",
   "links": [
    "https://cookiedatabase.org/tcf/purposes/",
@@ -8679,9 +8685,9 @@
   ]
  },
  "laudes-foundation-becoming-a-partner": {
-  "last_checked": "2026-12-03T14:18:05",
+  "last_checked": "2026-12-04T20:14:10",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:05",
+  "last_ok": "2026-12-04T20:14:10",
   "hash": "f10686ee6ee21e7e6f8baf7cd9233590a51db00df12ea47e5ebc50fdf3ce5b07",
   "links": [
    "https://laudes.h5mag.com/annual_report_2025",
@@ -8734,9 +8740,9 @@
   ]
  },
  "john-d-and-catherine-t-macarthur-foundation-info-f": {
-  "last_checked": "2026-12-03T14:18:07",
+  "last_checked": "2026-12-04T20:14:11",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:07",
+  "last_ok": "2026-12-04T20:14:11",
   "hash": "8d8603dda7c923db31155db691a1a69be293520acfa6480db55224b82aa7c25b",
   "links": [
    "https://macfound.fluxx.io/lois/new?utf8=%E2%9C%93&lang=en&commit=Submit+a+New+Idea",
@@ -8820,9 +8826,9 @@
   ]
  },
  "ford-foundation-grant-opportunities": {
-  "last_checked": "2026-12-03T14:18:08",
+  "last_checked": "2026-12-04T20:14:13",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:08",
+  "last_ok": "2026-12-04T20:14:13",
   "hash": "7b20287b1db3657ab53ce14196bfe6d00a9ff3ebc796359d81d8c60c22eb99c1",
   "links": [
    "https://fordfoundation.org/learning/library/research-reports/how-we-meet-this-moment/",
@@ -8904,9 +8910,9 @@
   ]
  },
  "the-christensen-fund-homepage-news": {
-  "last_checked": "2026-12-03T14:18:10",
+  "last_checked": "2026-12-04T20:14:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:10",
+  "last_ok": "2026-12-04T20:14:14",
   "hash": "6ec8458ee46cb21e1b77cbfa27cc621e3eee00824f4e3e4fa599e5ba1aa8ebd7",
   "links": [
    "https://christense2dev.wpengine.com/united-states/",
@@ -8931,16 +8937,16 @@
   ]
  },
  "global-crop-diversity-trust-crop-trust-open-calls": {
-  "last_checked": "2026-12-03T14:18:12",
+  "last_checked": "2026-12-04T20:14:17",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:12",
+  "last_ok": "2026-12-04T20:14:17",
   "hash": "f1d4d02da365d3884c1cc2230c1b640d57da7225cfbcaecb0021174d35ebbbb4",
   "links": []
  },
  "global-crop-diversity-trust-crop-trust-power-of-di": {
-  "last_checked": "2026-12-03T14:18:13",
+  "last_checked": "2026-12-04T20:14:17",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:13",
+  "last_ok": "2026-12-04T20:14:17",
   "hash": "24aa019426683304650881dd7925149b65408332808659a5615e2966ed879ef7",
   "links": [
    "http://www.croptrust.org/knowledge-hub/opportunity-crops/about/",
@@ -9121,19 +9127,19 @@
   ]
  },
  "fondazione-cariplo-bandi": {
-  "last_checked": "2026-12-03T14:18:15",
+  "last_checked": "2026-12-04T20:14:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:15",
-  "hash": "eb203ea33f95d45b77bb4699d6a502f3e6b3bc3b4f0e085b11e9c79fe235ad65",
+  "last_ok": "2026-12-04T20:14:20",
+  "hash": "6c5b9645385e1b51e0474c41f743512135d81443d1ef610f9f93d0e798be1380",
   "links": [
    "https://area.riservata.fondazionecariplo.it/it-IT/Account/Login?ReturnUrl=%2F",
    "https://www.fondazionecariplo.it/",
    "https://www.fondazionecariplo.it/area-stampa/",
    "https://www.fondazionecariplo.it/bando/anita-reti-mille/",
    "https://www.fondazionecariplo.it/bando/cofinanziamento-progetti-europei/",
+   "https://www.fondazionecariplo.it/bando/destinazione-autonomia-progetti-di-vita-progetti-di-territorio/",
    "https://www.fondazionecariplo.it/bando/erdera-joint-transnational-call-2027/",
    "https://www.fondazionecariplo.it/bando/musei-e-accessibilita-universale/",
-   "https://www.fondazionecariplo.it/bando/nuovi-ponti-culturali/",
    "https://www.fondazionecariplo.it/bando/transizione-in-comune/",
    "https://www.fondazionecariplo.it/chiedere-un-contributo/",
    "https://www.fondazionecariplo.it/contatti/",
@@ -9215,9 +9221,9 @@
   ]
  },
  "compagnia-di-san-paolo-contributi-bandi": {
-  "last_checked": "2026-12-03T14:18:18",
+  "last_checked": "2026-12-04T20:14:22",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:18",
+  "last_ok": "2026-12-04T20:14:22",
   "hash": "c14ae40ea7de56c59520be4c11624319472f507a5c2845e0f6909bfd559d78f1",
   "links": [
    "https://app.albofornitori.it/alboeproc/albo_prismascrl",
@@ -9325,9 +9331,9 @@
   ]
  },
  "volkswagen-foundation-our-funding-portfolio": {
-  "last_checked": "2026-12-03T14:18:18",
+  "last_checked": "2026-12-04T20:14:23",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:18",
+  "last_ok": "2026-12-04T20:14:23",
   "hash": "b01ecb63111244c26846e7dad4f9bef4af916e05765209419c8ec23085163c7e",
   "links": [
    "https://bsky.app/intent/compose?text=https://www.volkswagenstiftung.de/en/our-funding-portfolio",
@@ -9389,9 +9395,9 @@
   ]
  },
  "robert-bosch-stiftung-funding-calls-for-proposals": {
-  "last_checked": "2026-12-03T14:18:20",
+  "last_checked": "2026-12-04T20:14:25",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:20",
+  "last_ok": "2026-12-04T20:14:25",
   "hash": "25f2f58569ebd4f5e4ca06db16b50c2afe1d9d3456191a4cc39014c99fee7799",
   "links": [
    "https://bosch-stiftung.de/en",
@@ -9442,9 +9448,9 @@
   ]
  },
  "fundacion-bolivar-davivienda-convocatorias": {
-  "last_checked": "2026-12-03T14:18:21",
+  "last_checked": "2026-12-04T20:14:26",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:21",
+  "last_ok": "2026-12-04T20:14:26",
   "hash": "9a65a6b10a10d5f9ab911cf0b718d64e8b8b1282d2637d005022684a429cd8cf",
   "links": [
    "https://d1yzah3i60wc0m.cloudfront.net/wp-content/uploads/2024/08/09230344/footerlegales-politica-tratamiento-datos-cultivarte.pdf",
@@ -9473,9 +9479,9 @@
   ]
  },
  "fundacion-grupo-argos-grupo-argos-foundation-page": {
-  "last_checked": "2026-12-03T14:18:24",
+  "last_checked": "2026-12-04T20:14:29",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:24",
+  "last_ok": "2026-12-04T20:14:29",
   "hash": "6e58389566107ae7bcb48201413132d4a1a818421265ea987ac7dfd832b19c39",
   "links": [
    "https://files.grupoargos.com/uploads-grupo-argos/2022/09/grupo-argos-foundation-2020.pdf",
@@ -9539,9 +9545,9 @@
   ]
  },
  "instituto-clima-e-sociedade-ics-editais": {
-  "last_checked": "2026-12-03T14:18:25",
+  "last_checked": "2026-12-04T20:14:30",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:25",
+  "last_ok": "2026-12-04T20:14:30",
   "hash": "17dd202f54642198834b27453b0a11d938f61dd75c20e776f8749713d666b3fe",
   "links": [
    "https://climaesociedade.org/boletins/",
@@ -9591,9 +9597,9 @@
   ]
  },
  "fundacion-femsa-faq": {
-  "last_checked": "2026-12-03T14:18:27",
+  "last_checked": "2026-12-04T20:14:32",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:27",
+  "last_ok": "2026-12-04T20:14:32",
   "hash": "5ea97bad3d1d52c81f76bbe567b9eabe665cbc12dc80dc2953a1e4e543cd73a0",
   "links": [
    "http://femsafoundation.org/",
@@ -9613,9 +9619,9 @@
   ]
  },
  "fundo-vale-como-se-engajar": {
-  "last_checked": "2026-12-03T14:18:28",
+  "last_checked": "2026-12-04T20:14:33",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:28",
+  "last_ok": "2026-12-04T20:14:33",
   "hash": "b604f147feb0b0e6008d24c96b8877d6cfaa817cec435276622d82838396a2de",
   "links": [
    "https://www.fundovale.org",
@@ -9643,9 +9649,9 @@
   ]
  },
  "ikea-foundation-our-grants": {
-  "last_checked": "2026-12-03T14:18:29",
+  "last_checked": "2026-12-04T20:14:34",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:29",
+  "last_ok": "2026-12-04T20:14:34",
   "hash": "b045e7f0831a6a108041baf49f6a06efffac2d92f7dbb2af53b1f6a24f0fad80",
   "links": [
    "https://www.ikeafoundation.org/",
@@ -9663,9 +9669,9 @@
   ]
  },
  "children-s-investment-fund-foundation-ciff-what-we": {
-  "last_checked": "2026-12-03T14:18:30",
+  "last_checked": "2026-12-04T20:14:36",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:30",
+  "last_ok": "2026-12-04T20:14:36",
   "hash": "7721e279d85d43d1fe9eedf7a58a67f6d8699f1de0d351dc9aeaf34798c21966",
   "links": [
    "https://89up.org",
@@ -9704,8 +9710,8 @@
   "last_error": "HTTP 503"
  },
  "gordon-and-betty-moore-foundation-our-grantmaking": {
-  "last_checked": "2026-12-03T14:18:32",
-  "failures": 0,
+  "last_checked": "2026-12-04T20:14:37",
+  "failures": 1,
   "last_ok": "2026-12-03T14:18:32",
   "hash": "e6d876b25cab4b5a1856fe718c927803fa716f580001c5ba09b3ba2f0dd56c6b",
   "links": [
@@ -9769,12 +9775,13 @@
    "https://www.moore.org/programs/san-francisco-bay-area",
    "https://www.moore.org/programs/science",
    "https://www.moore.org/terms-of-use"
-  ]
+  ],
+  "last_error": "HTTP 403"
  },
  "david-and-lucile-packard-foundation-funding-opport": {
-  "last_checked": "2026-12-03T14:18:33",
+  "last_checked": "2026-12-04T20:14:39",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:33",
+  "last_ok": "2026-12-04T20:14:39",
   "hash": "7fbb99601e22c2ed6ebbc6f5063eb53996a205b4536e42b2d80b5b48e6ddfe97",
   "links": [
    "http://www.linkedin.com/company/packardfoundation",
@@ -9807,9 +9814,9 @@
   ]
  },
  "patrick-j-mcgovern-foundation-grants-database": {
-  "last_checked": "2026-12-03T14:18:35",
+  "last_checked": "2026-12-04T20:14:40",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:35",
+  "last_ok": "2026-12-04T20:14:40",
   "hash": "392cb6add6c1e3dc43d3accbdb61a5d04bcc859e7a3732df1aef5eca60f0b7ab",
   "links": [
    "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -9844,10 +9851,10 @@
   ]
  },
  "waverley-street-foundation-about-faq": {
-  "last_checked": "2026-12-03T14:18:37",
+  "last_checked": "2026-12-04T20:14:42",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:37",
-  "hash": "3eaff0bafe7c17a6f4e573a2dec0cc7ba8922105601348f11fb7f68f17f59cc6",
+  "last_ok": "2026-12-04T20:14:42",
+  "hash": "b23b07a5d37f8558a50a8d1913dbad1c95f79eebb0911e4f367458d30096565e",
   "links": [
    "https://www.instagram.com/waverleystreet/",
    "https://www.linkedin.com/company/waverley-street-foundation/",
@@ -9859,14 +9866,14 @@
    "https://www.waverleystreet.org/contact",
    "https://www.waverleystreet.org/learning",
    "https://www.waverleystreet.org/news",
-   "https://www.waverleystreet.org/people/alisson-poon",
-   "https://www.waverleystreet.org/people/allison-sambo",
-   "https://www.waverleystreet.org/people/dave-nezzie",
-   "https://www.waverleystreet.org/people/jeanette-lodwig",
+   "https://www.waverleystreet.org/people/brad-colby",
+   "https://www.waverleystreet.org/people/emiliano-martinez",
+   "https://www.waverleystreet.org/people/geri-yang",
+   "https://www.waverleystreet.org/people/jarnail-singh",
    "https://www.waverleystreet.org/people/jenny-mack",
    "https://www.waverleystreet.org/people/joya-banerjee",
-   "https://www.waverleystreet.org/people/marina-marçal",
-   "https://www.waverleystreet.org/people/rudi-navarra",
+   "https://www.waverleystreet.org/people/nathan-jayappa",
+   "https://www.waverleystreet.org/people/peter-kelley",
    "https://www.waverleystreet.org/privacy-policy",
    "https://www.waverleystreet.org/stories",
    "https://www.waverleystreet.org/team",
@@ -9875,9 +9882,9 @@
   ]
  },
  "the-audacious-project-apply-page": {
-  "last_checked": "2026-12-03T14:18:38",
+  "last_checked": "2026-12-04T20:14:43",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:38",
+  "last_ok": "2026-12-04T20:14:43",
   "hash": "61f440e7c78ce249e5b3b1fe7626e41e209b1159fdc1984426e03d21d042d065",
   "links": [
    "https://audaciousproject.my.site.com/s/Apply-IdeaSurvey/Idea_Submission",
@@ -9899,9 +9906,9 @@
   ]
  },
  "swiss-re-foundation-how-to-partner-with-us": {
-  "last_checked": "2026-12-03T14:18:40",
+  "last_checked": "2026-12-04T20:14:45",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:40",
+  "last_ok": "2026-12-04T20:14:45",
   "hash": "86de19cbe219ad838e6472b991480f772bf66a3d9146ac0dbaa97fbcb8c56fd9",
   "links": [
    "http://twitter.com/share?text=How%20to%20partner%20with%20us%3F&url=https%3A%2F%2Fwww.swissrefoundation.org%2Fwho-we-partner-with%2FHow-to-partner-with-us-.html",
@@ -9909,7 +9916,7 @@
    "https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.swissrefoundation.org%2Fwho-we-partner-with%2FHow-to-partner-with-us-.html&title=How%20to%20partner%20with%20us%3F",
    "https://www.swissre.com/about-us/office-locations.html",
    "https://www.swissrefoundation.org/",
-   "https://www.swissrefoundation.org/cdn-cgi/l/email-protection#92ade1e7f0f8f7f1e6afdafde5b7a0a2e6fdb7a0a2e2f3e0e6fcf7e0b7a0a2e5fbe6fab7a0a2e7e1b7a1d4b4f3ffe2a9f0fdf6ebafdafde5b7a0a2e6fdb7a0a2e2f3e0e6fcf7e0b7a0a2e5fbe6fab7a0a2e7e1b7a1d4b7a2d6b7a2d3b7a2d6b7a2d3fae6e6e2e1b7a1d3b7a0d4b7a0d4e5e5e5bce1e5fbe1e1e0f7f4fde7fcf6f3e6fbfdfcbcfde0f5b7a0d4e5fafdbfe5f7bfe2f3e0e6fcf7e0bfe5fbe6fab7a0d4dafde5bfe6fdbfe2f3e0e6fcf7e0bfe5fbe6fabfe7e1bfbcfae6fffe",
+   "https://www.swissrefoundation.org/cdn-cgi/l/email-protection#66591513040c0305125b2e0911435456120943545616071412080314435456110f120e435456131543552040070b165d0409021f5b2e0911435456120943545616071412080314435456110f120e43545613154355204356224356274356224356270e121216154355274354204354201111114815110f15151403000913080207120f090848091401435420110e094b11034b160714120803144b110f120e4354202e09114b12094b160714120803144b110f120e4b13154b480e120b0a",
    "https://www.swissrefoundation.org/contact-us~ifr~.html#ContactFormWrapper",
    "https://www.swissrefoundation.org/legal-notice.html",
    "https://www.swissrefoundation.org/media-detail.html?image=jcr:d7c7c2db-c0af-474e-ad27-d700d0cc004d&page=745c2662-b23a-41f9-99f4-1738d6bf1241#MediaDetail",
@@ -9949,9 +9956,9 @@
   ]
  },
  "munich-re-foundation-climate-risk-and-adaptation-r": {
-  "last_checked": "2026-12-03T14:18:41",
+  "last_checked": "2026-12-04T20:14:46",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:41",
+  "last_ok": "2026-12-04T20:14:46",
   "hash": "c8aa1f1d833074f47ed9d49dfbe1923111d4fead0dacb919c76335064d344e18",
   "links": [
    "https://www.munichre-foundation.org/en.html",
@@ -9981,9 +9988,9 @@
   ]
  },
  "global-resilience-partnership-with-munich-re-found": {
-  "last_checked": "2026-12-03T14:18:44",
+  "last_checked": "2026-12-04T20:14:49",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:44",
+  "last_ok": "2026-12-04T20:14:49",
   "hash": "4540b9d71c45ecc7a2eaf47269fcd7b5efc53b4bb4dfb32cd53b779cef06bedd",
   "links": [
    "http://www.twitter.com/share?url=https%3A%2F%2Fwww.globalresiliencepartnership.org%2Fcall-for-proposals-for-innovations-across-the-global-south-now-open%2F",
@@ -10036,9 +10043,9 @@
   ]
  },
  "z-zurich-foundation-climate-change-programmes": {
-  "last_checked": "2026-12-03T14:18:46",
+  "last_checked": "2026-12-04T20:14:51",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:46",
+  "last_ok": "2026-12-04T20:14:51",
   "hash": "1795d42a4eb34f3a7772c81489ab2ad57f49ccbb96362914977f826060fd418f",
   "links": [
    "https://assets.enablermail.com/zurichinsurance/weblinks/15/20200923_ZZFmediarelease_AdaptingtoClimateChangeProgram.pdf",
@@ -10083,15 +10090,15 @@
   ]
  },
  "ocp-foundation-ocp-group-ocp-foundation-website": {
-  "last_checked": "2026-12-03T14:18:46",
-  "failures": 23,
+  "last_checked": "2026-12-04T20:14:51",
+  "failures": 24,
   "last_error": "HTTP 403"
  },
  "toyota-foundation-grant-programs": {
-  "last_checked": "2026-12-03T14:18:49",
+  "last_checked": "2026-12-04T20:14:54",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:49",
-  "hash": "092edb7e0bb03b106084d3d2a2ef1ae7025ab9a14abd4c5bf7b7a20da3a81106",
+  "last_ok": "2026-12-04T20:14:54",
+  "hash": "3658f37fb6f6a48093875ff42920d061ec26eccd513df306521a40cd759f755d",
   "links": [
    "https://toyotafound.my.salesforce-sites.com/psearch/Search",
    "https://www.facebook.com/toyotafound/",
@@ -10142,9 +10149,9 @@
   ]
  },
  "mitsui-co-co-creation-fund": {
-  "last_checked": "2026-12-03T14:18:49",
+  "last_checked": "2026-12-04T20:14:55",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:49",
+  "last_ok": "2026-12-04T20:14:55",
   "hash": "28d06f7274bb3b5b9ffb8a4a08e18a9f01f8ea769fb56c05a471382db9b7420b",
   "links": [
    "https://career.mitsui.com/",
@@ -10267,9 +10274,9 @@
   ]
  },
  "the-sumitomo-foundation-grant-for-environmental-re": {
-  "last_checked": "2026-12-03T14:18:51",
+  "last_checked": "2026-12-04T20:14:57",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:51",
+  "last_ok": "2026-12-04T20:14:57",
   "hash": "00fad7e7aefa7830ab9aaea74dfa43ead7e3c7fff09075a601ad7ff09439c75d",
   "links": [
    "https://grant.sumitomo.or.jp/kankyo/login/about_en.html",
@@ -10286,9 +10293,9 @@
   ]
  },
  "data-org-funding-opportunities": {
-  "last_checked": "2026-12-03T14:18:53",
+  "last_checked": "2026-12-04T20:15:01",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:53",
+  "last_ok": "2026-12-04T20:15:01",
   "hash": "56a0ce29e6d242ca83943a6e6d1fa62e68c2c094cdce0f7b302a7691c47b9f89",
   "links": [
    "https://civicdatalab.in/cohorts/cdl_tech4dev/",
@@ -10341,9 +10348,9 @@
   ]
  },
  "bloomberg-philanthropies-environment-program": {
-  "last_checked": "2026-12-03T14:18:55",
+  "last_checked": "2026-12-04T20:15:02",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:55",
+  "last_ok": "2026-12-04T20:15:02",
   "hash": "4f9856d0f1fec28a291b96c25975461885ad77f0889413f15887e4bb9f2eb837",
   "links": [
    "https://bloomberg.org/blog/",
@@ -10447,9 +10454,9 @@
   ]
  },
  "quadrature-climate-foundation-quadrature-charitabl": {
-  "last_checked": "2026-12-03T14:18:56",
+  "last_checked": "2026-12-04T20:15:03",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:56",
+  "last_ok": "2026-12-04T20:15:03",
   "hash": "762463ee6412501eb6c6f99d68b9a2f084dc5dc29c3bf08d3b1dc4530b6063ed",
   "links": [
    "https://quadrature.ai/",
@@ -10477,9 +10484,9 @@
   ]
  },
  "global-center-on-adaptation-procurement": {
-  "last_checked": "2026-12-03T14:18:58",
+  "last_checked": "2026-12-04T20:15:05",
   "failures": 0,
-  "last_ok": "2026-12-03T14:18:58",
+  "last_ok": "2026-12-04T20:15:05",
   "hash": "2627db524605025ac4149a66b02be17a144e0d4dfdaa7b46f186e64c7ae28cc3",
   "links": [
    "https://gca.org/about-climate-map-tool/",
@@ -10555,18 +10562,18 @@
   ]
  },
  "african-climate-foundation-grant-making": {
-  "last_checked": "2026-12-03T14:19:00",
-  "failures": 3,
+  "last_checked": "2026-12-04T20:15:08",
+  "failures": 4,
   "last_error": "HTTP 404",
   "last_ok": "2026-11-29T19:50:03",
   "hash": "ecaa88e0a49f3d10908334de274692c46cb6f08691f195956f3c7e7993f8b7a3",
   "links": []
  },
  "jde-peet-s-common-grounds-farmer-programme-respons": {
-  "last_checked": "2026-12-03T14:19:30",
-  "failures": 2,
+  "last_checked": "2026-12-04T20:15:12",
+  "failures": 0,
   "last_error": "ReadTimeout: HTTPSConnectionPool(host='www.jdepeets.com', port=443): Read timed out. (read timeout=30)",
-  "last_ok": "2026-12-01T00:47:49",
+  "last_ok": "2026-12-04T20:15:12",
   "hash": "08d2a367c0fba30d3262913a2e81b0671feb8d0358ae58f7c9637f15ff5d41e2",
   "links": [
    "https://careers.jdepeets.com/",
@@ -10609,14 +10616,14 @@
   ]
  },
  "nestle-nespresso-aaa-sustainable-quality-program": {
-  "last_checked": "2026-12-03T14:19:31",
-  "failures": 23,
+  "last_checked": "2026-12-04T20:15:12",
+  "failures": 24,
   "last_error": "HTTP 403"
  },
  "illycaffe-fondazione-ernesto-illy-fondazione-ernes": {
-  "last_checked": "2026-12-03T14:19:35",
+  "last_checked": "2026-12-04T20:15:17",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:35",
+  "last_ok": "2026-12-04T20:15:17",
   "hash": "6619ecf3f0f47ea6eecf8591b0ad2e843c8fd5d86e3df174618ee6612bfa8dce",
   "links": [
    "https://fondazionernestoilly.org/",
@@ -10661,9 +10668,9 @@
   ]
  },
  "fondazione-giuseppe-e-pericle-lavazza-lavazza-foun": {
-  "last_checked": "2026-12-03T14:19:37",
+  "last_checked": "2026-12-04T20:15:19",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:37",
+  "last_ok": "2026-12-04T20:15:19",
   "hash": "795c051603a3cbe2d3a31e9dce46be7e2ad1e3d554fd2ebce79fbd28d219c202",
   "links": [
    "https://fondazionelavazza.com/en/",
@@ -10710,9 +10717,9 @@
   ]
  },
  "ferrero-ferrero-farming-values-hazelnut-company-pa": {
-  "last_checked": "2026-12-03T14:19:37",
+  "last_checked": "2026-12-04T20:15:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:37",
+  "last_ok": "2026-12-04T20:15:20",
   "hash": "7d4badd96dd6baf4029c4bf1e8a48e7147856a02f4919163824b8ca5e204b7ea",
   "links": [
    "https://www.earthworm.org/",
@@ -10749,9 +10756,9 @@
   ]
  },
  "the-hershey-company-cocoa-for-good": {
-  "last_checked": "2026-12-03T14:19:38",
+  "last_checked": "2026-12-04T20:15:21",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:38",
+  "last_ok": "2026-12-04T20:15:21",
   "hash": "e108203875e88818125ce8766c85194dceb1dd1d2be736a3a646578c59bac910",
   "links": [
    "http://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.thehersheycompany.com%2Fen_us%2Fhome%2Fsustainability%2Fprogress-on-priorities%2Fcocoa.html&description=Cocoa",
@@ -10832,9 +10839,9 @@
   ]
  },
  "lindt-cocoa-foundation-lindt-cocoa-foundation": {
-  "last_checked": "2026-12-03T14:19:43",
+  "last_checked": "2026-12-04T20:15:25",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:43",
+  "last_ok": "2026-12-04T20:15:25",
   "hash": "fca33c07d19261d1307ba6ff361d8c2dc3aee5723a021f228dd9488a9515e756",
   "links": [
    "https://lindtcocoafoundation.org/",
@@ -10856,9 +10863,9 @@
   ]
  },
  "tony-s-chocolonely-tony-s-open-chain-mission-allie": {
-  "last_checked": "2026-12-03T14:19:44",
+  "last_checked": "2026-12-04T20:15:25",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:44",
+  "last_ok": "2026-12-04T20:15:25",
   "hash": "141e7dcb4bf42a3deb4d107f075268a8c2f4a0a997f981064b86133e79bad13a",
   "links": [
    "https://my.tonysopenchain.com/s/",
@@ -10903,9 +10910,9 @@
   ]
  },
  "keurig-dr-pepper-kdp-corporate-responsibility-coff": {
-  "last_checked": "2026-12-03T14:19:44",
+  "last_checked": "2026-12-04T20:15:26",
   "failures": 0,
-  "last_ok": "2026-12-03T14:19:44",
+  "last_ok": "2026-12-04T20:15:26",
   "hash": "8693ef202bc5a7b147d563ce251699e1a9b09e6d69785bfb29940a920f9c19d6",
   "links": [
    "https://careers.keurigdrpepper.com/",
@@ -10964,14 +10971,14 @@
   ]
  },
  "general-mills-foundation-general-mills-foundation": {
-  "last_checked": "2026-12-03T14:20:16",
-  "failures": 23,
+  "last_checked": "2026-12-04T20:15:58",
+  "failures": 24,
   "last_error": "ConnectTimeout: HTTPSConnectionPool(host='content.generalmills.com', port=443): Max retries exceeded with url: /en/Responsibility/general-mills-foundation/giving-faqs (Caused by ConnectTimeoutError(<HTTPSConnection(h"
  },
  "mccain-foods-mccain-foundation-mccain-foundation": {
-  "last_checked": "2026-12-03T14:20:16",
+  "last_checked": "2026-12-04T20:15:58",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:16",
+  "last_ok": "2026-12-04T20:15:58",
   "hash": "d14526b4ce680b0653735c323f1f33c263777d312e16653236bcdbbe47750f34",
   "links": [
    "https://mccainfoundation.org/about/",
@@ -10995,9 +11002,9 @@
   ]
  },
  "agco-agriculture-foundation-agco-agriculture-found": {
-  "last_checked": "2026-12-03T14:20:17",
+  "last_checked": "2026-12-04T20:16:00",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:17",
+  "last_ok": "2026-12-04T20:16:00",
   "hash": "90869cde3442af5a2c9bf44554015e251442fd69af4b328f3cb30cd421bafa55",
   "links": [
    "https://careers.agcocorp.com/",
@@ -11086,9 +11093,9 @@
   ]
  },
  "east-west-seed-knowledge-transfer-foundation-ews-k": {
-  "last_checked": "2026-12-03T14:20:22",
+  "last_checked": "2026-12-04T20:16:04",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:22",
+  "last_ok": "2026-12-04T20:16:04",
   "hash": "1faaee51e455e594fa7b5f8f1ec0802d92b97823dbffaacacfe7bfa8156fec7e",
   "links": [
    "https://bd.eastwestseed.com",
@@ -11136,19 +11143,19 @@
   ]
  },
  "basf-agricultural-solutions-basf-innovate-with-us": {
-  "last_checked": "2026-12-03T14:20:22",
+  "last_checked": "2026-12-04T20:16:04",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:22",
-  "hash": "c32548c2f0959a8de7986db5156986d152b1c1e395aae8aa6a2697baa6b0eaf4",
+  "last_ok": "2026-12-04T20:16:04",
+  "hash": "fd463190060c991dd3e3c68d18eaab58e24d826709290c8c389785233a3fa684",
   "links": [
    "https://agriculture.basf.com/global/en/innovations-for-agriculture/agrostart",
    "https://agriculture.basf.com/global/en/innovations-for-agriculture/open-innovation",
    "https://products.basf.com/global/en",
-   "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-191",
    "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-200",
    "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-203",
    "https://www.basf.com/global/en/media/news-releases/2026/11/p-26-204",
    "https://www.basf.com/global/en/media/news-releases/2026/12/p-26-206",
+   "https://www.basf.com/global/en/media/news-releases/2026/12/p199-26",
    "https://www.basf.com/global/en/who-we-are/innovation",
    "https://www.basf.com/global/en/who-we-are/innovation#text-1618512492",
    "https://www.basf.com/global/en/who-we-are/innovation#text-1818479400",
@@ -11181,9 +11188,9 @@
   ]
  },
  "kws-kws-partner-with-us": {
-  "last_checked": "2026-12-03T14:20:24",
+  "last_checked": "2026-12-04T20:16:06",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:24",
+  "last_ok": "2026-12-04T20:16:06",
   "hash": "6cae0c37def5a8c9a4daa161ad7d6d15402ecfea3e129668424ad801ba4cbb6d",
   "links": [
    "https://foundationfar.org/",
@@ -11337,16 +11344,16 @@
   ]
  },
  "the-mosaic-company-mosaic-funding-guidelines-2026": {
-  "last_checked": "2026-12-03T14:20:25",
+  "last_checked": "2026-12-04T20:16:07",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:25",
+  "last_ok": "2026-12-04T20:16:07",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "links": []
  },
  "bunge-bunge-sustainable-solutions-regenerative-agr": {
-  "last_checked": "2026-12-03T14:20:27",
+  "last_checked": "2026-12-04T20:16:08",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:27",
+  "last_ok": "2026-12-04T20:16:08",
   "hash": "2c9430cb60e642ea7e2b30aaf40acec4c1775002f29e8706e7c4abfca96767cb",
   "links": [
    "http://bunge.com.au",
@@ -11443,9 +11450,9 @@
   ]
  },
  "adm-cares-adm-cares": {
-  "last_checked": "2026-12-03T14:20:28",
+  "last_checked": "2026-12-04T20:16:10",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:28",
+  "last_ok": "2026-12-04T20:16:10",
   "hash": "defd9523914f9618cfbe31fb9eb42bdbd1cd3758b24823cee5be60f79515a7b8",
   "links": [
    "https://adm.com/compliance/",
@@ -11599,9 +11606,9 @@
   ]
  },
  "formas-all-calls": {
-  "last_checked": "2026-12-03T14:20:30",
+  "last_checked": "2026-12-04T20:16:12",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:30",
+  "last_ok": "2026-12-04T20:16:12",
   "hash": "50d7d81558f6c7446f5af0c9014e5f62717734e6ab99875db15ef85e65b5ee58",
   "links": [
    "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=10532&lang=en&readid=&readclass=sol-call-wrapper,pagecontent,sol-subpage-wrapper,sol-beige-background,sol-call-decoration,sol-all-filters__wrapper,sol-coworker-page,sol-grid&voice=Maja",
@@ -11628,9 +11635,9 @@
   ]
  },
  "grand-challenges-canada-funding-opportunities": {
-  "last_checked": "2026-12-03T14:20:31",
+  "last_checked": "2026-12-04T20:16:13",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:31",
+  "last_ok": "2026-12-04T20:16:13",
   "hash": "ca04e9706542e0b52b382775cfdbd03a9c631fdede5a015ec9176f6534ae8f3f",
   "links": [
    "http://www.beinginitiative.org/",
@@ -11680,9 +11687,9 @@
   ]
  },
  "mcknight-foundation-global-collaboration-for-resilient-food-systems-cr": {
-  "last_checked": "2026-12-03T14:20:33",
+  "last_checked": "2026-12-04T20:16:15",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:33",
+  "last_ok": "2026-12-04T20:16:15",
   "hash": "6c2766b9a71178d41d97d562e1e922940a3e0e5c232040a0538b3e592c6fa7b3",
   "links": [
    "http://www.ccrp.org/contact/",
@@ -11715,58 +11722,66 @@
   ]
  },
  "common-fund-for-commodities-call-for-proposals-30th-call-shall-be-anno": {
-  "last_checked": "2026-12-03T14:20:34",
+  "last_checked": "2026-12-04T20:16:16",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:34",
-  "hash": "26cf2bc67e5042f0e34481c16553506bd3fe828185fb2f5412eaf337704a07ea",
+  "last_ok": "2026-12-04T20:16:16",
+  "hash": "21d35ffeee88c9db06c0cdd48309eebec0454c6202e1ed0719968d5053dfeb18",
   "links": [
    "https://common-fund.org/about-us/member-states",
    "https://sdgs.un.org/",
-   "https://www.common-fund.org/ACT-Fund",
-   "https://www.common-fund.org/About-Us/Contact-us",
-   "https://www.common-fund.org/About-Us/Executive-Board",
-   "https://www.common-fund.org/about-us",
-   "https://www.common-fund.org/about-us/cfc-digital-reception",
-   "https://www.common-fund.org/about-us/consultative-committee",
-   "https://www.common-fund.org/about-us/governing-council",
-   "https://www.common-fund.org/about-us/governing_bodies",
-   "https://www.common-fund.org/about-us/history",
-   "https://www.common-fund.org/about-us/jobs",
-   "https://www.common-fund.org/about-us/jobs/consultancies",
-   "https://www.common-fund.org/about-us/jobs/internships",
-   "https://www.common-fund.org/about-us/managing-director",
-   "https://www.common-fund.org/about-us/member-states",
    "https://www.common-fund.org/about-us/member-states/",
-   "https://www.common-fund.org/call-for-proposals",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-1",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-10",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-2",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-3",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-4",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-5",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-6",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-7",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-8",
-   "https://www.common-fund.org/call-for-proposals#accordion-aytu2-9",
-   "https://www.common-fund.org/call-for-proposals#accordion-kj73y-1",
-   "https://www.common-fund.org/call-for-proposals#accordion-kj73y-2",
+   "https://www.common-fund.org/call-for-proposals#accordion-pi38i-1",
+   "https://www.common-fund.org/call-for-proposals#accordion-pi38i-2",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-1",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-10",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-2",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-3",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-4",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-5",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-6",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-7",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-8",
+   "https://www.common-fund.org/call-for-proposals#accordion-xkt15-9",
    "https://www.common-fund.org/call-for-proposals#main-content",
-   "https://www.common-fund.org/cfc-gc38-side-event-highlights-circular-economy-and-inclusive-value-chains-pathways-poverty",
-   "https://www.common-fund.org/cfc-publishes-study-implications-eu-deforestation-regulation-selected-african-least-developed",
-   "https://www.common-fund.org/commodity-topics",
-   "https://www.common-fund.org/commodity-topics/humanizing-value-chains",
-   "https://www.common-fund.org/commodity-topics/ldcs-countries-and-vulnerability",
    "https://www.common-fund.org/disclaimer",
-   "https://www.common-fund.org/future-role-and-mandate-common-fund-commodities",
-   "https://www.common-fund.org/market-volatility-and-commodity-dependence",
-   "https://www.common-fund.org/news-events",
+   "https://www.common-fund.org/index.php/ACT-Fund",
+   "https://www.common-fund.org/index.php/About-Us/Contact-us",
+   "https://www.common-fund.org/index.php/About-Us/Executive-Board",
+   "https://www.common-fund.org/index.php/about-us",
+   "https://www.common-fund.org/index.php/about-us/cfc-digital-reception",
+   "https://www.common-fund.org/index.php/about-us/consultative-committee",
+   "https://www.common-fund.org/index.php/about-us/governing-council",
+   "https://www.common-fund.org/index.php/about-us/governing_bodies",
+   "https://www.common-fund.org/index.php/about-us/history",
+   "https://www.common-fund.org/index.php/about-us/jobs",
+   "https://www.common-fund.org/index.php/about-us/jobs/consultancies",
+   "https://www.common-fund.org/index.php/about-us/jobs/internships",
+   "https://www.common-fund.org/index.php/about-us/managing-director",
+   "https://www.common-fund.org/index.php/about-us/member-states",
+   "https://www.common-fund.org/index.php/call-for-proposals",
+   "https://www.common-fund.org/index.php/cfc-gc38-side-event-highlights-circular-economy-and-inclusive-value-chains-pathways-poverty",
+   "https://www.common-fund.org/index.php/cfc-publishes-study-implications-eu-deforestation-regulation-selected-african-least-developed",
+   "https://www.common-fund.org/index.php/commodity-topics",
+   "https://www.common-fund.org/index.php/commodity-topics/humanizing-value-chains",
+   "https://www.common-fund.org/index.php/commodity-topics/ldcs-countries-and-vulnerability",
+   "https://www.common-fund.org/index.php/future-role-and-mandate-common-fund-commodities",
+   "https://www.common-fund.org/index.php/market-volatility-and-commodity-dependence",
+   "https://www.common-fund.org/index.php/news-events",
+   "https://www.common-fund.org/index.php/projects",
+   "https://www.common-fund.org/index.php/projects/complaints-mechanism",
+   "https://www.common-fund.org/index.php/publications",
+   "https://www.common-fund.org/index.php/regenerative-agricultural-finance-farmer-resilience-act-fund-investee-uganda",
+   "https://www.common-fund.org/index.php/register-now-circular-textiles-regenerative-farming-pathways-sustainable-livelihoods",
+   "https://www.common-fund.org/index.php/secretariat",
+   "https://www.common-fund.org/index.php/sustainability-policy-cfc",
+   "https://www.common-fund.org/index.php/technical-assistance-facility",
+   "https://www.common-fund.org/index.php/third-friends-cfc-luncheon-hosted-embassy-bangladesh-advancing-cfc-20-through-stronger-partnerships",
+   "https://www.common-fund.org/index.php/turning-commodity-wealth-human-prosperity-member-states-champion-cfc-20",
+   "https://www.common-fund.org/index.php/what-we-do",
+   "https://www.common-fund.org/index.php/what-we-do/impact",
+   "https://www.common-fund.org/index.php/what-we-do/impact/cfc-impact-loan-portfolio",
+   "https://www.common-fund.org/index.php/what-we-do/impact/cfc-impact-management-practice",
    "https://www.common-fund.org/privacy-notice",
-   "https://www.common-fund.org/projects",
-   "https://www.common-fund.org/projects/complaints-mechanism",
-   "https://www.common-fund.org/publications",
-   "https://www.common-fund.org/regenerative-agricultural-mv11finance-farmer-resilience-act-fund-investee-uganda",
-   "https://www.common-fund.org/register-now-circular-textiles-regenerative-farming-pathways-sustainable-livelihoods",
-   "https://www.common-fund.org/secretariat",
    "https://www.common-fund.org/sites/default/files/Call%20for%20proposals/2026/29th-CFC-CIIFBalanceSheet-IncomeStatement-ARABIC.pdf",
    "https://www.common-fund.org/sites/default/files/Call%20for%20proposals/2026/29th-CFC-CIIF_BalanceSheet_%20IncomeStatement_RUSSIAN.pdf",
    "https://www.common-fund.org/sites/default/files/Call%20for%20proposals/2026/29th-CFC-CIIF_BalanceSheet_IncomeStatement_CHINESE.pdf",
@@ -11781,21 +11796,13 @@
    "https://www.common-fund.org/sites/default/files/Call%20for%20proposals/2026/29thCallforProposalstemplate_FRENCH.pdf",
    "https://www.common-fund.org/sites/default/files/Call%20for%20proposals/2026/29thCallforProposalstemplate_RUSSIAN.pdf",
    "https://www.common-fund.org/sites/default/files/Call%20for%20proposals/2026/29thCallforProposalstemplate_SPANISH.pdf",
-   "https://www.common-fund.org/sustainability-policy-cfc",
-   "https://www.common-fund.org/technical-assistance-facility",
-   "https://www.common-fund.org/third-friends-cfc-luncheon-hosted-embassy-bangladesh-advancing-cfc-20-through-stronger-partnerships",
-   "https://www.common-fund.org/turning-commodity-wealth-human-prosperity-member-states-champion-cfc-20",
-   "https://www.common-fund.org/vision-adapted-crops-and-soils-vacs",
-   "https://www.common-fund.org/what-we-do",
-   "https://www.common-fund.org/what-we-do/impact",
-   "https://www.common-fund.org/what-we-do/impact/cfc-impact-loan-portfolio",
-   "https://www.common-fund.org/what-we-do/impact/cfc-impact-management-practice"
+   "https://www.common-fund.org/vision-adapted-crops-and-soils-vacs"
   ]
  },
  "autodesk-foundation-funding-discovery-form": {
-  "last_checked": "2026-12-03T14:20:36",
+  "last_checked": "2026-12-04T20:16:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:36",
+  "last_ok": "2026-12-04T20:16:20",
   "hash": "d48b5741356c0deddc8cebc03b782b9025ca1627810798592851229bf092c781",
   "links": [
    "https://autodesk.fluxx.io/apply/investment",
@@ -11829,9 +11836,9 @@
   ]
  },
  "science-for-africa-foundation-funding-grand-challenges-africa-c-hab": {
-  "last_checked": "2026-12-03T14:20:38",
+  "last_checked": "2026-12-04T20:16:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:38",
+  "last_ok": "2026-12-04T20:16:20",
   "hash": "1f01ea7973367b1362845dc16ae13a9aed9e4ef377f0453aa8072e59c61430f8",
   "links": [
    "https://africapandemicsciences.org/",
@@ -11891,9 +11898,9 @@
   ]
  },
  "terra-viva-grants-funding-news-lead-discovery-only": {
-  "last_checked": "2026-12-03T14:20:40",
+  "last_checked": "2026-12-04T20:16:23",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:40",
+  "last_ok": "2026-12-04T20:16:23",
   "hash": "152fcece18b8a3301ff8d9d559fb2db9071cfe57d505c690231aa67f049bf811",
   "links": [
    "http://janatrustfund.org/index_en.html",
@@ -11999,9 +12006,9 @@
   ]
  },
  "u-s-department-of-state-feed-the-future-innovation-labs-k-state-sitas": {
-  "last_checked": "2026-12-03T14:20:41",
+  "last_checked": "2026-12-04T20:16:23",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:41",
+  "last_ok": "2026-12-04T20:16:23",
   "hash": "9ca88da87e8b97b415e6fbe475ca343019275e10064321e7e0c8cc0fbc11d7fd",
   "links": [
    "https://a.cms.omniupdate.com/11/?skin=k-state&account=k-state&site=news&action=de&path=/articles/2026/10/feed-the-future-innovation-labs-advance-global-food-security.pcf",
@@ -12040,10 +12047,10 @@
   ]
  },
  "nasa-smd-roses-2025-page-roses-27-release": {
-  "last_checked": "2026-12-03T14:20:42",
+  "last_checked": "2026-12-04T20:16:24",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:42",
-  "hash": "afb93138c09ab05b7ce6254e8825df9cbd70900bd19a8fa594ec5f131ecf065c",
+  "last_ok": "2026-12-04T20:16:24",
+  "hash": "9854ed737ffcb5e14adde476cf50ce9b1bec258a3e06c16c2e37d18790f61afd",
   "links": [
    "http://oig.nasa.gov/",
    "https://ciencia.nasa.gov/",
@@ -12065,11 +12072,11 @@
    "https://science.nasa.gov/about/",
    "https://science.nasa.gov/aeronautics/",
    "https://science.nasa.gov/asteroids-comets-meteors/",
+   "https://science.nasa.gov/astrobiology/missions/",
    "https://science.nasa.gov/astromaterials/",
    "https://science.nasa.gov/astrophysics/",
    "https://science.nasa.gov/biological-physical/",
-   "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
-   "https://science.nasa.gov/blogs/honors/2026/10/15/time-best-inventions-of-2026/",
+   "https://science.nasa.gov/blogs/escapade/2026/11/23/nasas-escapade-captures-parting-images-of-earth-on-its-way-to-mars/",
    "https://science.nasa.gov/citizen-science/",
    "https://science.nasa.gov/climate-change/",
    "https://science.nasa.gov/dark-energy/",
@@ -12079,13 +12086,12 @@
    "https://science.nasa.gov/earth/",
    "https://science.nasa.gov/earth/data/",
    "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-   "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
-   "https://science.nasa.gov/earth/earth-observatory/the-stormy-southwest-pacific/",
+   "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
    "https://science.nasa.gov/earth/explore/",
    "https://science.nasa.gov/earth/facts/",
    "https://science.nasa.gov/earth/in-action/",
    "https://science.nasa.gov/earth/multimedia/",
-   "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+   "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
    "https://science.nasa.gov/es/",
    "https://science.nasa.gov/exoplanets/",
    "https://science.nasa.gov/for-everyone/",
@@ -12101,10 +12107,12 @@
    "https://science.nasa.gov/mercury/",
    "https://science.nasa.gov/mission/hubble/",
    "https://science.nasa.gov/mission/osiris-rex/",
+   "https://science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/",
    "https://science.nasa.gov/mission/webb/",
    "https://science.nasa.gov/missions/dragonfly/nasas-titan-bound-dragonfly-rotorcraft-gets-its-eyes/",
    "https://science.nasa.gov/missions/hubble/nasa-hubbles-new-view-of-ngc-4394-raises-the-bar/",
    "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
+   "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
    "https://science.nasa.gov/moon/",
    "https://science.nasa.gov/multimedia/",
    "https://science.nasa.gov/nasa-missions/",
@@ -12180,6 +12188,7 @@
    "https://www.nasa.gov/aeronautics/science-in-the-air/",
    "https://www.nasa.gov/aeronautics/supersonic-flight/",
    "https://www.nasa.gov/apps/",
+   "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
    "https://www.nasa.gov/budgets-plans-and-reports/",
    "https://www.nasa.gov/careers/",
    "https://www.nasa.gov/centers-and-facilities/armstrong/through-nasas-lens-capturing-space-shuttle-endeavours-move-to-la/",
@@ -12196,8 +12205,7 @@
    "https://www.nasa.gov/espanol/aeronautica-en-espanol/",
    "https://www.nasa.gov/events/",
    "https://www.nasa.gov/foia/",
-   "https://www.nasa.gov/general/max-power-nasas-inaugural-aerospace-expo-ignites-americas-future/",
-   "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/",
+   "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
    "https://www.nasa.gov/general/nasa-to-conduct-low-altitude-flights-over-texas-farmland/",
    "https://www.nasa.gov/get-involved/",
    "https://www.nasa.gov/history/",
@@ -12243,7 +12251,7 @@
    "https://www.nasa.gov/nasa-newsletters/",
    "https://www.nasa.gov/nasa-organization/",
    "https://www.nasa.gov/nasa-web-privacy-policy-and-important-notices/",
-   "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "https://www.nasa.gov/news-release/send-your-name-to-titan-aboard-nasas-dragonfly-mission/",
    "https://www.nasa.gov/news/",
    "https://www.nasa.gov/news/nasa-media-contacts/",
    "https://www.nasa.gov/news/recently-published/",
@@ -12263,13 +12271,14 @@
    "https://www.nasa.gov/space-travel-technology/",
    "https://www.nasa.gov/technology-transfer-spinoffs/",
    "https://www.nasa.gov/technology/",
-   "https://www.nasa.gov/technology/joining-demonstrations-in-space/"
+   "https://www.nasa.gov/technology/joining-demonstrations-in-space/",
+   "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
   ]
  },
  "philanthropy-asia-alliance-paa-insights-grant-call": {
-  "last_checked": "2026-12-03T14:20:43",
+  "last_checked": "2026-12-04T20:16:26",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:43",
+  "last_ok": "2026-12-04T20:16:26",
   "hash": "832eddcc7859ca53f806504f1b58637b0383c283919b07ba4b9bfa0358a0791d",
   "links": [
    "https://philanthropyasiaalliance.org/about-us",
@@ -12302,9 +12311,9 @@
   ]
  },
  "bnp-paribas-foundation-climate-biodiversity-initia": {
-  "last_checked": "2026-12-03T14:20:46",
+  "last_checked": "2026-12-04T20:16:29",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:46",
+  "last_ok": "2026-12-04T20:16:29",
   "hash": "d2347b970cb0d5fced9715ca356ae93a87a958bfc5b240352df35617aaa11685",
   "links": [
    "https://fondation.bnpparibas/blog/environnement/programme/climate-biodiversity-initiative/le-processus-de-selection/",
@@ -12349,9 +12358,9 @@
   ]
  },
  "the-sumitomo-foundation-english-news-page": {
-  "last_checked": "2026-12-03T14:20:47",
+  "last_checked": "2026-12-04T20:16:30",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:47",
+  "last_ok": "2026-12-04T20:16:30",
   "hash": "90437037f22ba363e39b587dc292d67222bc16fae9c14f157497c86da122efd3",
   "links": [
    "https://doi.org/10.1017/S1479591426101053",
@@ -12385,9 +12394,9 @@
   ]
  },
  "mitsui-co-co-creation-fund-solicitation-notice-lat": {
-  "last_checked": "2026-12-03T14:20:48",
+  "last_checked": "2026-12-04T20:16:31",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:48",
+  "last_ok": "2026-12-04T20:16:31",
   "hash": "71a34f8bf16491053209832969b4f8be0fb658481ebdf564b5944aac85dc44e6",
   "links": [
    "https://career.mitsui.com/",
@@ -12505,9 +12514,9 @@
   ]
  },
  "walmart-foundation-people-in-supply-chains-smallho": {
-  "last_checked": "2026-12-03T14:20:50",
+  "last_checked": "2026-12-04T20:16:33",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:50",
+  "last_ok": "2026-12-04T20:16:33",
   "hash": "59cc305f08214e698baa2cc6251c29b58bb56759600a0f545e889e8f708b240e",
   "links": [
    "http://corporate.walmart.com/privacy-security/california-privacy-rights",
@@ -12554,9 +12563,9 @@
   ]
  },
  "pepsico-foundation-pepsico-foundation": {
-  "last_checked": "2026-12-03T14:20:51",
+  "last_checked": "2026-12-04T20:16:34",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:51",
+  "last_ok": "2026-12-04T20:16:34",
   "hash": "eae7cea2b0003d7d1f97bf12fb21663f5247a5d56bda3ffc77614515f25261dd",
   "links": [
    "https://design.pepsico.com/",
@@ -12606,9 +12615,9 @@
   ]
  },
  "european-partnership-futurefoods-futurefoods-news": {
-  "last_checked": "2026-12-03T14:20:52",
+  "last_checked": "2026-12-04T20:16:35",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:52",
+  "last_ok": "2026-12-04T20:16:35",
   "hash": "6cef0ae9a6e24eabbab00a397669edab528f7e685fc3c4971f46936133481dae",
   "links": [
    "https://food.ec.europa.eu/horizontal-topics/farm-fork-strategy_en",
@@ -12641,10 +12650,10 @@
   ]
  },
  "european-partnership-agroecology-agroecology-partn": {
-  "last_checked": "2026-12-03T14:20:56",
+  "last_checked": "2026-12-04T20:16:39",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:56",
-  "hash": "4811c76f6f4374ce79746cde9f40b11124441653a714c2c2aff9a62b67500378",
+  "last_ok": "2026-12-04T20:16:39",
+  "hash": "be6d7f874b44185c0ef96b1688149e6b7fd76bbfb7d64111b845cfe94fcd178a",
   "links": [
    "https://agroecologypartnership.eu/en/about-the-network",
    "https://agroecologypartnership.eu/en/calendar",
@@ -12677,11 +12686,11 @@
    "https://www.agroecologypartnership.eu/en/calendar/call-for-abstracts-agroecology-2nd-symposium",
    "https://www.agroecologypartnership.eu/en/calendar/ecofabulands-lunch-talk-webinar-food-sovereignty-in-environmental-and-socio-sanitary-crisis",
    "https://www.agroecologypartnership.eu/en/calendar/future-proof-agroecological-landscapes-lunch-talk-series-webinar-from-measuring-sustainability-in-land-management-to-making-it-work",
+   "https://www.agroecologypartnership.eu/en/calendar/if-all-meets-landscape-2027-conference",
    "https://www.agroecologypartnership.eu/en/calendar/masterclass-on-coevolution-of-plants-and-insects-and-agroecology",
    "https://www.agroecologypartnership.eu/en/calendar/scaling-for-competitiveness-why-innovation-ecosystems-matter-for-europes-future",
    "https://www.agroecologypartnership.eu/en/calendar/symposium-on-agroecological-innovation-european-opportunities-for-all-french",
    "https://www.agroecologypartnership.eu/en/calendar/third-eastern-africa-agroecology-conference",
-   "https://www.agroecologypartnership.eu/en/calendar/webinar-series-17-cropcat",
    "https://www.agroecologypartnership.eu/en/calendar/www.agroecologypartnership-calendar-conversation-24",
    "https://www.agroecologypartnership.eu/en/contact",
    "https://www.agroecologypartnership.eu/en/credits",
@@ -12714,18 +12723,18 @@
   ]
  },
  "european-commission-eacea-erasmus-cbhe-2027-topics": {
-  "last_checked": "2026-12-03T14:20:56",
+  "last_checked": "2026-12-04T20:16:39",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:56",
+  "last_ok": "2026-12-04T20:16:39",
   "hash": "25d21a6a559431d994cec49586d9a11710ccbe8ef9c1717ffe9d48cb9cbd7da9",
   "links": [
    "https://ec.europa.eu/info/funding-tenders/opportunities/data/topic-list.html"
   ]
  },
  "dfg-cooperation-with-developing-countries-programm": {
-  "last_checked": "2026-12-03T14:20:58",
+  "last_checked": "2026-12-04T20:16:42",
   "failures": 0,
-  "last_ok": "2026-12-03T14:20:58",
+  "last_ok": "2026-12-04T20:16:42",
   "hash": "50b7e227c79079ea2db34f72e143aac2162eeec8f8919292f22ca9a15f04100c",
   "links": [
    "http://elan.dfg.de/",
@@ -12886,9 +12895,9 @@
   ]
  },
  "global-affairs-canada-funding-opportunities-for-in": {
-  "last_checked": "2026-12-03T14:21:00",
+  "last_checked": "2026-12-04T20:16:42",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:00",
+  "last_ok": "2026-12-04T20:16:42",
   "hash": "e4851b34598af59e11e3af49d5733c079bbad47e3a3ae254cd5103f214ab6aa5",
   "links": [
    "http://international.gc.ca/world-monde/funding-financement/dismantling_barriers-eliminer_obstacles.aspx?lang=eng",
@@ -12976,10 +12985,10 @@
   ]
  },
  "fund-for-innovation-in-development-fid-fid-call-fo": {
-  "last_checked": "2026-12-03T14:21:01",
+  "last_checked": "2026-12-04T20:16:44",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:01",
-  "hash": "cfd12008c76afeeef91bdb4c23fabd55a5f403d751edaff798a5874c00a13319",
+  "last_ok": "2026-12-04T20:16:44",
+  "hash": "6883566d7c004794e5e2eddb8299d3c1b6619bfe254d5498cf0a32f098049de2",
   "links": [
    "https://app.livestorm.co/fonds-d-innovation-pour-le-developpement/fid-q-and-a-session-january-20-2027-english?s=dc59a9cc-b104-4664-8a20-c1b7002a9265",
    "https://dashboard.mailerlite.com/forms/23780/73008034306065641/share",
@@ -13002,9 +13011,9 @@
   ]
  },
  "sida-sida-calls-portal": {
-  "last_checked": "2026-12-03T14:21:03",
+  "last_checked": "2026-12-04T20:16:46",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:03",
+  "last_ok": "2026-12-04T20:16:46",
   "hash": "da224495275c29d4cd835cf820e3c867618d2499ab11ef721d6f8fc89e209f9d",
   "links": [
    "https://calls.sida.se/",
@@ -13018,76 +13027,18 @@
   ]
  },
  "ares-belgium-federation-wallonia-brussels-research": {
-  "last_checked": "2026-12-03T14:21:08",
+  "last_checked": "2026-12-04T20:16:47",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:08",
-  "hash": "8ad21be533c43264798d5386543eef69d944a74ae81d90f368f622ac92ede481",
+  "last_ok": "2026-12-04T20:16:47",
+  "hash": "a93bf36b96e781786753d849d9567a2746c64ed555c74ea2e8e6916d449465d3",
   "links": [
-   "https://ares-digitalwallonia.opendatasoft.com/pages/home/",
-   "https://bsky.app/profile/aresfwb-be.bsky.social",
-   "https://mesetudes.be/",
-   "https://moove.ares-ac.be/",
-   "https://www.ares-ac.be/en/accessibility-statement",
-   "https://www.ares-ac.be/en/agenda",
-   "https://www.ares-ac.be/en/ares-visual-identity",
-   "https://www.ares-ac.be/en/asem-duo",
-   "https://www.ares-ac.be/en/authorisations-procedures",
-   "https://www.ares-ac.be/en/collaboration-between-institutions",
-   "https://www.ares-ac.be/en/current-calls",
-   "https://www.ares-ac.be/en/documents-and-tools",
-   "https://www.ares-ac.be/en/en-bref",
-   "https://www.ares-ac.be/en/equipe",
-   "https://www.ares-ac.be/en/form/contact",
-   "https://www.ares-ac.be/en/higher-education",
-   "https://www.ares-ac.be/en/higher-education-in-facts-and-figures",
-   "https://www.ares-ac.be/en/home",
-   "https://www.ares-ac.be/en/inclusion-projects",
-   "https://www.ares-ac.be/en/inclusive-higher-education",
-   "https://www.ares-ac.be/en/institutions-of-the-wallonia-brussels-federation",
-   "https://www.ares-ac.be/en/legal-texts",
-   "https://www.ares-ac.be/en/midis-de-l-ares",
-   "https://www.ares-ac.be/en/mobility-scholarships",
-   "https://www.ares-ac.be/en/news",
-   "https://www.ares-ac.be/en/node/148",
-   "https://www.ares-ac.be/en/node/1866",
-   "https://www.ares-ac.be/en/node/384",
-   "https://www.ares-ac.be/en/nos-missions",
-   "https://www.ares-ac.be/en/our-podcasts",
-   "https://www.ares-ac.be/en/pedagogic-activities",
-   "https://www.ares-ac.be/en/philippe-maystadt-award",
-   "https://www.ares-ac.be/en/promotion-projects",
-   "https://www.ares-ac.be/en/public-procurement",
-   "https://www.ares-ac.be/en/quality-of-teaching",
-   "https://www.ares-ac.be/en/research-projects-and-training-projects-for-the-south",
-   "https://www.ares-ac.be/en/research-projects-and-training-projects-for-the-south#main-content",
-   "https://www.ares-ac.be/en/research-projects-and-training-projects-for-the-south-2026",
-   "https://www.ares-ac.be/en/research-projects-and-training-projects-for-the-south-2027",
-   "https://www.ares-ac.be/en/researchers-academics-and-teachers",
-   "https://www.ares-ac.be/en/scholarships",
-   "https://www.ares-ac.be/en/simplifying-administrative-procedures",
-   "https://www.ares-ac.be/en/springboard-projects",
-   "https://www.ares-ac.be/en/start-up-projects",
-   "https://www.ares-ac.be/en/structure",
-   "https://www.ares-ac.be/en/student-microprojects",
-   "https://www.ares-ac.be/en/student-mobilisation-projects",
-   "https://www.ares-ac.be/en/students-or-young-professionals",
-   "https://www.ares-ac.be/en/sustainable-campuses",
-   "https://www.ares-ac.be/en/teacher-training",
-   "https://www.ares-ac.be/en/travel-scholarships",
-   "https://www.ares-ac.be/en/vie-privee",
-   "https://www.ares-ac.be/en/working-for-ares",
-   "https://www.ares-ac.be/fr/projets-de-recherche-pour-le-developpement-et-de-formation-sud",
-   "https://www.femmes-sciences.be/",
-   "https://www.femmes-sciences.be/prix-cfs-du-master-de-specialisation-en-etudes-de-genre-2025",
-   "https://www.femmes-sciences.be/resultats-du-prix-de-la-recherche-2024-genre-et-conflits-armes",
-   "https://www.instagram.com/ares_fwb/",
-   "https://www.linkedin.com/company/ares-fwb/"
+   "https://www.ares-ac.be/en/research-projects-and-training-projects-for-the-south"
   ]
  },
  "agroecology-european-partnership-anr-ptj-and-natio": {
-  "last_checked": "2026-12-03T14:21:10",
+  "last_checked": "2026-12-04T20:16:50",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:10",
+  "last_ok": "2026-12-04T20:16:50",
   "hash": "6446d0e2e7bb8a83eaac6ac524c3eb0b1862cfaa4712cbdeb1df060d1ac74663",
   "links": [
    "https://anr.fr/en/",
@@ -13140,9 +13091,9 @@
   ]
  },
  "norad-calls-for-proposals": {
-  "last_checked": "2026-12-03T14:21:10",
+  "last_checked": "2026-12-04T20:16:51",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:10",
+  "last_ok": "2026-12-04T20:16:51",
   "hash": "83daf185b850cb471ce46bf27b894b3144f40ba2f5a705e5c229275c590baf03",
   "links": [
    "https://grants.mfa.no/#home/info",
@@ -13203,9 +13154,9 @@
   ]
  },
  "uk-fcdo-grtd-research-commissioning-centre-grtd-fu": {
-  "last_checked": "2026-12-03T14:21:12",
+  "last_checked": "2026-12-04T20:16:53",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:12",
+  "last_ok": "2026-12-04T20:16:53",
   "hash": "345de01e88233ad89defd178ff5b7c5e49290c185bcee7e188e5220385e682f2",
   "links": [
    "https://3ieimpact.us2.list-manage.com/subscribe?u=65c34f4d6fba79af4028f722c&id=84649aef25",
@@ -13230,9 +13181,9 @@
   ]
  },
  "ble-bmleh-germany-research-cooperation-for-global": {
-  "last_checked": "2026-12-03T14:21:21",
+  "last_checked": "2026-12-04T20:16:57",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:21",
+  "last_ok": "2026-12-04T20:16:57",
   "hash": "51c34d84344c3e3c0c9d6c06b05c0e8287eefb86fad8280dc7a2bb3ea7d7b0d2",
   "links": [
    "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de",
@@ -13284,9 +13235,9 @@
   ]
  },
  "vlir-uos-belgium-flanders-calls-listing": {
-  "last_checked": "2026-12-03T14:21:22",
+  "last_checked": "2026-12-04T20:16:59",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:22",
+  "last_ok": "2026-12-04T20:16:59",
   "hash": "eb7064f76c43bf7fe45b288b1c92c3af9d01ae8546c5dbf93292d80055a12dfd",
   "links": [
    "https://josworld.org",
@@ -13357,26 +13308,26 @@
   ]
  },
  "national-center-of-meteorology-uae-uaerep-applican": {
-  "last_checked": "2026-12-03T14:21:23",
-  "failures": 1,
+  "last_checked": "2026-12-04T20:17:00",
+  "failures": 2,
   "last_error": "SSLError: HTTPSConnectionPool(host='www.uaerep.ae', port=443): Max retries exceeded with url: /section/outreach/applicants/solicitation?nID=2028&locale=en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: "
  },
  "prociencia-concytec-peru-prociencia-call-calendar": {
-  "last_checked": "2026-12-03T14:21:25",
+  "last_checked": "2026-12-04T20:17:02",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:25",
+  "last_ok": "2026-12-04T20:17:02",
   "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "links": []
  },
  "anid-chile-anid-concursos-fortalecimiento-de-la-ct": {
-  "last_checked": "2026-12-03T14:21:25",
-  "failures": 1,
+  "last_checked": "2026-12-04T20:17:02",
+  "failures": 2,
   "last_error": "HTTP 403"
  },
  "cnpq-brazil-cnpq-chamadas": {
-  "last_checked": "2026-12-03T14:21:28",
+  "last_checked": "2026-12-04T20:17:05",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:28",
+  "last_ok": "2026-12-04T20:17:05",
   "hash": "a62b58b860fe04c65cf1cd6cfd1a6c740012bc94cb4e75dd71c8f70d022b88e5",
   "links": [
    "http://carloschagas.cnpq.br/",
@@ -13640,9 +13591,9 @@
   ]
  },
  "confap-brazil-confap-editais-international-calls": {
-  "last_checked": "2026-12-03T14:21:29",
+  "last_checked": "2026-12-04T20:17:06",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:29",
+  "last_ok": "2026-12-04T20:17:06",
   "hash": "003baa9b4d0ab498201c0698be790ac321250248d66ed2769fbed7072c3a6a18",
   "links": [
    "https://confap.org.br/",
@@ -13681,9 +13632,9 @@
   ]
  },
  "national-research-fund-kenya-nrf-kenya-grants-port": {
-  "last_checked": "2026-12-03T14:21:31",
+  "last_checked": "2026-12-04T20:17:08",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:31",
+  "last_ok": "2026-12-04T20:17:08",
   "hash": "9154f38fbe02b5358a4617d36e6a4fc21c1de30de831379275b60b799f4a6d78",
   "links": [
    "https://grantsportal.nrf.go.ke/",
@@ -13700,10 +13651,10 @@
   ]
  },
  "minciencias-colombia-minciencias-news-ocad-ctei-sg": {
-  "last_checked": "2026-12-03T14:21:32",
+  "last_checked": "2026-12-04T20:17:09",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:32",
-  "hash": "395291640f696aa30cc67c6c6af4dc61c2c2798b9fe902d2126fbfdbc7645a74",
+  "last_ok": "2026-12-04T20:17:09",
+  "hash": "43078161926fe5a6f9dc35a8dac23e36f9bd67d2fc77e810d1c114c2f9586c9e",
   "links": [
    "https://minciencias.gov.co/",
    "https://minciencias.gov.co/atencion-al-ciudadano",
@@ -13769,10 +13720,10 @@
    "https://minciencias.gov.co/sala_de_prensa/colombia-llevara-la-cepal-una-propuesta-para-que-america-latina-pase-consumir",
    "https://minciencias.gov.co/sala_de_prensa/colombia-presento-ante-la-cepal-su-apuesta-para-incrementar-la-inversion-en-ciencia-y",
    "https://minciencias.gov.co/sala_de_prensa/con-liderazgo-minciencias-el-conacti-sesiono-con-quorum-y-fortalece-el-dialogo-entre",
-   "https://minciencias.gov.co/sala_de_prensa/disponibilidad-del-listado-revistas-cientificas-extranjeras-homologadas-vigencia-2024",
    "https://minciencias.gov.co/sala_de_prensa/minciencias-propone-al-magdalena-ser-territorio-piloto-para-conectar-la-ciencia-con",
    "https://minciencias.gov.co/sala_de_prensa/minciencias-retoma-el-legado-la-mision-sabios-para-hacer-del-conocimiento-el-motor",
    "https://minciencias.gov.co/sala_de_prensa/primera-dama-respalda-iniciativa-colombiana-cirugia-fetal-y-minciencias-propone",
+   "https://minciencias.gov.co/sala_de_prensa/restrepo-convoca-mision-crecer-cauce-2026",
    "https://minciencias.gov.co/sala_de_prensa/talento-cientifico-regiones-colombia",
    "https://minciencias.gov.co/scienti",
    "https://minciencias.gov.co/seccion-atencion-al-ciudadano/datos-contacto",
@@ -13828,9 +13779,9 @@
   ]
  },
  "seeding-the-future-foundation-welthungerhilfe-glob": {
-  "last_checked": "2026-12-03T14:21:34",
+  "last_checked": "2026-12-04T20:17:11",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:34",
+  "last_ok": "2026-12-04T20:17:11",
   "hash": "36f1ce06dd75ad35b51f6100675412471eb11a42fec572d42f73fffa3a9326b0",
   "links": [
    "https://ofac.treasury.gov/sanctions-programs-and-country-information",
@@ -13942,9 +13893,9 @@
   ]
  },
  "l-b-foundation-leopold-bachmann-stiftung-agroecolo": {
-  "last_checked": "2026-12-03T14:21:35",
+  "last_checked": "2026-12-04T20:17:12",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:35",
+  "last_ok": "2026-12-04T20:17:12",
   "hash": "9b200d9fe02117bea7c4bfde6fb5158ee079ebd372ddd099ce90703c6615beeb",
   "links": [
    "https://lb-foundation.ch/de/fokus/agraroekologie-international",
@@ -13971,9 +13922,9 @@
   ]
  },
  "curt-bergfors-foundation-food-planet-prize": {
-  "last_checked": "2026-12-03T14:21:37",
+  "last_checked": "2026-12-04T20:17:14",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:37",
+  "last_ok": "2026-12-04T20:17:14",
   "hash": "4db20d39f2c22ea9dd8e7ff4461363da3004bd29638686e9b10c9f9700a7690c",
   "links": [
    "https://foodplanetprize.org/food-planet-explained/",
@@ -13993,9 +13944,9 @@
   ]
  },
  "alfred-p-sloan-foundation-exploratory-grantmaking": {
-  "last_checked": "2026-12-03T14:21:38",
+  "last_checked": "2026-12-04T20:17:15",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:38",
+  "last_ok": "2026-12-04T20:17:15",
   "hash": "b2a501640b0cbb2ab1c7a72b5d667cdb3a9f61d43478b717344070d66b1b5781",
   "links": [
    "https://bsky.app/profile/sloanfoundation.bsky.social",
@@ -14094,9 +14045,9 @@
   ]
  },
  "stiftung-fiat-panis-research-projects-special-call": {
-  "last_checked": "2026-12-03T14:21:41",
+  "last_checked": "2026-12-04T20:17:18",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:41",
+  "last_ok": "2026-12-04T20:17:18",
   "hash": "c428b74468c5f4076a80b8ccd646890ac95d9f0f1e829a8f2a5fefd22ca6116b",
   "links": [
    "http://www.maximusweb.org",
@@ -14242,9 +14193,9 @@
   ]
  },
  "prince-albert-ii-of-monaco-foundation-submit-a-pro": {
-  "last_checked": "2026-12-03T14:21:43",
+  "last_checked": "2026-12-04T20:17:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:43",
+  "last_ok": "2026-12-04T20:17:20",
   "hash": "a9b353a7bace821ffb78c57e6997ec3d3c80f84139d034fce488263be0831c6f",
   "links": [
    "https://donate.fpa2.org/?cid=1",
@@ -14311,9 +14262,9 @@
   ]
  },
  "national-geographic-society-grants-and-investments": {
-  "last_checked": "2026-12-03T14:21:43",
+  "last_checked": "2026-12-04T20:17:20",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:43",
+  "last_ok": "2026-12-04T20:17:20",
   "hash": "2b201546b96cfddf8380af1c8aea507750262c297e12fcd15a2b1e8e7a11ffe0",
   "links": [
    "https://account.nationalgeographic.org/",
@@ -14390,9 +14341,9 @@
   ]
  },
  "fundacion-bbva-frontiers-of-knowledge-awards-clima": {
-  "last_checked": "2026-12-03T14:21:45",
+  "last_checked": "2026-12-04T20:17:22",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:45",
+  "last_ok": "2026-12-04T20:17:22",
   "hash": "25f3de38868c1c9d6e38a2c726d7e4241ca9130d80e103c74aec7d11b3308b82",
   "links": [
    "https://docs.google.com/forms/d/e/1FAIpQLScRWXc9Nh4zRQHvEV9fcWDujcBolPhSpPLTbWNx9dnaAbMBMw/viewform",
@@ -14454,9 +14405,9 @@
   ]
  },
  "the-earthshot-prize-how-the-earthshot-prize-works": {
-  "last_checked": "2026-12-03T14:21:47",
+  "last_checked": "2026-12-04T20:17:24",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:47",
+  "last_ok": "2026-12-04T20:17:24",
   "hash": "493796e7b69aba3ff198c3c56977f0527c5e4974352fe438b712a44e6c1caa7f",
   "links": [
    "http://instagram.com/earthshotprize",
@@ -14518,9 +14469,9 @@
   ]
  },
  "wri-global-nature-watch-ex-global-forest-watch-sma": {
-  "last_checked": "2026-12-03T14:21:47",
+  "last_checked": "2026-12-04T20:17:25",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:47",
+  "last_ok": "2026-12-04T20:17:25",
   "hash": "aa8d4ee75509f5401d90aed627f4222d072b54fabdf534484fb209815986ac66",
   "links": [
    "https://drive.google.com/file/d/1HHOU1vkpaB1dlB0Q9oQgrrtZCq4wfRWx/view?usp=sharing",
@@ -14535,9 +14486,9 @@
   ]
  },
  "stiftung-mercator-information-for-applicants": {
-  "last_checked": "2026-12-03T14:21:50",
+  "last_checked": "2026-12-04T20:17:28",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:50",
+  "last_ok": "2026-12-04T20:17:28",
   "hash": "a2f38b8137cc8cb75f238a654dd8a1f0e730e6dc7ced6440d0b0d94cced0e483",
   "links": [
    "http://www.youtube.com/user/StiftungMercator",
@@ -14592,9 +14543,9 @@
   ]
  },
  "prima-foundation-prima-calls-for-proposals": {
-  "last_checked": "2026-12-03T14:21:51",
+  "last_checked": "2026-12-04T20:17:29",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:51",
+  "last_ok": "2026-12-04T20:17:29",
   "hash": "483cdf8403dfd1ce18b5b987e91e6a35ac76f1891e17170933b3148499cf1dfd",
   "links": [
    "https://prima-med.org/",
@@ -14650,9 +14601,9 @@
   ]
  },
  "google-org-google-org-opportunities": {
-  "last_checked": "2026-12-03T14:21:52",
+  "last_checked": "2026-12-04T20:17:30",
   "failures": 0,
-  "last_ok": "2026-12-03T14:21:52",
+  "last_ok": "2026-12-04T20:17:30",
   "hash": "8fe5f90c9ddfeb826155846ae4863eb6dbaedcbaf0c273fd50c2fb52ec0f3c62",
   "links": []
  }
