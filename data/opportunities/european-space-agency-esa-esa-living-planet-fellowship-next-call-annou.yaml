@@ -14,7 +14,7 @@ url: https://eo4society.esa.int/communities/scientists/living-planet-fellowship/
 source_urls:
 - https://eo4society.esa.int/communities/scientists/living-planet-fellowship/living-planet-fellowship-alumni/
 - https://eo4society.esa.int/lpfs-active/
-status: upcoming
+status: needs_reverification
 status_basis: official
 published_date: Not specified
 deadline: null
@@ -91,4 +91,9 @@ history:
 - date: 2026-12-02 11:37
   event: added
   detail: import:watched_changes_2026-12-02.json
-flags: []
+- date: 2026-12-05 19:43
+  event: flagged
+  detail: needs re-verification (url_unreachable); previous status upcoming
+flags:
+- url_unreachable
+status_before_flag: upcoming
