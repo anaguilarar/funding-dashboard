@@ -95,5 +95,5 @@ history:
   event: flagged
   detail: needs re-verification (url_unreachable); previous status upcoming
 flags:
-- url_unreachable
+- call_page_changed
 status_before_flag: upcoming
