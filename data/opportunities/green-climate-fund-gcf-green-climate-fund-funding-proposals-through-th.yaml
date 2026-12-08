@@ -122,4 +122,5 @@ history:
     required (standard GCF rule, not restated on the AE page). -> GCF-eligible developing countries (NDA
     no-objection is a standard GCF rule, not restated on the AE page).'
 flags:
+- call_page_changed
 - stale_verification
