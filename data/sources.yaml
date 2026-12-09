@@ -2208,6 +2208,109 @@ sources:
   category: watched_changes
   why: Generative AI Accelerator / Impact Challenges recur; no 2027 call yet.
   enabled: true
+- id: klarna-managed-by-milkywire-ai-for-climate-resilie
+  funder: Klarna (managed by Milkywire)
+  name: AI for Climate Resilience Program
+  url: https://milkywire.com/ai-for-climate-resilience-program
+  type: html
+  category: corporate_agrifood_2026-12-09
+  why: Up to USD 300k grants for locally led AI climate adaptation in the Global South. The 2026 round
+    closed 30 Apr 2026; watch for a third round.
+  enabled: true
+- id: cohere-labs-catalyst-grants-cohere-api-access-for
+  funder: Cohere Labs
+  name: Catalyst Grants (Cohere API access for academic and public-impact organizations)
+  url: https://cohere.com/research/grants
+  type: html
+  category: corporate_agrifood_2026-12-09
+  why: The page offers only a sign-up for updates and no open intake; it may reopen.
+  enabled: true
+- id: rolex-rolex-awards-now-annual
+  funder: Rolex
+  name: Rolex Awards (now annual)
+  url: https://newsroom.rolex.com/world-of-rolex/perpetual-planet/rolex-awards-for-enterprise
+  type: html
+  category: corporate_agrifood_2026-12-09
+  why: Renamed in 2026 and moved to an annual cycle; no 2027 application window published yet. Awards
+    go to individuals for environment and applied-science projects.
+  enabled: true
+- id: mitsubishi-corporation-foundation-for-emea-formerl
+  funder: Mitsubishi Corporation Foundation for EMEA (formerly MCFEA)
+  name: MCF for EMEA news / funding programme
+  url: https://www.mitsubishicorp.com/gb/en/mcf-for-emea/news/
+  type: html
+  category: corporate_agrifood_2026-12-09
+  why: Funds environmental conservation in Europe and Africa. The official page returned 403 to bots,
+    so eligibility of international organizations is unverified.
+  enabled: true
+- id: banyan-software-foundation-banyan-propulsion-prize
+  funder: Banyan Software Foundation
+  name: Banyan Propulsion Prize
+  url: https://banyansoftwarefoundation.com/propulsion-prize
+  type: html
+  category: corporate_agrifood_2026-12-09
+  why: New corporate AI-for-good prize (US$100M foundation endowment). Watch for future rounds and any
+    change to the budget cap.
+  enabled: true
+- id: fontagro-fontagro-calls
+  funder: FONTAGRO
+  name: FONTAGRO calls
+  url: https://fontagro.org/es/iniciativas/convocatorias/convocatoria-2027
+  type: html
+  category: new_staff_calls_2026-12-09
+  why: 'Desafio FONTAGRO 2027 announced Nov 2026: opens 2 Mar 2027, closes 30 Apr 2027 15:00 ET; ToR to
+    be checked for CGIAR participation and amounts.'
+  enabled: true
+- id: alexander-von-humboldt-foundation-humboldt-sponsor
+  funder: Alexander von Humboldt Foundation
+  name: Humboldt sponsorship programmes
+  url: https://www.humboldt-foundation.de/en/apply/sponsorship-programmes
+  type: html
+  category: new_staff_calls_2026-12-09
+  why: Quota-based ICPF round opened 7 Dec 2026; other fellowships for developing-country researchers.
+  enabled: true
+- id: ecmwf-ecmwf-grants-sewa-arcx
+  funder: ECMWF
+  name: ECMWF grants (SEWA, ArcX)
+  url: https://www.ecmwf.int/en/about/grants/sewa-grants
+  type: html
+  category: new_staff_calls_2026-12-09
+  why: EU-funded African early-warning / climate resilience grants (SEWA pilots EUR 1.25M, 24 months;
+    closed 30 Sep 2026) - watch for further calls.
+  enabled: true
+- id: ecmwf-arcx-grants
+  funder: ECMWF
+  name: ArcX grants
+  url: https://www.ecmwf.int/en/about/grants/arcx-grants
+  type: html
+  category: reverification_2026-12-09
+  why: Follow-on ArcX calls after G261 closed
+  enabled: true
+- id: global-research-alliance-cliff-grads-fellowship
+  funder: Global Research Alliance
+  name: CLIFF-GRADS Fellowship
+  url: https://globalresearchalliance.org/?p=7605
+  type: html
+  category: reverification_2026-12-09
+  why: Round 8 announcement
+  enabled: true
+- id: uae-ncm-uaerep-apply-now
+  funder: UAE NCM
+  name: UAEREP Apply Now
+  url: https://www.uaerep.ae/section/outreach/applicants/apply-now?nID=2030&locale=en
+  type: html
+  category: reverification_2026-12-09
+  why: 7th cycle portal open; deadlines
+  enabled: true
+- id: agroecology-partnership-agroecology-4th-call-submi
+  funder: AGROECOLOGY Partnership
+  name: AGROECOLOGY 4th call submission platform and documents
+  url: https://agroecology.ptj.de/call4
+  type: html
+  category: watched_changes_2026-12-09
+  why: Call documents are versioned (v1.2 on 07 Dec 2026); Annex I/VIII funder rules may change before
+    12 Feb 2027.
+  enabled: true
 api_queries:
   grants_gov:
   - agriculture climate international

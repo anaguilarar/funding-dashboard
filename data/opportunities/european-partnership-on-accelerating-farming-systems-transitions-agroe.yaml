@@ -16,86 +16,157 @@ url: https://www.agroecologypartnership.eu/en/news/pre-announcement-of-the-agroe
 source_urls:
 - https://anr.fr/en/call-for-proposals-details/call/pre-announcement-agroecology4-2027-accelerating-systemic-agroecological-transitions-for-resilient/
 - https://www.uni-hohenheim.de/uploads/media/2025_12_08_AGROECOLOGY%20Call%20Announcement%20Call3_v1.1_01.pdf
-status: upcoming
+- https://www.agroecologypartnership.eu/en/news/the-4th-co-funded-call-for-pre-proposals-is-now-open
+- https://www.agroecologypartnership.eu/en/4th-co-funded-call-2027
+- https://agroecology.ptj.de/call4
+- https://agroecology.ptj.de/call4?genericModule=callDocuments&action=download&id=2826
+- https://agroecology.ptj.de/call4?genericModule=callDocuments&action=download&id=2822
+status: open
 status_basis: official
-published_date: '2026-10-27'
-deadline: null
-deadline_timezone: Not specified
-deadline_text: 'Tentative: Launch December 2026; Pre-proposal submission February 2027; Full proposal
-  submission July 2027; Selection October 2027; Start of projects early 2028'
+published_date: '2026-12-02'
+deadline: 2027-02-12T14:00
+deadline_timezone: CET
+deadline_text: Pre proposals must be submitted by 12 February 2027 2 pm CET via the online submission
+  platform ... Full proposals must be submitted by 07 July 2027 2 pm CEST via the online submission platform
+  (on invitation only).
 funding_amount_min: null
 funding_amount_max: null
 currency: EUR
-funding_text: Indicative budget of 25M EUR; 19 participating countries and regions (preliminary list,
-  status October 2026).
-duration: 'Not specified (3rd call precedent: maximum 3 years)'
-duration_months_max: null
-covers_staff_costs: Not specified
+funding_text: 'Funding is provided by national/regional funders (Funder Board, 27 funders in BE, DE, EE,
+  ES, FI, FR, HU, IE, IL, IT, LT, NL, NO, PT, RO, SK, TR) with EU co-funding; ''It is not possible to
+  apply for the EU contribution directly but only to apply for funding from Funders listed in Table 1:
+  Funder Board.'' Total call budget not stated in call text v1.2 (pre-announcement: indicative 25M EUR).
+  ''The total project costs and requested funding in a proposal is by default not restricted'' but per-funder
+  limits apply. Italy/MASAF: indicative budget EUR 800,000; max EUR 300,000 per project; ''UO non coordinating
+  partner 140.000 EUR (own costs excluded). UO Coordinating partner max amount 160.000 EUR''; beneficiaries
+  financed up to 99% of eligible requested funding. Italy/Bolzano: indicative budget EUR 300,000, limit
+  EUR 100,000 per project.'
+duration: 24-36 months ('The minimum project duration is 24 months and the maximum is 36 months'); MASAF
+  (Italy) requires exactly 36 months. Earliest start January 2028; all projects completed by June 2031.
+duration_months_max: 36
+covers_staff_costs: partial
 support_type: project_funding
-eligible_applicants: Universities and other higher education institutions, public research institutions,
-  profit and non-profit organisations, consumers/citizens, civil society representatives, private companies,
-  and Living Labs with legal entity status; 'Participation is subject to specific funder regulations.'
-eligible_countries: 'Preliminary list (ANR page): Belgium, Estonia, Finland, France (incl. Pays de la
-  Loire), Germany, Hungary, Ireland, Israel, Italy (Autonomous Province of Bolzano only), Lithuania, Netherlands,
-  Norway, Portugal, Romania, Slovakia, Spain, Turkiye.'
+eligible_applicants: '''Eligible Partners include universities and other higher education institutions,
+  public research institutions, profit and non-profit organisations, consumers/citizens, civil society
+  representatives and private companies, subject to the respective Funders'' regulations (see Annex VIII)''.
+  Living Labs with legal entity status may be eligible. All participants need an EU PIC. Entities not
+  requesting funding participate as Associated Partners at own expense with a financial commitment letter
+  (Annex VII).'
+eligible_countries: 'Funded partners only from Funder Board countries: Belgium, Germany, Estonia, Spain
+  (incl. Extremadura), Finland, France (incl. Pays de la Loire), Hungary, Ireland, Israel, Italy (MASAF
+  national + Province of Bolzano), Lithuania, Netherlands, Norway, Portugal, Romania, Slovakia, Turkiye.
+  Others (e.g., Colombia, Kenya) only as self-funded Associated Partners.'
 international_orgs_eligible: unclear
 cgiar_eligible: unclear
-cgiar_eligibility_notes: Italy participates only via the Province of Bolzano, so Bioversity (Rome) is
-  unlikely to be funded; Colombia/Kenya are not funders. In the 3rd call 'Applicants, not requesting funding
-  from any Funder are defined as Associated Partner and are welcome to participate in consortia' - the
-  Alliance could join self-funded if the 4th call keeps this rule (not yet confirmed).
-lead_applicant_requirements: 'Not specified for 4th call (3rd call: coordinator must be a partner requesting
-  funding; associated partners cannot coordinate).'
-geographic_restrictions: Funding only through participating national/regional funders.
+cgiar_eligibility_notes: 'NEW vs pre-announcement: Italy''s Ministry of Agriculture MASAF is now a funder
+  (not only Bolzano). MASAF funds universities, research institutes and non-profits (''Non profit organizations
+  are eligible for funding only if research is one of the entity''s main activities'' - statute must be
+  sent to MASAF by the pre-proposal deadline) that are ''registered to the Italian National Research Register
+  (Anagrafe nazionale delle ricerche)''. Bioversity International (Rome-registered) could potentially
+  request up to EUR 140k as a partner (160k as coordinator) via MASAF IF it qualifies as an Italian research
+  body/non-profit and is (or gets) registered in the Anagrafe - not confirmed; ask MASAF FCPs (roberta.centonze@masaf.gov.it).
+  Otherwise CIAT/Alliance can join as Associated Partner at own cost: ''Associated Partners cannot be
+  Coordinator, their contribution should not be essential for the project''s successful implementation
+  and they will not count towards the minimum number of Partners.'''
+lead_applicant_requirements: '''Each consortium applying for funding must be led by an organisation, the
+  Coordinator, which must be an organisation eligible for funding from a Funder of this call and requesting
+  funding.'' Only the Coordinator PI submits; same person cannot be PI of a Coordinator in more than one
+  proposal (MASAF: same person cannot participate in more than one proposal).'
+geographic_restrictions: Funding only through participating national/regional funders; 'The scope or scale
+  of the proposed research project must exceed a single country.' Topics are framed around European agriculture
+  and food systems. Max 60% of person-months from partners of a single country.
 consortium_required: 'yes'
-consortium_details: At least three eligible partners requesting funding from at least three different
-  countries contributing funds to the call.
+consortium_details: '''Consortia must include at least three eligible Partners requesting funding from
+  at least three different Members States or Horizon Europe Associated Countries and from Funders who
+  provide funds to the Co-funded call. Associated Partners do not count towards this limit.'' Living Lab
+  or similar multi-actor approach mandatory.'
 cofunding_required: Not specified
-cofunding_details: Per national funder rules.
-eligible_activities: Topic 1 'Systemic redesign pathways for agroecological transition' (designing, testing
-  and implementing agroecological innovations across farming systems); Topic 2 'Agroecology for resilience,
-  food security and enabling transition frameworks'.
-required_documents: Not specified (call documents to be published at launch).
-application_procedure: Two-stage (pre-proposal Feb 2027, full proposal Jul 2027); call secretariat at
-  FZ Juelich (ptj-agroecology-call-office@fz-juelich.de).
+cofunding_details: 'Per funder rules (Annex VIII). MASAF: declared permanent personnel costs count as
+  own contribution and ''must not be higher than 30% of the requested budget''; funding up to 99% of eligible
+  requested amount. Associated Partners self-fund.'
+eligible_activities: Topic 1 'Systemic redesign pathways for agroecological transition' (design, testing
+  and implementation of agroecological innovations in farming systems, landscapes, territories, value
+  chains and food systems); Topic 2 'Agroecology for resilience, food security and enabling transition
+  frameworks' (contribution of agroecology to resilience, food security, strategic autonomy and competitiveness;
+  scenarios, foresight, governance, incentive frameworks). Must address one Topic and at least one sub-topic;
+  budget for three mandatory network meetings in Europe.
+required_documents: 'Pre-proposal via the PtJ submission platform: partner profiles (each partner incl.
+  PIC), project data, summary (max 3,500 characters), project description sections Excellence and Impact
+  (max 8,000 characters each) plus Living Lab approach (max 2,000), ethics self-assessment, financial
+  plan (k EUR) and person-months, 1-page PI CVs (template), stakeholder list (optional, letters of intent
+  recommended), letters of financial commitment for Associated Partners (Annex VII template), funder-specific
+  additional documents per Annex VIII (MASAF: non-profit statute by email to aoo.disr@pec.masaf.gov.it
+  by pre-proposal deadline; Anagrafe registration number). Templates on platform: Annex IV Work Plan,
+  Annex VII Financial Commitments, Annex VIII Funder regulations, Annex IX Changes consortium, CV template,
+  synergies template.'
+application_procedure: 'Two-stage: pre-proposal by 12 Feb 2027 14:00 CET; full proposal by 07 Jul 2027
+  14:00 CEST on invitation; budget changes deadline 16 Jun 2027; projects start from Jan 2028. Submission
+  only by Coordinator at https://agroecology.ptj.de/call4. Applicant webinar 09 Dec 2026 10:00-13:00 CET;
+  partner search tool agroecology.ptj.de/partnering. Call Office: ptj-agroecology-call-office@fz-juelich.de
+  (Projekttraeger Juelich, co-coordinator ANR).'
 eligibility_assessment: potentially_eligible
 scientific_alignment: 3
 scientific_alignment_rationale: Agroecology, resilience and food security at farm and landscape level;
-  EO/modelling could support assessment of agroecological transitions but are not the core.
+  EO/crop modelling can support assessment and scenario work (Topic 2) but are not the core.
 strategic_relevance: 4
-strategic_relevance_rationale: Agroecology is a flagship Alliance/CGIAR theme; links with European living
-  labs and research infrastructures.
+strategic_relevance_rationale: Agroecology is a flagship Alliance/CGIAR theme; possible Italian-funded
+  route via MASAF for Bioversity plus links with European living labs.
 technical_feasibility: 3
-technical_feasibility_rationale: Feasible as self-funded associated partner contributing landscape monitoring
-  and modelling; no direct funding route identified.
-recommendation: Monitor the December 2026 launch; worthwhile only as associated partner with French/Dutch/Spanish
-  leads unless the final call adds an eligible funder for Bioversity/CIAT.
-potential_partners: INRAE/CIRAD (France), WUR (Netherlands), CSIC (Spain), Agroecology TPP partners.
-next_action: Download the official call text at launch (Dec 2026) and check associated-partner and third-country
-  rules; French NCP aap-agroecology@anr.fr.
+technical_feasibility_rationale: Feasible as partner contributing landscape monitoring/modelling; tight
+  timeline (pre-proposal 12 Feb 2027) and Italian eligibility of Bioversity must be confirmed quickly.
+recommendation: 'Upgraded: call is now open and MASAF (Italy) appears as funder, opening a possible funded
+  role (up to EUR 140k, 36 months, non-permanent staff eligible) for Bioversity if it meets MASAF rules.
+  Pursue only via a European-led consortium (FR/NL/ES/DE coordinator) and confirm MASAF eligibility immediately;
+  otherwise join as Associated Partner only if strategically valuable.'
+potential_partners: INRAE/CIRAD (France, ANR), WUR (Netherlands), CSIC (Spain, AEI), Italian CREA/universities
+  (MASAF), Agroecology TPP partners.
+next_action: Email MASAF FCPs (roberta.centonze@masaf.gov.it) before mid-January to confirm whether Bioversity
+  International qualifies (Anagrafe nazionale delle ricerche registration, non-profit research statute);
+  watch webinar slides; search partnering tool for a coordinator.
 evidence:
-  deadline_quote: 'Launch: December 2026; Pre-proposal submission: February 2027; Full proposal submission:
-    July 2027'
-  eligibility_quote: Consortia must include at least three eligible partners requesting funding from at
-    least three different countries contributing funds to the call. Participation is subject to specific
-    funder regulations.
-  status_quote: Pre-announcement of the Agroecology Partnership 4th co-funded call (27/10/2026) - indicative
-    budget of 25M EUR
-  staff_costs_quote: Not stated in the pre-announcement.
+  deadline_quote: Pre proposals must be submitted by 12 February 2027 2 pm CET via the online submission
+    platform
+  eligibility_quote: Consortia must include at least three eligible Partners requesting funding from at
+    least three different Members States or Horizon Europe Associated Countries and from Funders who provide
+    funds to the Co-funded call. Associated Partners do not count towards this limit.
+  status_quote: '02/12/2026: The 4th co-funded call for pre-proposals is now open'
+  staff_costs_quote: 'MASAF: ''A2) not-permanent scientific staff in public institutions/universities
+    or private no-profit (total personnel costs incurred)'' eligible; ''A 1) Permanent personnel - Personnel
+    costs are not eligible if already covered by public funds. For private non-profit institutions permanent
+    scientific staff can be reimbursed if they are not already paid with public funds''.'
 unverified_fields:
-- deadline (exact date)
-- duration_months_max
-- covers_staff_costs
-- associated-partner rules for 4th call
-- international_orgs_eligible
-verification_notes: Loaded the official AGROECOLOGY partnership pre-announcement page and the ANR pre-announcement
-  page on 2026-12-02; 3rd-call announcement PDF used only as precedent on associated partners. Not in
-  existing records.
-last_verified: '2026-12-02'
-verification_source: import:eu_multilateral_2026-12-02.json
+- total call budget (not stated in call text v1.2; 25M EUR from pre-announcement)
+- whether Bioversity International qualifies for MASAF funding (Anagrafe registration / research non-profit
+  status)
+- covers_staff_costs for funders other than MASAF (per Annex VIII)
+verification_notes: '2026-12-09: Loaded AGROECOLOGY homepage (news 02/12/2026 ''call for pre-proposals
+  is now open''), the 4th call page, the news item, the PtJ submission page agroecology.ptj.de/call4,
+  and downloaded the official Call Announcement v1.2 (07 Dec 2026; v1.1 and v1.2 updated Annex I incl.
+  Estonian funder) and Funder regulations (Annex VIII) v1.2. Change detected by monitor = call launch
+  02 Dec 2026 and document updates 07 Dec 2026. Existing record updated from upcoming to open with confirmed
+  deadlines, consortium rules, duration, Funder Board and MASAF rules. Note BMFTR (DE) participation subject
+  to publication of its Bekanntmachung.'
+last_verified: '2026-12-09'
+verification_source: import:watched_changes_2026-12-09.json
 first_seen: '2026-12-02'
 history:
 - date: 2026-12-02 11:38
   event: added
   detail: import:eu_multilateral_2026-12-02.json
-flags: []
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'deadline: None -> 2027-02-12T14:00; status: upcoming -> open; eligible_applicants: Universities
+    and other higher education institutions, public research institutions, profit and non-profit organisations,
+    consumers/citizens, civil society representatives, private companies, and Living Labs with legal entity
+    status; ''Participation is subject to specific funder regulations.'' -> ''Eligible Partners include
+    universities and other higher education institutions, public research institutions, profit and non-profit
+    organisations, consumers/citizens, civil society representatives and private companies, subject to
+    the respective Funders'' regulations (see Annex VIII)''. Living Labs with legal entity status may
+    be eligible. All participants need an EU PIC. Entities not requesting funding participate as Associated
+    Partners at own expense with a financial commitment letter (Annex VII).; eligible_countries: Preliminary
+    list (ANR page): Belgium, Estonia, Finland, France (incl. Pays de la Loire), Germany, Hungary, Ireland,
+    Israel, Italy (Autonomous Province of Bolzano only), Lithuania, Netherlands, Norway, Portugal, Romania,
+    Slovakia, Spain, Turkiye. -> Funded partners only from Funder Board countries: Belgium, Germany, Estonia,
+    Spain (incl. Extremadura), Finland, France (incl. Pays de la Loire), Hungary, Ireland, Israel, Italy
+    (MASAF national + Province of Bolzano), Lithuania, Netherlands, Norway, Portugal, Romania, Slovakia,
+    Turkiye. Others (e.g., Colombia, Kenya) only as self-funded Associated Partners.'

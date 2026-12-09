@@ -3,7 +3,7 @@ title: ACIAR commissioned research projects (bilateral/multilateral program)
 funder: Australian Centre for International Agricultural Research (ACIAR)
 funder_type: bilateral
 program: ACIAR research program (Annual Operational Plan 2026-27)
-opportunity_type: research_partnership
+opportunity_type: grant
 themes:
 - climate_adaptation
 - climate_smart_ag
@@ -13,7 +13,7 @@ themes:
 url: https://www.aciar.gov.au/aciar-research-projects
 source_urls:
 - https://www.aciar.gov.au/AOP_2026-27
-status: needs_reverification
+status: monitoring
 status_basis: speculative
 published_date: Not specified
 deadline: null
@@ -59,11 +59,16 @@ evidence:
   status_quote: ''
 unverified_fields:
 - all fields - official site blocked (HTTP 403)
-verification_notes: 'aciar.gov.au returned 403 to fetch and curl on 2026-10-14; status kept as monitoring.
-  | 2026-10-22 staff-cost/duration check: https://www.aciar.gov.au/aciar-research-projects (Official page
-  returned HTTP 403 on 2026-10-22; nothing confirmed.)'
-last_verified: '2026-10-14'
-verification_source: import:national_agencies.json
+verification_notes: '2026-12-09: https://www.aciar.gov.au/aciar-research-projects still returns HTTP 403
+  to WebFetch (bot block); nothing re-confirmed on an official page. A site-restricted search on aciar.gov.au
+  indexes the page and ACIAR preliminary-proposal templates describing a commissioned process (RPM concept
+  note -> invited preliminary proposal -> full proposal), with projects led by commissioned organisations
+  or international agricultural research centres - search-snippet only, not reported as fact. No open
+  call. Status kept monitoring. | Previous: aciar.gov.au returned 403 to fetch and curl on 2026-10-14;
+  status kept as monitoring. | 2026-10-22 staff-cost/duration check: https://www.aciar.gov.au/aciar-research-projects
+  (Official page returned HTTP 403 on 2026-10-22; nothing confirmed.)'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-14'
 history:
 - date: 2026-10-14 11:49
@@ -75,7 +80,6 @@ history:
 - date: 2026-10-22 10:55
   event: enriched
   detail: staff-cost/duration fields from official sources
-flags:
-- url_unreachable
-- stale_verification
-status_before_flag: monitoring
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> monitoring'

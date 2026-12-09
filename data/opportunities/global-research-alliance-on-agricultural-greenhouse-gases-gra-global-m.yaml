@@ -14,7 +14,8 @@ url: https://globalresearchalliance.org/capability-building/cliff-grads/
 source_urls:
 - https://www.cgiar.org/news-events/news/now-open-applications-to-cliff-grads-round-6
 - https://www.surveymonkey.com/r/L53RXR3
-status: needs_reverification
+- https://globalresearchalliance.org/?p=7605
+status: monitoring
 status_basis: speculative
 published_date: Not specified
 deadline: null
@@ -59,25 +60,30 @@ recommendation: Not funding for the researcher; useful only as host/partner chan
   (previous rounds opened ~Nov-Dec).
 potential_partners: GRA Croplands Research Group, CGIAR Climate Action program, Latin American universities
   with PhD programmes
-next_action: Monitor GRA/CGIAR news in Nov-Dec 2026 for round 8; if a suitable PhD candidate exists, offer
-  to host.
+next_action: Check GRA/CGIAR news through Dec 2026-Jan 2027 for a Round 8 call (Round 7 opened late Nov
+  2025); contact cliffgrads@globalresearchalliance.org if an Alliance-hosted student is planned.
 evidence:
   deadline_quote: '''Deadline: Sun, 11 Jan 2026, 11:59 p.m. GMT.'' (round 7 form title)'
   eligibility_quote: Not verified on an official page for round 7; aggregators state applicants must be
     PhD students enrolled at a developing-country university.
-  status_quote: Official GRA CLIFF-GRADS page shows only 2020 content; no next round announced.
+  status_quote: GRA CLIFF-GRADS Fellowship page lists 'Round 7 awardees (2026-2027)' and 'CLIFF-GRADS
+    ROUND 7 Student Call 2025'; no Round 8 mentioned.
 unverified_fields:
 - round 8 existence and dates
 - grant amount for next round
 - host eligibility rules
 - eligible_applicants (round 7)
-verification_notes: 'GRA page loaded 2026-10-14 (outdated content). Round 7 details mostly from aggregators;
-  only the organisers'' form title seen. Kept as a monitoring/partner record per brief. | 2026-10-22 staff-cost/duration
-  check: https://www.cgiar.org/news-events/news/now-open-applications-to-cliff-grads-round-6 (Round 6:
-  ''The fellowship involves a grant of USD 14,000'' for ''a research stay that spans four to six months'';
-  cost categories not stated. Round 7 not confirmed on an official page.)'
-last_verified: '2026-10-14'
-verification_source: import:partnerships_regional.json
+verification_notes: '2026-12-09: Loaded the GRA CLIFF-GRADS URL (still a 2020 webinar news item) and the
+  GRA CLIFF-GRADS Fellowship page (?p=7605), which lists Round 7 awardees (2026-2027) and the Round 7
+  student call, but no Round 8 call or dates. Web search found no Round 8 announcement (Round 7 was announced
+  late Nov 2025). No next round officially announced; kept as monitoring/host-channel record (not closed,
+  because the programme is recurring and the record tracks the next round). | Previous: GRA page loaded
+  2026-10-14 (outdated content). Round 7 details mostly from aggregators; only the organisers'' form title
+  seen. Kept as a monitoring/partner record per brief. | 2026-10-22 staff-cost/duration check: https://www.cgiar.org/news-events/news/now-open-applications-to-cliff-grads-round-6
+  (Round 6: ''The fellowship involves a grant of USD 14,000'' for ''a research stay that spans four to
+  six months''; cost categories not stated. Round 7 not confirmed on an official page.)'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-14'
 history:
 - date: 2026-10-14 11:49
@@ -89,6 +95,6 @@ history:
 - date: 2026-11-04 19:08
   event: flagged
   detail: needs re-verification (url_unreachable, stale_verification); previous status monitoring
-flags:
-- stale_verification
-status_before_flag: monitoring
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> monitoring'

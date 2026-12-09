@@ -64,20 +64,27 @@ evidence:
     areas of work.'
   eligibility_quote: University of Chicago, UC Berkeley, Precision Development, AIM for Scale, Digital
     Green, CIMMYT
-  status_quote: Published September 10, 2026; grantees selected
+  status_quote: Published September 10, 2026; grantees selected; no open call (re-checked 2026-12-09)
   staff_costs_quote: Not specified
 unverified_fields:
 - per_grant_amounts
 - covers_staff_costs
 - sub-award opportunities
-verification_notes: Official openaifoundation.org news page loaded 2026-11-02. Distinct from existing
-  Gates/Google.org USD 100M record (different funder).
-last_verified: '2026-11-02'
-verification_source: import:corporate_tech_2026-11-02.json
+verification_notes: '2026-12-09: Re-loaded the official openaifoundation.org news page after the reported
+  change. Content unchanged in substance: published 10 Sep 2026; $60M; ''over the next three years'';
+  South/Southeast Asia and East Africa; grantees University of Chicago, UC Berkeley, Precision Development,
+  AIM for Scale (via University of Notre Dame), Digital Green, CIMMYT. No new grantees, open call, RFP
+  or deadline; page states the Foundation will ''continue to engage with communities, leaders and builders
+  globally'' with a contact email. The detected change appears cosmetic. Status monitoring (partner pathway).
+  | Previous: Official openaifoundation.org news page loaded 2026-11-02. Distinct from existing Gates/Google.org
+  USD 100M record (different funder).'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-11-02'
 history:
 - date: 2026-11-02 18:32
   event: added
   detail: import:corporate_tech_2026-11-02.json
-flags:
-- stale_verification
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: no material change

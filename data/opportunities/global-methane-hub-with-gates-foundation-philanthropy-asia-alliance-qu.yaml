@@ -14,7 +14,7 @@ themes:
 url: https://www.globalmethanehub.org/?p=2614
 source_urls:
 - https://www.globalmethanehub.org/
-status: needs_reverification
+status: monitoring
 status_basis: official
 published_date: '2025-11-06'
 deadline: null
@@ -62,8 +62,9 @@ recommendation: 'High priority to engage proactively: contact the Alliance''s ex
   component in the accelerator portfolio.'
 potential_partners: IRRI, AfricaRice, FLAR (Latin American Fund for Irrigated Rice), Global Research Alliance
   on Agricultural GHG, national rice institutes (e.g., Fedearroz Colombia)
-next_action: Ask Alliance leadership/Climate Action lever who manages the GMH relationship; request the
-  accelerator strategy document and any planned funding windows.
+next_action: Ask the Alliance's GMH focal point for the accelerator research strategy (reportedly released
+  Oct 2026) and whether Super Site / measurement-tool funding will be by invitation or open call; position
+  an EO-based rice methane MRV component.
 evidence:
   deadline_quote: Not specified
   eligibility_quote: Existing partners include IRRI, AfricaRice, the Alliance of Bioversity International
@@ -72,17 +73,24 @@ evidence:
   status_quote: Accelerator strategy ... 'expected to be released in early 2026' (no open call or application
     process mentioned).
 unverified_fields:
-- eligible_applicants
+- Super Sites plan
 - application_procedure
 - deadline
+- eligible_applicants
 - funding_amount_max
-verification_notes: 'Loaded official GMH announcement (dated 2025-11-06) and homepage on 2026-10-14; no
-  RFP/open call found on site. Secondary press (AgNavigator) says allocations follow a scientific committee''s
-  recommendations and funder decisions - not confirmed on official page. | 2026-10-22 staff-cost/duration
-  check: https://www.globalmethanehub.org/?p=2614 (Announcement does not state grant durations or eligible
-  costs.)'
-last_verified: '2026-10-14'
-verification_source: import:foundations.json
+- research strategy release (reported Oct 2026 by secondary press)
+verification_notes: '2026-12-09: globalmethanehub.org (both ?p=2614 and the homepage) returns HTTP 403
+  to WebFetch; nothing re-confirmed on the official site. Web search found no open call/RFP for the Rice
+  Methane Innovation Accelerator. Secondary press (igrownews, global-agriculture.com, AgNavigator Nov
+  2026) reports that the Hub released the accelerator''s research strategy (~Oct 2026: halve rice methane
+  by 2040; five priorities incl. measurement tools; field ''Super Sites'' in South/Southeast/East Asia)
+  - lead only, not confirmed on an official page. Status kept monitoring. | Previous: Loaded official
+  GMH announcement (dated 2025-11-06) and homepage on 2026-10-14; no RFP/open call found on site. Secondary
+  press (AgNavigator) says allocations follow a scientific committee''s recommendations and funder decisions
+  - not confirmed on official page. | 2026-10-22 staff-cost/duration check: https://www.globalmethanehub.org/?p=2614
+  (Announcement does not state grant durations or eligible costs.)'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-14'
 history:
 - date: 2026-10-14 11:47
@@ -94,7 +102,6 @@ history:
 - date: 2026-10-28 07:31
   event: flagged
   detail: needs re-verification (url_unreachable, stale_verification); previous status monitoring
-flags:
-- call_page_changed
-- stale_verification
-status_before_flag: monitoring
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> monitoring'

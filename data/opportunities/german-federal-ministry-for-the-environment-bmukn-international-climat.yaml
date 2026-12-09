@@ -63,28 +63,35 @@ recommendation: 'Partner opportunity only: approach German university or NGO par
   NGOs, Univ. Hohenheim, Univ. Bonn ZEF) to lead with Alliance/CIAT as local implementing partner in Colombia.
   Confirm partner eligibility in the IMG Administrative Guidelines.'
 potential_partners: ZEF Univ. Bonn, Univ. Hohenheim, Welthungerhilfe, Leibniz ZALF
-next_action: Register for 19 Nov 2026 IKI seminar; read IMG Administrative Guidelines (05/2026) on partner
-  eligibility and personnel costs; contact a German lead by early December.
+next_action: Contact a German lead (ZEF, Hohenheim, Welthungerhilfe, ZALF) now; outline due 12 Jan 2027
+  11:59 CET. Read the 2026 Funding Announcement/Administrative Guidelines/FAQ for partner and personnel-cost
+  rules.
 evidence:
   deadline_quote: The ideas competition (call) opens on 13 October 2026 and closes on 12 January 2027
     at 11.59 am (CET).
   eligibility_quote: civil society organisations, academic institutions and not-for-profit organisations
     based in Germany
-  status_quote: Call open (Medium Grants page, 'Apply now')
+  status_quote: 'Medium Grants page: ''Call open'' with ''Apply now'' linking to Medium Grants 2026 (checked
+    2026-12-09).'
   staff_costs_quote: Not specified on call page
 unverified_fields:
 - covers_staff_costs
 - partner organisation eligibility (international organisations)
 - cofunding
-verification_notes: Loaded official IKI pages (medium-grants and medium-grants-2026) on 2026-11-10. Opened
-  13 Oct 2026 - missed in earlier runs. IKI Thematic Call page shows 'Call closed' with no 2026/27 call
-  announced.
-last_verified: '2026-11-10'
-verification_source: import:europe_multilateral_2026-11-10.json
+verification_notes: '2026-12-09: Re-loaded official IKI Medium Grants overview (''Call open'', ''Apply
+  now'') and Medium Grants 2026 page: ''opens on 13 October 2026 and closes on 12 January 2027 at 11.59
+  am (CET)''; EUR 8M total; EUR 300,000-800,000 per project; 2-3 years; German-based applicants with 1-2
+  local partner organisations. No deadline change. Personnel costs and co-financing still not stated on
+  the pages read. | Previous: Loaded official IKI pages (medium-grants and medium-grants-2026) on 2026-11-10.
+  Opened 13 Oct 2026 - missed in earlier runs. IKI Thematic Call page shows ''Call closed'' with no 2026/27
+  call announced.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-11-11'
 history:
 - date: 2026-11-11 11:00
   event: added
   detail: import:europe_multilateral_2026-11-10.json
-flags:
-- stale_verification
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: no material change

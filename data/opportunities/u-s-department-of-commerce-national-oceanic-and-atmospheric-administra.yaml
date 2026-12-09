@@ -16,7 +16,8 @@ url: https://www.grants.gov/search-results-detail/364069
 source_urls:
 - https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355212
 - https://api.grants.gov/v1/api/fetchOpportunity (opportunityId 364069)
-status: needs_reverification
+- https://simpler.grants.gov/opportunity/364069
+status: rolling
 status_basis: official
 published_date: '2026-10-13'
 deadline: 2028-09-30T23:59
@@ -101,18 +102,21 @@ evidence:
     organizations, international or foreign organizations or governments, state, local, and Indian Tribal
     governments. Eligibility also depends on the statutory authority that permits NOAA to fund the proposed
     activity.
-  status_quote: 'Grants.gov status: posted (posting date Oct 13, 2026; close date Sep 30, 2028).'
+  status_quote: 'Simpler.Grants.gov: ''Open opportunity''; Posted date: October 13, 2026; Closing: September
+    30, 2028; Last Updated: Oct 14, 2026 (archive date Oct 30, 2028)'
   staff_costs_quote: Generally, costs that are allowable include salaries, equipment and supplies, as
     long as these are "necessary and reasonable" specifically for the purpose of the award.
 unverified_fields:
 - funding_amount_min
 - funding_amount_max
 - specific NESDIS research priorities (none listed in the NOFO)
-verification_notes: Loaded Grants.gov record via official API (fetchOpportunity id 364069) and the full
-  NOFO PDF (attachment 355212) on 2026-10-22. NOFO gives no amounts and no topic list; eligibility and
-  allowable-cost text quoted from the NOFO.
-last_verified: '2026-10-22'
-verification_source: import:usa_staff_2026-10-22.json
+verification_notes: '2026-12-09: Loaded the official Simpler.Grants.gov record (opportunity 364069): ''Open
+  opportunity'', posted 13 Oct 2026, closing 30 Sep 2028, last updated 14 Oct 2026, award max/min $0,
+  cost sharing No. No changes since last verification; still open/rolling. | Previous: Loaded Grants.gov
+  record via official API (fetchOpportunity id 364069) and the full NOFO PDF (attachment 355212) on 2026-10-22.
+  NOFO gives no amounts and no topic list; eligibility and allowable-cost text quoted from the NOFO.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-22'
 history:
 - date: 2026-10-22 10:55
@@ -121,6 +125,6 @@ history:
 - date: 2026-11-20 19:29
   event: flagged
   detail: needs re-verification (url_unreachable, stale_verification); previous status rolling
-flags:
-- stale_verification
-status_before_flag: rolling
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> rolling'

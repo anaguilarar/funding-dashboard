@@ -13,7 +13,7 @@ themes:
 url: https://innovation.wfp.org/wfp-innovation-challenge
 source_urls:
 - https://innovation.wfp.org/apply
-status: needs_reverification
+status: rolling
 status_basis: official
 published_date: Not specified
 deadline: null
@@ -22,16 +22,18 @@ deadline_text: '''we accept rolling applications for innovations that are workin
   humanitarian response and build resilient food systems. We process and review applications periodically
   throughout the year.'''
 funding_amount_min: null
-funding_amount_max: 100000
+funding_amount_max: null
 currency: USD
-funding_text: '''Access to up to US$100,000 equity-free funding to test the venture''s scalability potential.'''
+funding_text: '''We provide access to equity-free funding to support your innovation on its scaling journey.''
+  The challenge page no longer states an amount (the earlier ''up to US$100,000'' figure could not be
+  re-confirmed on 2026-12-09).'
 duration: Not specified
 duration_months_max: null
 covers_staff_costs: Not specified
 support_type: project_funding
 eligible_applicants: '''Your organization must be an established legal entity. It can be for profit or
-  not-for-profit.'' ''Your innovation must at least be at the Minimum Viable Product (MVP) stage. Proof-of-concept
-  and initial traction is preferred.'''
+  not-for-profit.'' ''Your innovation must at least be at the Minimum Viable Product (MVP) stage.'' WFP
+  employee teams: ''must have evidence of Country Office support and management buy-in.'''
 eligible_countries: Not specified
 international_orgs_eligible: unclear
 cgiar_eligible: unclear
@@ -68,18 +70,24 @@ evidence:
   deadline_quote: we accept rolling applications ... We process and review applications periodically throughout
     the year.
   eligibility_quote: Your organization must be an established legal entity. It can be for profit or not-for-profit.
-  status_quote: You could either apply for topic-specific cohorts or submit your project to be reviewed
-    on a rolling basis.
+  status_quote: we accept rolling applications from innovators who have solutions relevant to WFP's global
+    operations.
+  staff_costs_quote: Not specified
 unverified_fields:
 - eligibility of intergovernmental/international research organizations
+- funding_amount_max (US$100,000 no longer shown on official page)
 - geographic scope
 - required documents
-verification_notes: 'Loaded innovation.wfp.org/apply and /wfp-innovation-challenge on 2026-10-14. The
-  challenge page cites 2024 food-insecurity figures, so it may be older text; the rolling-application
+verification_notes: '2026-12-09: Loaded innovation.wfp.org/apply and /wfp-innovation-challenge. Rolling
+  applications confirmed on both pages; /apply also lists ''Hiper - Humanitarian Innovation Programme
+  in Emergency Response'' as an open programme (no deadline). The US$100,000 equity-free cap previously
+  quoted is no longer on the challenge page, so funding_amount_max set to null (title kept unchanged for
+  de-duplication). Status rolling. | Previous: Loaded innovation.wfp.org/apply and /wfp-innovation-challenge
+  on 2026-10-14. The challenge page cites 2024 food-insecurity figures, so it may be older text; the rolling-application
   statement is current on /apply. | 2026-10-22 staff-cost/duration check: https://innovation.wfp.org/wfp-innovation-challenge
   (''access to equity-free funding'' plus consulting/mentoring; sprint length and permitted uses not stated.)'
-last_verified: '2026-10-14'
-verification_source: import:multilateral.json
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-14'
 history:
 - date: 2026-10-14 11:51
@@ -91,7 +99,11 @@ history:
 - date: 2026-11-04 19:09
   event: flagged
   detail: needs re-verification (url_unreachable, stale_verification); previous status rolling
-flags:
-- url_unreachable
-- stale_verification
-status_before_flag: rolling
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> rolling; funding_amount_max: 100000 -> None; eligible_applicants:
+    ''Your organization must be an established legal entity. It can be for profit or not-for-profit.''
+    ''Your innovation must at least be at the Minimum Viable Product (MVP) stage. Proof-of-concept and
+    initial traction is preferred.'' -> ''Your organization must be an established legal entity. It can
+    be for profit or not-for-profit.'' ''Your innovation must at least be at the Minimum Viable Product
+    (MVP) stage.'' WFP employee teams: ''must have evidence of Country Office support and management buy-in.'''

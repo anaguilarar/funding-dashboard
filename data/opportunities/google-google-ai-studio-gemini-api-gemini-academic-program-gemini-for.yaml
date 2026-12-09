@@ -1,0 +1,85 @@
+id: google-google-ai-studio-gemini-api-gemini-academic-program-gemini-for
+title: Gemini Academic Program (Gemini for Research) - Gemini API credits and higher rate limits for academic
+  researchers (monthly review)
+funder: Google (Google AI Studio / Gemini API)
+funder_type: tech_company
+program: Gemini Academic Program / Gemini for Research
+opportunity_type: cloud_credits
+themes:
+- ai_ml
+- remote_sensing
+- digital_agriculture
+- open_source_software
+url: https://aistudio.google.com/docs/gemini-for-research
+source_urls:
+- https://forms.gle/HMviQstU8PxC5iCt5
+- https://aistudio.google.com/docs/available-regions
+status: rolling
+status_basis: official
+published_date: Not specified
+deadline: null
+deadline_timezone: Not specified
+deadline_text: We review applications on a monthly basis.
+funding_amount_min: null
+funding_amount_max: null
+currency: Not specified
+funding_text: Gemini API credits and higher rate limits for research projects. No amount is stated. API
+  access and credits will be granted and removed at Google's discretion.
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: 'no'
+support_type: in_kind_resources
+eligible_applicants: Qualified academic researchers (such as faculty, staff, and PhD students) in supported
+  countries. Only individuals (faculty members, researchers or equivalent) affiliated with a valid academic
+  institution or academic research organization.
+eligible_countries: Countries where the Gemini API is available. Colombia, Italy, Kenya and Vietnam are
+  all listed on the official available-regions page.
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: An individual researcher applies. CIAT/Bioversity staff could argue affiliation
+  with an 'academic research organization'. Colombia and Italy are supported regions. Eligibility for
+  a non-university research centre is at Google's discretion.
+lead_applicant_requirements: Individual researcher affiliated with an academic institution or research
+  organization in a supported country.
+geographic_restrictions: Gemini API supported countries only.
+consortium_required: 'no'
+consortium_details: Individual application.
+cofunding_required: 'no'
+cofunding_details: Not specified
+eligible_activities: Research using the Gemini API, such as multimodal or geospatial AI experiments, LLM-based
+  agro-advisory prototypes and document or data extraction.
+required_documents: Online Google Form (project description). No details are published.
+application_procedure: Click 'Apply now' (Google Form). Applications are reviewed monthly.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Useful compute for AI/LLM components of digital agriculture or advisory
+  tools; not core research funding.
+strategic_relevance: 2
+strategic_relevance_rationale: Low-cost enabler with no staff funding; complements the Google Cloud and
+  Earth Engine credits already tracked.
+technical_feasibility: 5
+technical_feasibility_rationale: Simple individual application; the team already works in Python with
+  Google tools.
+recommendation: Apply opportunistically for a specific project, such as an LLM layer on the Honduras crop-model
+  advisory system or multimodal analysis of UAV or satellite imagery. This is low effort and low priority.
+potential_partners: Not specified
+next_action: Submit the Google Form with a short project description that names CIAT as a research organization.
+evidence:
+  deadline_quote: We review applications on a monthly basis.
+  eligibility_quote: Qualified academic researchers (such as faculty, staff, and PhD students) in supported
+    countries ... affiliated with a valid academic institution or academic research organization
+  status_quote: Apply now (links to https://forms.gle/HMviQstU8PxC5iCt5)
+  staff_costs_quote: Gemini API credits and higher rate limits for research projects
+unverified_fields:
+- funding_amount_max
+- duration
+- eligibility of non-university international research centres
+verification_notes: Loaded aistudio.google.com/docs/gemini-for-research (redirect from ai.google.dev)
+  and aistudio.google.com/docs/available-regions on 2026-12-09. The credit amount is not published.
+last_verified: '2026-12-09'
+verification_source: import:corporate_agrifood_2026-12-09.json
+first_seen: '2026-12-09'
+history:
+- date: 2026-12-09 08:18
+  event: added
+  detail: import:corporate_agrifood_2026-12-09.json

@@ -1,0 +1,106 @@
+id: alexander-von-humboldt-foundation-funded-via-the-german-international
+title: Humboldt International Climate Protection Fellowship - 2026/27 selection round (call opened 7 Dec
+  2026; closes when 140 applications are reached)
+funder: Alexander von Humboldt Foundation (funded via the German International Climate Initiative)
+funder_type: national_agency
+program: International Climate Protection Fellowship (prospective leaders and postdoc tracks)
+opportunity_type: fellowship
+themes:
+- climate_adaptation
+- climate_mitigation
+- capacity_building
+url: https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship
+source_urls:
+- https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship/information-for-hosts
+status: open
+status_basis: official
+published_date: '2026-12-07'
+deadline: null
+deadline_timezone: Not specified
+deadline_text: 'The next call for applications will open on 7 December 2026. No fixed closing date: the
+  call closes once ''the maximum number of 140 applications in total'' is reached (105 prospective leaders
+  working practically, 35 postdocs). Host''s statement and mentoring agreement due ''by 1 March of the
+  selection year at the very latest''. Selection meeting September 2027; fellowship start March 2028.'
+funding_amount_min: 2500
+funding_amount_max: 3000
+currency: EUR
+funding_text: 'Prospective leaders: ''a monthly fellowship amount of 2,500EUR, 2,800EUR or 3,000EUR plus
+  ancillary benefits''; postdocs: 3,000 EUR per month plus ancillary benefits. Host receives a research-cost
+  allowance of 800 EUR/month (natural/engineering sciences) or 500 EUR/month (humanities/social sciences).
+  Extras: family allowances, travel, health insurance, German course, 3-week introductory event, alumni
+  sponsorship.'
+duration: 'Prospective leaders: one-year project in Germany; postdocs: 12-24 months'
+duration_months_max: 24
+covers_staff_costs: partial
+support_type: fellowship_salary
+eligible_applicants: 'Individuals who are citizens of a non-European developing or transition country
+  and have predominantly lived and worked there; first academic degree within the last twelve years; prospective
+  leaders need >=24 months relevant practical climate/resource-conservation experience after first degree
+  (or Master''s + 12 months); postdocs need a doctorate clearly related to climate protection or resource
+  conservation awarded no more than four years before application (or due by 31 August of the selection
+  year) plus internationally peer-reviewed publications. Excluded: schooling/degree completed in Germany;
+  prior Humboldt funding.'
+eligible_countries: Applicants from non-European developing or transition countries (per Humboldt country
+  list PDF); fellowship hosted at a public or private institution in Germany.
+international_orgs_eligible: 'no'
+cgiar_eligible: unclear
+cgiar_eligibility_notes: Individual fellowship - CIAT/Alliance is not the applicant. An Alliance staff
+  member who is a national of an eligible country (e.g., Colombia, if on the Humboldt list) could apply
+  and spend 12-24 months in Germany (would need leave/secondment). The fellowship pays the fellow's stipend,
+  not Alliance staff costs.
+lead_applicant_requirements: Individual applicant with a German host who provides a workplace, mentoring
+  and a host's statement by 1 March 2027.
+geographic_restrictions: Research stay in Germany; applicant nationality/residence restrictions as above.
+consortium_required: 'no'
+consortium_details: Not applicable (one official host for prospective leaders; postdocs may plan with
+  two hosts).
+cofunding_required: 'no'
+cofunding_details: Not specified
+eligible_activities: Applied research-based project in climate protection or resource conservation in
+  Germany with a host institution.
+required_documents: Online application; host's statement and mentoring agreement (by 1 March 2027); other
+  documents per Humboldt application form (not reviewed in detail).
+application_procedure: Online application from 7 Dec 2026 until the quota of 140 applications is reached
+  (first come, first served per track); host submits statement by 1 March 2027; selection September 2027;
+  start March 2028.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: Climate protection/resource conservation scope admits climate-adaptation
+  and EO/AI decision-support projects, but it is a capacity/leadership fellowship rather than a research
+  grant.
+strategic_relevance: 2
+strategic_relevance_rationale: Builds German partnerships (e.g., with PIK, ZALF, GIZ) but only funds the
+  individual for 12-24 months; does not pay institutional staff costs.
+technical_feasibility: 4
+technical_feasibility_rationale: Straightforward individual application if a German host is secured quickly;
+  eligibility hinges on degree dates (postdoc track requires doctorate within 4 years).
+recommendation: Only relevant if an eligible Alliance researcher wants a 1-2 year stay in Germany. Because
+  the round closes when the application quota fills, apply immediately (December 2026) if interested.
+potential_partners: 'German hosts: Potsdam Institute for Climate Impact Research (PIK), ZALF, University
+  of Bonn (ZEF), University of Hohenheim, Helmholtz UFZ, GIZ.'
+next_action: Check researcher eligibility (nationality on Humboldt country list; first-degree/doctorate
+  dates) and contact a German host this week; submit before the 140-application quota is reached.
+evidence:
+  deadline_quote: The next call for applications will open on 7 December 2026 ... the maximum number of
+    140 applications in total
+  eligibility_quote: a citizen of a non-European developing or transition country ... first academic degree
+    within the last twelve years
+  status_quote: The next call for applications will open on 7 December 2026.
+  staff_costs_quote: 'a monthly fellowship amount of 2,500EUR, 2,800EUR or 3,000EUR plus ancillary benefits
+    (postdocs: 3,000EUR per month)'
+unverified_fields:
+- whether Colombia and other Alliance staff nationalities are on the Humboldt developing/transition country
+  list (PDF not opened)
+- page last-update date
+- full required-document list
+verification_notes: Official Humboldt ICPF page loaded 2026-12-09. A secondary aggregator (Terra Viva
+  Grants) listed a '6 Dec 2026' deadline and another a 120-application cap; both conflict with the official
+  page (opens 7 Dec 2026; cap 140) - official page used. Not in dashboard (dashboard has only Humboldt
+  Research Fellowship for Postdocs).
+last_verified: '2026-12-09'
+verification_source: import:new_staff_calls_2026-12-09.json
+first_seen: '2026-12-09'
+history:
+- date: 2026-12-09 08:18
+  event: added
+  detail: import:new_staff_calls_2026-12-09.json

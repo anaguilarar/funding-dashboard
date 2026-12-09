@@ -13,13 +13,14 @@ url: https://www.grants.gov/search-results-detail/363873
 source_urls:
 - https://www.fic.nih.gov/Programs/Pages/environmental-occupational.aspx
 - https://api.grants.gov/v1/api/fetchOpportunity (opportunityId 363873)
-status: needs_reverification
+- https://simpler.grants.gov/opportunity/363873
+status: upcoming
 status_basis: official
 published_date: '2026-09-16'
 deadline: 2027-09-22T23:59
 deadline_timezone: Not specified
-deadline_text: 'Forecast: "Estimated Application Due Date: Sep 22, 2027"; estimated synopsis posting Apr
-  22, 2027; estimated award/project start Jul 20, 2028.'
+deadline_text: 'Forecast: ''Forecasted post date: April 22, 2027''; ''Forecasted application due date:
+  September 22, 2027''; ''Forecasted award date: July 20, 2028''.'
 funding_amount_min: null
 funding_amount_max: null
 currency: USD
@@ -71,22 +72,25 @@ potential_partners: Universidad del Valle / Universidad de Antioquia public heal
 next_action: Set a reminder for April 2027 to read the NOFO eligibility section (foreign/LMIC institution
   rules).
 evidence:
-  deadline_quote: 'estApplicationResponseDate: Sep 22, 2027 (Grants.gov forecast)'
+  deadline_quote: 'Forecasted application due date: September 22, 2027'
   eligibility_quote: GEOHealth awards will 1) include collaboration between U.S. and LMIC scientists,
     2) include closely aligned components for research and research training
-  status_quote: 'Grants.gov status: forecasted (posted Sep 16, 2026; estimated synopsis posting Apr 22,
-    2027).'
+  status_quote: 'Simpler.Grants.gov: ''Forecasted opportunity''; Last updated Sep 16, 2026.'
   staff_costs_quote: Not specified
 unverified_fields:
 - foreign/LMIC institution eligibility
 - budget
 - duration
 - covers_staff_costs
-verification_notes: Loaded the Grants.gov forecast via official API (opportunityId 363873) and the FIC
-  GEOHealth programme page (shows 'Not accepting applications at this time', last round 2021) on 2026-10-22.
-  NIH Guide pages for prior RFAs returned 403 and could not be checked.
-last_verified: '2026-10-22'
-verification_source: import:usa_staff_2026-10-22.json
+verification_notes: '2026-12-09: Loaded the official Simpler.Grants.gov forecast for RFA-TW-28-001 (opportunity
+  363873): still ''Forecasted opportunity'', forecast post 22 Apr 2027, due 22 Sep 2027, award 20 Jul
+  2028; applicant types = higher education and nonprofits; ceiling/floor not specified; cost sharing No;
+  last updated 16 Sep 2026. No change. Status upcoming. | Previous: Loaded the Grants.gov forecast via
+  official API (opportunityId 363873) and the FIC GEOHealth programme page (shows ''Not accepting applications
+  at this time'', last round 2021) on 2026-10-22. NIH Guide pages for prior RFAs returned 403 and could
+  not be checked.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-22'
 history:
 - date: 2026-10-22 10:54
@@ -101,6 +105,6 @@ history:
 - date: 2026-11-20 19:29
   event: flagged
   detail: needs re-verification (url_unreachable, stale_verification); previous status upcoming
-flags:
-- stale_verification
-status_before_flag: upcoming
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> upcoming'

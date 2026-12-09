@@ -16,7 +16,8 @@ url: https://www.grants.gov/search-results-detail/364130
 source_urls:
 - https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355324
 - https://api.grants.gov/v1/api/fetchOpportunity (opportunityId 364130)
-status: needs_reverification
+- https://simpler.grants.gov/opportunity/364130
+status: rolling
 status_basis: official
 published_date: '2026-10-20'
 deadline: 2028-09-30T23:59
@@ -97,8 +98,8 @@ evidence:
     organizations, international or foreign organizations or governments, state, local, and Indian Tribal
     governments. Eligibility also depends on the statutory authority that permits NOAA to fund the proposed
     activity.
-  status_quote: 'Grants.gov status: posted (posting date Oct 20, 2026; Grants.gov close date listed as
-    Sep 30, 2029).'
+  status_quote: 'Simpler.Grants.gov: ''Open opportunity''; Posted date: October 20, 2026; Closing: September
+    30, 2029; Last Updated: Oct 21, 2026; Version: 1'
   staff_costs_quote: Generally, costs that are allowable include salaries, equipment and supplies, as
     long as these are "necessary and reasonable" specifically for the purpose of the award.
 unverified_fields:
@@ -106,11 +107,15 @@ unverified_fields:
   - the earlier date is used here)
 - funding_amount_min
 - funding_amount_max
-verification_notes: Loaded Grants.gov record via official API (fetchOpportunity id 364130) and the NOFO
-  PDF (attachment 355324) on 2026-10-22. Deadline discrepancy between NOFO (2028-09-30) and Grants.gov
-  listing (2029-09-30) noted.
-last_verified: '2026-10-22'
-verification_source: import:usa_staff_2026-10-22.json
+verification_notes: '2026-12-09: grants.gov/search-results-detail/364130 renders only a JS shell to WebFetch;
+  loaded the official Simpler.Grants.gov record (opportunity 364130): ''Open opportunity'', posted 20
+  Oct 2026, closing 30 Sep 2029, last updated 21 Oct 2026 (version 1, no amendments), award max/min $0,
+  cost sharing No. Still open/rolling. The NOFO deadline (30 Sep 2028) vs Grants.gov close date (30 Sep
+  2029) discrepancy persists; earlier NOFO date kept. | Previous: Loaded Grants.gov record via official
+  API (fetchOpportunity id 364130) and the NOFO PDF (attachment 355324) on 2026-10-22. Deadline discrepancy
+  between NOFO (2028-09-30) and Grants.gov listing (2029-09-30) noted.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-22'
 history:
 - date: 2026-10-22 10:55
@@ -119,6 +124,6 @@ history:
 - date: 2026-11-20 19:29
   event: flagged
   detail: needs re-verification (url_unreachable, stale_verification); previous status rolling
-flags:
-- stale_verification
-status_before_flag: rolling
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> rolling'

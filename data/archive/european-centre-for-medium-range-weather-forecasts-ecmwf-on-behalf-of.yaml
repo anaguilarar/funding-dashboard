@@ -20,7 +20,7 @@ source_urls:
 - https://www.ecmwf.int/sites/default/files/2026-10/ArcX_Guidelines%20for%20Applicants_Final.pdf?50349
 - https://www.ecmwf.int/sites/default/files/2026-10/2026_ArcX_G261_Online%20Questionnaire_Final.pdf?50349
 - https://procontract.due-north.com/Advert?advertId=68178893-7fd3-f111-8142-6045bdf14b1f&p=7344c2cd-e625-e711-80df-005056b64545
-status: open
+status: closed
 status_basis: official
 published_date: '2026-10-29'
 deadline: 2026-12-09T14:00
@@ -89,33 +89,38 @@ strategic_relevance_rationale: EU Global Gateway flagship with ECMWF/JRC/WMO/AUC
 technical_feasibility: 3
 technical_feasibility_rationale: Alliance has climate-services and EO/crop-modelling capacity in Africa,
   but success depends on a mandated regional centre leading; short timeline (5 weeks).
-recommendation: 'Pursue as co-beneficiary: contact a mandated regional climate centre (e.g., ICPAC for
-  Eastern Africa, AGRHYMET for West Africa, SADC Climate Services Centre) this week and offer an agriculture/EO-AI
-  work package. Small budgets per grant, but multi-year (to end-2029) and opens follow-on ArcX grants.'
+recommendation: Call closed 9 Dec 2026 14:00 CET with no extension. If the Alliance joined a consortium
+  as Beneficiary/Associated Partner, follow the evaluation outcome; otherwise watch the ECMWF ArcX grants
+  page for follow-on ArcX calls.
 potential_partners: ICPAC (IGAD), AGRHYMET/CILSS, SADC Climate Services Centre, ACMAD, RCMRD, national
   meteorological services; CIFOR-ICRAF (ArcX Biodiversity coordinator); AICCRA partners.
-next_action: 'By 15 Nov 2026: identify a mandated RCoE-C2R candidate (ICPAC is the natural fit for the
-  Nairobi office), agree role as Beneficiary and budget share; submit clarification questions before 25
-  Nov 2026.'
+next_action: Check with Nairobi/Africa colleagues whether the Alliance is in any submitted RCoE-C2R proposal;
+  monitor https://www.ecmwf.int/en/about/grants/arcx-grants for new ArcX calls.
 evidence:
   deadline_quote: The deadline for the ArcX Programme Call for Proposals 09 December2026, at 14:00 CET
   eligibility_quote: namely international organisations and all other legal entities, as defined in Article
     2(6) of the NDICI Regulation
-  status_quote: The ArcX Programme Call for Proposals opens 29 October 2026
+  status_quote: ECMWF ArcX grants page lists 2026_ArcX_G261 with opening '29 October 2026' and closing
+    '09 December 2026, 14:00 (CET)'; no extension and no other ArcX call listed (checked 2026-12-09 ~14:00
+    CET).
   staff_costs_quote: 'The budget categories are: A. Personnel costs; B. Travel, accommodation and subsistence;
     C. Computing; D. Other direct costs; E. Subcontracting; F. Indirect costs.'
 unverified_fields:
 - cofunding_required
 - Grant Agreement Template eligible-cost details (not read)
-verification_notes: Loaded ECMWF ArcX grants page and extracted text of the official Call for Proposals
-  PDF (2026_ArcX_G261, version 01, dated 29 Oct 2026) on 2026-11-02. Guidelines PDF downloaded but not
-  reviewed in detail.
-last_verified: '2026-11-02'
-verification_source: import:regional_multilateral_2026-11-02.json
+verification_notes: '2026-12-09: Loaded the official ECMWF ArcX grants page: 2026_ArcX_G261 still shows
+  closing ''09 December 2026, 14:00 (CET)'', no extension, no corrigendum, no other ArcX call listed.
+  Checked at ~13:01 UTC (14:01 CET), i.e. the deadline has passed; no next cycle officially announced
+  -> status closed. | Previous: Loaded ECMWF ArcX grants page and extracted text of the official Call
+  for Proposals PDF (2026_ArcX_G261, version 01, dated 29 Oct 2026) on 2026-11-02. Guidelines PDF downloaded
+  but not reviewed in detail.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-11-02'
 history:
 - date: 2026-11-02 18:32
   event: added
   detail: import:regional_multilateral_2026-11-02.json
-flags:
-- stale_verification
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: open -> closed'

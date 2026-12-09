@@ -19,7 +19,7 @@ source_urls:
 - https://files.simpler.grants.gov/opportunities/7b148400-3d26-4af7-ab04-cb82c2799a97/attachments/45fef206-8e8f-4b8a-80d6-df0dcc7e1e68/Statement_of_Interest_-FtF_IL_Amendment_1.pdf
 - https://files.simpler.grants.gov/opportunities/7b148400-3d26-4af7-ab04-cb82c2799a97/attachments/07cab512-cb38-401d-9b06-b03612921f2c/Feed_the_Future_Innovation_Labs_Statement_of_Interest_-_QA.pdf
 - https://www.k-state.edu/news/articles/2026/10/feed-the-future-innovation-labs-advance-global-food-security.html
-status: needs_reverification
+status: monitoring
 status_basis: official
 published_date: '2026-03-10'
 deadline: null
@@ -118,16 +118,22 @@ unverified_fields:
 - partner countries of each lab
 - whether labs will run open competitive sub-grant calls
 - state.gov release text not re-read on 2026-11-10 (HTTP 403 to automated fetch)
-verification_notes: '2026-11-10: The official state.gov release URL returns HTTP 403 to the automated
-  fetcher (bot block), not a 404. A site-restricted web search on state.gov still indexes it under the
-  same title (''State Department Announces Feed the Future Innovation Labs to Support Agriculture Research''),
-  so the URL is kept. feedthefuture.gov did not resolve (DNS failure) and its indexed lab table is legacy
-  USAID content. Loaded K-State''s official news release (Oct 2026), which confirms the Cereals and SITAS
-  labs, USD 16.6M for two years, and the partner lists including IRRI, IITA and CIMMYT. The prime call
-  stays closed (Concept Note deadline 9 Apr 2026). There is no open partner call, so status stays ''monitoring''.
-  Earlier verification of 2026-10-22 (SOI, Q&A, Simpler.Grants.gov) still applies.'
-last_verified: '2026-11-10'
-verification_source: import:reverification_2026-11-10.json
+verification_notes: '2026-12-09: state.gov release URL still returns HTTP 403 to WebFetch (bot block);
+  kept as URL. Loaded Simpler.Grants.gov record (prime competition ''Closed opportunity'', closing 9 Apr
+  2026, 7 expected awards, $20M-$40M, last updated 13 May 2026) and K-State official news (Cereals + SITAS
+  labs, ''$16.6 million in funding for the next two years''; SITAS partners incl. IRRI, IITA, CIMMYT;
+  SITAS works in ''eight countries across the Indo-Pacific, Central America and the Lobito Corridor'';
+  CIAT not named). No open partner/sub-award call found. Status stays monitoring (partner pathway). |
+  Previous: 2026-11-10: The official state.gov release URL returns HTTP 403 to the automated fetcher (bot
+  block), not a 404. A site-restricted web search on state.gov still indexes it under the same title (''State
+  Department Announces Feed the Future Innovation Labs to Support Agriculture Research''), so the URL
+  is kept. feedthefuture.gov did not resolve (DNS failure) and its indexed lab table is legacy USAID content.
+  Loaded K-State''s official news release (Oct 2026), which confirms the Cereals and SITAS labs, USD 16.6M
+  for two years, and the partner lists including IRRI, IITA and CIMMYT. The prime call stays closed (Concept
+  Note deadline 9 Apr 2026). There is no open partner call, so status stays ''monitoring''. Earlier verification
+  of 2026-10-22 (SOI, Q&A, Simpler.Grants.gov) still applies.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-22'
 history:
 - date: 2026-10-22 10:54
@@ -148,7 +154,6 @@ history:
 - date: 2026-11-11 19:03
   event: flagged
   detail: needs re-verification (url_unreachable); previous status monitoring
-status_before_flag: monitoring
-flags:
-- url_unreachable
-- stale_verification
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> monitoring'

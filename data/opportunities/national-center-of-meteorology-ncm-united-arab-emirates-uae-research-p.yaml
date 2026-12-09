@@ -14,14 +14,19 @@ url: https://www.uaerep.ae/section/outreach/applicants/solicitation?nID=2028&loc
 source_urls:
 - https://assets.ncm.gov.ae/assets/uaerep-2026-solicitation-c7.pdf
 - https://www.uaerep.ae/
-status: needs_reverification
+- https://apply.uaerep.ae
+- https://www.uaerep.ae/section/outreach/applicants/apply-now?nID=2030&locale=en
+- https://www.uaerep.ae/section/outreach/applicants/eligibility?nID=2029&locale=en
+- https://www.uaerep.ae/section/outreach/applicants/timeline?nID=2031&locale=en
+status: open
 status_basis: official
 published_date: Not specified
 deadline: 2027-03-12T23:59
 deadline_timezone: GMT
-deadline_text: 'Portal Opening Date: December 08, 2026; Registration: Required before pre-proposal submission,
-  Please register by March 05, 2027; Pre-Proposal: Required, Due Date: March 12, 2027 by Midnight Greenwich
-  Mean Time (GMT); Full Proposal: Invitation Only, Due Date: August 28, 2027 by Midnight GMT'
+deadline_text: 'The submission portal opens on 8 December 2026. Please register by 5 March 2027, at least
+  one week before the pre-proposal deadline. Submit the pre-proposal by 12 March 2027, midnight GMT. Invited
+  applicants: full proposal through the portal by 28 August 2027, midnight GMT (invitations by 31 May
+  2027).'
 funding_amount_min: null
 funding_amount_max: 1500000
 currency: USD
@@ -34,8 +39,9 @@ duration_months_max: 36
 covers_staff_costs: Not specified
 support_type: project_funding
 eligible_applicants: Domestic (UAE) or foreign, public or private, non-profit or for-profit organizations;
-  PI must have substantial research and management experience in the field; one award per organization
-  and per PI per cycle.
+  must demonstrate access to necessary facilities and infrastructure; PI must have substantial research
+  and management experience; NCM employees excluded; no limit on pre-proposals per organization, but one
+  award per organization/PI/Co-PI per cycle.
 eligible_countries: Any country (no country restriction stated)
 international_orgs_eligible: 'yes'
 cgiar_eligible: 'yes'
@@ -63,8 +69,10 @@ eligible_activities: 'Research in five thrust areas: Optimized Seeding Materials
 required_documents: Portal registration; pre-proposal; (if invited) full proposal incl. budget and budget
   justification (Excel template per year and cumulative, collaborator budget sheets), conflict of interest
   form, senior personnel list.
-application_procedure: 'Two-stage via UAEREP online portal: register by 5 Mar 2027, pre-proposal by 12
-  Mar 2027 (midnight GMT); invited full proposals by 28 Aug 2027.'
+application_procedure: Register PI/lead institution at apply.uaerep.ae with a <=500-word scope description
+  by 5 Mar 2027; log in with emailed password; submit online cover page, personnel list, pre-proposal
+  PDF, Conflict of Interest form and Additional Information document by 12 Mar 2027 (midnight GMT); invited
+  full proposals (notified by 31 May 2027) due 28 Aug 2027 within the assigned budget cap. No email submissions.
 eligibility_assessment: confirmed_eligible
 scientific_alignment: 2
 scientific_alignment_rationale: Core topic is cloud seeding/rain enhancement (atmospheric science), not
@@ -83,25 +91,31 @@ recommendation: Low-to-medium priority. Worth a pre-proposal only if a strong at
   to USD 1.5M over 3 years) and explicitly open to foreign non-profits.
 potential_partners: Previous UAEREP awardee groups (e.g., University of Hohenheim, NCAR, University of
   Reading), ICBA (Dubai), Khalifa University.
-next_action: Re-check the portal once it opens (8 Dec 2026); confirm with the Program Secretariat that
-  personnel salaries are allowable and how an international organization signs the cooperative agreement;
-  identify an atmospheric-science lead before registering by 5 Mar 2027.
+next_action: 'Portal is open (since 8 Dec 2026): identify an atmospheric-science lead and decide by Feb
+  2027; register by 5 Mar 2027; ask info@uaerep.ae whether personnel salaries are allowable and how an
+  international organization signs.'
 evidence:
-  deadline_quote: 'Pre-Proposal:  Required, Due Date: March 12, 2027 by Midnight Greenwich Mean Time (GMT)'
+  deadline_quote: Submit the pre-proposal by 12 March 2027, midnight GMT.
   eligibility_quote: Domestic (UAE) or foreign, public or private, non-profit or for-profit organizations
-    are eligible to receive this cooperative agreement award.
-  status_quote: 'Portal Opening Date: December 08, 2026'
+    are eligible
+  status_quote: The submission portal opens on 8 December 2026. ... No email submissions will be accepted.
   staff_costs_quote: Not specified - solicitation only states 'The award is restricted to a maximum of
     20% overhead for any institution, and budget items related to fees or profits will not be allowed.'
 unverified_fields:
 - covers_staff_costs
 - published_date
-verification_notes: Loaded www.uaerep.ae home page on 2026-12-02 ('7th Cycle Solicitation ... USD 3 million
-  UAEREP 7th Cycle', 'Download PDF') and the official 57-page solicitation PDF at assets.ncm.gov.ae; quotes
-  from PDF cover page, Section V (Eligibility) and 'Allowable Uses of Award Funds'. Personnel-cost eligibility
-  is not explicitly stated (budget template available only via portal, opening 8 Dec 2026).
-last_verified: '2026-12-02'
-verification_source: import:national_gap_2026-12-02.json
+verification_notes: '2026-12-09: The record URL (solicitation page) now loads (previously unreachable
+  on 12-04); it points to the 7th Cycle solicitation PDF. Loaded the official Apply Now page (''The submission
+  portal opens on 8 December 2026''; register by 5 March 2027; pre-proposal by 12 March 2027 midnight
+  GMT; full proposal by 28 August 2027) and Eligibility page. Portal opening date has passed, so status
+  changed upcoming -> open. Solicitation PDF exceeded fetch size limit today; funding categories and cost
+  text carried over from the 2026-12-02 reading of that PDF. Timeline page dates are only in an image.
+  | Previous: Loaded www.uaerep.ae home page on 2026-12-02 (''7th Cycle Solicitation ... USD 3 million
+  UAEREP 7th Cycle'', ''Download PDF'') and the official 57-page solicitation PDF at assets.ncm.gov.ae;
+  quotes from PDF cover page, Section V (Eligibility) and ''Allowable Uses of Award Funds''. Personnel-cost
+  eligibility is not explicitly stated (budget template available only via portal, opening 8 Dec 2026).'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-12-02'
 history:
 - date: 2026-12-02 11:45
@@ -110,6 +124,11 @@ history:
 - date: 2026-12-04 20:08
   event: flagged
   detail: needs re-verification (url_unreachable); previous status upcoming
-flags:
-- url_unreachable
-status_before_flag: upcoming
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> open; eligible_applicants: Domestic (UAE) or foreign, public
+    or private, non-profit or for-profit organizations; PI must have substantial research and management
+    experience in the field; one award per organization and per PI per cycle. -> Domestic (UAE) or foreign,
+    public or private, non-profit or for-profit organizations; must demonstrate access to necessary facilities
+    and infrastructure; PI must have substantial research and management experience; NCM employees excluded;
+    no limit on pre-proposals per organization, but one award per organization/PI/Co-PI per cycle.'

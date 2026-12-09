@@ -1,0 +1,75 @@
+id: lambda-inc-gpu-cloud-company-lambda-research-grant-program-up-to-usd-5
+title: Lambda Research Grant Program - up to USD 5,000 in GPU cloud credits for qualifying AI researchers
+funder: Lambda, Inc. (GPU cloud company)
+funder_type: tech_company
+program: Lambda Research Grant
+opportunity_type: cloud_credits
+themes:
+- ai_ml
+- remote_sensing
+- crop_modeling
+url: https://lambda.com/research
+source_urls:
+- https://form.typeform.com/to/Wn8YWMIj
+- https://www.businesswire.com/news/home/20241209358457/en
+status: open
+status_basis: official
+published_date: '2024-12-09'
+deadline: null
+deadline_timezone: Not specified
+deadline_text: No deadline on the current page. The December 2024 launch press release from Lambda says
+  applications are accepted on a rolling basis.
+funding_amount_min: null
+funding_amount_max: 5000
+currency: USD
+funding_text: offering qualifying researchers up to $5,000 in cloud credits (for Lambda Instances)
+duration: Not specified
+duration_months_max: null
+covers_staff_costs: 'no'
+support_type: in_kind_resources
+eligible_applicants: '''Qualifying researchers'' (criteria not defined on the official page).'
+eligible_countries: Not specified
+international_orgs_eligible: unclear
+cgiar_eligible: unclear
+cgiar_eligibility_notes: An individual researcher applies. The official page does not define eligibility;
+  aggregators claim an academic affiliation is required (unverified).
+lead_applicant_requirements: Not specified
+geographic_restrictions: Not specified
+consortium_required: 'no'
+consortium_details: Individual application.
+cofunding_required: 'no'
+cofunding_details: Not specified
+eligible_activities: GPU compute for AI research, such as training or fine-tuning deep learning or geospatial
+  foundation models.
+required_documents: Not specified (Typeform application).
+application_procedure: Use the 'Apply now' Typeform on lambda.com/research.
+eligibility_assessment: potentially_eligible
+scientific_alignment: 3
+scientific_alignment_rationale: GPU credits fit deep learning on Sentinel/UAV data and fine-tuning EO
+  foundation models.
+strategic_relevance: 1
+strategic_relevance_rationale: Small one-off credits with no staff funding.
+technical_feasibility: 5
+technical_feasibility_rationale: Simple form.
+recommendation: Low priority. Use it only if a specific GPU-heavy experiment needs short-term compute;
+  Google TRC or AWS credits are larger.
+potential_partners: Not specified
+next_action: 'Optional: submit the Typeform for a defined GPU experiment.'
+evidence:
+  deadline_quote: 'Lambda press release (Dec 2024): applications ... will be accepted on a rolling basis'
+  eligibility_quote: offering qualifying researchers up to $5,000 in cloud credits
+  status_quote: Apply now (https://form.typeform.com/to/Wn8YWMIj)
+  staff_costs_quote: up to $5,000 in cloud credits
+unverified_fields:
+- eligible_applicants
+- eligible_countries
+- credit validity period
+verification_notes: Loaded lambda.com/research (redirect from lambda.ai/research) on 2026-12-09. Rolling
+  intake comes from Lambda's own 2024 launch press release, and the current page does not restate it.
+last_verified: '2026-12-09'
+verification_source: import:corporate_agrifood_2026-12-09.json
+first_seen: '2026-12-09'
+history:
+- date: 2026-12-09 08:18
+  event: added
+  detail: import:corporate_agrifood_2026-12-09.json

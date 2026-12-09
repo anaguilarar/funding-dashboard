@@ -12,7 +12,7 @@ themes:
 url: http://tysp.cstec.org.cn
 source_urls:
 - https://iec.edu.kz/wp-content/uploads/2026/02/tysp.doc
-status: needs_reverification
+status: monitoring
 status_basis: speculative
 published_date: '2026-01-16'
 deadline: null
@@ -59,18 +59,21 @@ next_action: Check tysp.cstec.org.cn in Jan 2027.
 evidence:
   deadline_quote: 科技部国际合作司关于征集2026年度国际杰青计划项目的通知 [2026-01-16]
   eligibility_quote: Not verified on official page
-  status_quote: 2026 notice is the latest on tysp.cstec.org.cn; no 2027 notice.
+  status_quote: Latest notice on tysp.cstec.org.cn is the 2026 call notice dated 2026-01-16; no 2027 notice
+    listed (checked 2026-12-09).
 unverified_fields:
 - eligibility
 - funding_text
 - deadline of 2026 (from non-Chinese-government mirror document)
 - 2027 timing
-verification_notes: 'Loaded official TYSP site (GBK) on 2026-10-14; notice detail page did not render.
-  2026 call details came from a mirrored call document (Kazakhstan university) - lead only. | 2026-10-22
-  staff-cost/duration check: http://tysp.cstec.org.cn (Duration (3/6/12 months) only seen in a non-official
-  mirrored call document; not confirmed on the official site.)'
-last_verified: '2026-10-14'
-verification_source: import:china.json
+verification_notes: '2026-12-09: Loaded tysp.cstec.org.cn (GBK, garbled) - notice list shows the latest
+  item dated 2026-01-16 (2026 call notice; earlier 2025-04-15, 2024-09-20, 2024-08-19). No 2027 call notice
+  yet. Status kept monitoring. | Previous: Loaded official TYSP site (GBK) on 2026-10-14; notice detail
+  page did not render. 2026 call details came from a mirrored call document (Kazakhstan university) -
+  lead only. | 2026-10-22 staff-cost/duration check: http://tysp.cstec.org.cn (Duration (3/6/12 months)
+  only seen in a non-official mirrored call document; not confirmed on the official site.)'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-10-14'
 history:
 - date: 2026-10-14 12:21
@@ -82,7 +85,6 @@ history:
 - date: 2026-10-22 10:55
   event: enriched
   detail: staff-cost/duration fields from official sources
-flags:
-- call_page_changed
-- stale_verification
-status_before_flag: monitoring
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> monitoring'

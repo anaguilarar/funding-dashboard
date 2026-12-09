@@ -14,12 +14,12 @@ url: https://eo4society.esa.int/communities/scientists/living-planet-fellowship/
 source_urls:
 - https://eo4society.esa.int/communities/scientists/living-planet-fellowship/living-planet-fellowship-alumni/
 - https://eo4society.esa.int/lpfs-active/
-status: needs_reverification
+status: upcoming
 status_basis: official
 published_date: Not specified
 deadline: null
 deadline_timezone: Not specified
-deadline_text: There is currently no active Call. Stay tuned for a new Call in early 2027.
+deadline_text: 'IMPORTANT: There is currently no active Call. Stay tuned for a new Call in early 2027.'
 funding_amount_min: null
 funding_amount_max: null
 currency: EUR
@@ -70,7 +70,7 @@ next_action: Watch the LPF page in Jan-Mar 2027; on release, extract eligibility
 evidence:
   deadline_quote: Stay tuned for a new Call in early 2027.
   eligibility_quote: an ESA initiative to support young researchers who have a doctoral degree
-  status_quote: There is currently no active Call.
+  status_quote: 'IMPORTANT: There is currently no active Call. Stay tuned for a new Call in early 2027.'
   staff_costs_quote: Not specified
 unverified_fields:
 - deadline
@@ -81,11 +81,16 @@ unverified_fields:
 - cofunding_details
 - nationality rule
 - host institution rule
-verification_notes: Loaded the official LPF page on 2026-12-02 (WebFetch). Past-call details (70% ESA
-  cap, ESA Member State host/nationality rules, EUR 150k 2025 cap) came only from search snippets; the
-  2025 call pages returned 404, so they are not reported as facts.
-last_verified: '2026-12-02'
-verification_source: import:watched_changes_2026-12-02.json
+verification_notes: '2026-12-09: Re-loaded the official LPF page (WebFetch). It still reads ''IMPORTANT:
+  There is currently no active Call. Stay tuned for a new Call in early 2027.'' - the call is NOT yet
+  published; the 12-06/12-08 page changes did not add a call, deadline, eligibility or funding text (likely
+  cosmetic/sidebar changes). The 2025 call page (eo4society.esa.int/?p=29168) returns 404, so past rules
+  remain unconfirmed. Status kept upcoming (official announcement of an early-2027 call). | Previous:
+  Loaded the official LPF page on 2026-12-02 (WebFetch). Past-call details (70% ESA cap, ESA Member State
+  host/nationality rules, EUR 150k 2025 cap) came only from search snippets; the 2025 call pages returned
+  404, so they are not reported as facts.'
+last_verified: '2026-12-09'
+verification_source: import:reverification_2026-12-09.json
 first_seen: '2026-12-02'
 history:
 - date: 2026-12-02 11:37
@@ -94,6 +99,6 @@ history:
 - date: 2026-12-05 19:43
   event: flagged
   detail: needs re-verification (url_unreachable); previous status upcoming
-flags:
-- call_page_changed
-status_before_flag: upcoming
+- date: 2026-12-09 08:18
+  event: reverified
+  detail: 'status: needs_reverification -> upcoming'

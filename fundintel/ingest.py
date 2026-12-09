@@ -56,9 +56,10 @@ def upsert(cfg: dict, raw: dict, verified_on: str | None = None, source: str = "
             log_event(cfg, "record_changed", {"id": rec["id"], "title": rec["title"],
                                               "changes": {k: [str(a), str(b)] for k, (a, b) in changes.items()}})
         old_file = Path(dup["_file"])
-        if rec["status"] != "closed" and old_file.parent.resolve() != opp_dir.resolve():
-            old_file.unlink(missing_ok=True)   # re-opened next cycle: move back from archive
-        save_record(rec, opp_dir if rec["status"] != "closed" else p(cfg, "archive"))
+        dest_dir = opp_dir if rec["status"] != "closed" else p(cfg, "archive")
+        if old_file.parent.resolve() != dest_dir.resolve():
+            old_file.unlink(missing_ok=True)   # closed -> archive, or re-opened -> back to active
+        save_record(rec, dest_dir)
         return "updated", rec
     if any(o.get("id") == rec["id"] for o in existing):
         # auto-generated id collided with a different call (long funder names fill the slug)

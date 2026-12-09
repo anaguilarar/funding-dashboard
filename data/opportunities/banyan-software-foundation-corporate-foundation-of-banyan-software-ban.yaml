@@ -1,0 +1,96 @@
+id: banyan-software-foundation-corporate-foundation-of-banyan-software-ban
+title: Banyan Propulsion Prize 2027 (inaugural) - USD 200,000/year for 2 years, unrestricted, for small
+  nonprofits with deployed AI solutions (partner-led only; Alliance ineligible)
+funder: Banyan Software Foundation (corporate foundation of Banyan Software)
+funder_type: foundation
+program: Banyan Propulsion Prize
+opportunity_type: prize
+themes:
+- ai_ml
+- digital_agriculture
+- climate_adaptation
+- smallholders
+- food_security
+url: https://banyansoftwarefoundation.com/propulsion-prize
+source_urls:
+- https://banyansoftwarefoundation.com/propulsion-prize/terms
+- https://apply.banyanpropulsionprize.com/
+status: open
+status_basis: official
+published_date: '2026-12-07'
+deadline: 2027-03-07T23:59
+deadline_timezone: EST
+deadline_text: Applications open 7 December 2026; close 7 March 2027, 11:59 PM EST; recipients announced
+  May 2027
+funding_amount_min: 400000
+funding_amount_max: 400000
+currency: USD
+funding_text: US$2 million in unrestricted funding and expert support; five recipients each receive US$200,000
+  per year for two years.
+duration: 2 years
+duration_months_max: 24
+covers_staff_costs: 'yes'
+support_type: prize
+eligible_applicants: 'A legally incorporated nonprofit, charity, or organization with equivalent status,
+  with an annual operating budget under US$5 million, delivering a deployed AI solution to a social or
+  environmental challenge. Not eligible: nonprofits using AI only for internal tasks; early ideas, foundational
+  AI research or model development.'
+eligible_countries: Applicants can be based anywhere in the world (except countries under comprehensive
+  sanctions).
+international_orgs_eligible: unclear
+cgiar_eligible: 'no'
+cgiar_eligibility_notes: 'The Alliance''s annual budget is far above the US$5 million cap, and the prize
+  targets deployed products rather than research, so the Alliance cannot apply. It is only useful as a
+  partner opportunity: a small partner NGO (for example one running an AI or agro-climatic advisory service
+  built with Alliance tools in Colombia, Honduras or East Africa) could apply and keep the Alliance as
+  a technical partner.'
+lead_applicant_requirements: Nonprofit or equivalent (an NGOsource equivalency determination may be required);
+  budget under US$5M; deployed AI solution with evidence of traction and human benefit.
+geographic_restrictions: Global; sanctioned countries excluded.
+consortium_required: 'no'
+consortium_details: Single applicant organization.
+cofunding_required: 'no'
+cofunding_details: Not specified
+eligible_activities: Scaling a deployed AI solution; the funds are unrestricted ('invest where it matters
+  most for the next stage of your impact').
+required_documents: 'Online application: describe the work, the challenge, how the AI works and the impact
+  so far; next steps, reach and how the prize would help.'
+application_procedure: Apply online at apply.banyanpropulsionprize.com before 7 March 2027.
+eligibility_assessment: confirmed_ineligible
+scientific_alignment: 2
+scientific_alignment_rationale: AI deployment prize, not research. It is relevant only if a partner's
+  deployed advisory or AI tool builds on Alliance science.
+strategic_relevance: 2
+strategic_relevance_rationale: Unrestricted 2-year money for a small partner, which could sustain the
+  uptake of Alliance digital tools. The Alliance gets no direct funding.
+technical_feasibility: 3
+technical_feasibility_rationale: The Alliance can provide technical backing to a partner's application,
+  but the partner must already run a deployed AI product.
+recommendation: Share with small NGO or social-enterprise partners that run AI-based farmer advisory services
+  (for example ones linked to the Honduras crop-model system or climate services). Do not apply as the
+  Alliance.
+potential_partners: Small national NGOs or farmer-advisory nonprofits in LAC or Africa with deployed AI
+  tools.
+next_action: Identify 1-2 partner nonprofits with deployed AI tools and a budget under US$5M, and forward
+  the call before February 2027.
+evidence:
+  deadline_quote: 7 March 2027, 11:59 PM EST
+  eligibility_quote: A legally incorporated nonprofit, charity, or organization with equivalent status
+    ... annual operating budget under US$5 million ... Applicants can be based anywhere in the world
+  status_quote: Applications open 7 December 2026
+  staff_costs_quote: unrestricted funding ... to invest where it matters most for the next stage of your
+    impact
+unverified_fields:
+- international_orgs_eligible
+- reporting requirements
+verification_notes: Loaded banyansoftwarefoundation.com/propulsion-prize (redirect from banyanpropulsionprize.com)
+  and the terms page on 2026-12-09. The terms do not list the budget cap; the cap comes from the prize
+  page's eligibility section. Lead found via the Granted database, and all facts were confirmed on the
+  official page.
+last_verified: '2026-12-09'
+verification_source: import:corporate_agrifood_2026-12-09.json
+first_seen: '2026-12-09'
+history:
+- date: 2026-12-09 08:18
+  event: added
+  detail: import:corporate_agrifood_2026-12-09.json
