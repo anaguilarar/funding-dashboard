@@ -18,7 +18,7 @@ source_urls:
 - https://www.uaerep.ae/section/outreach/applicants/apply-now?nID=2030&locale=en
 - https://www.uaerep.ae/section/outreach/applicants/eligibility?nID=2029&locale=en
 - https://www.uaerep.ae/section/outreach/applicants/timeline?nID=2031&locale=en
-status: open
+status: needs_reverification
 status_basis: official
 published_date: Not specified
 deadline: 2027-03-12T23:59
@@ -132,3 +132,9 @@ history:
     public or private, non-profit or for-profit organizations; must demonstrate access to necessary facilities
     and infrastructure; PI must have substantial research and management experience; NCM employees excluded;
     no limit on pre-proposals per organization, but one award per organization/PI/Co-PI per cycle.'
+- date: 2026-12-10 02:01
+  event: flagged
+  detail: needs re-verification (url_unreachable); previous status open
+status_before_flag: open
+flags:
+- url_unreachable

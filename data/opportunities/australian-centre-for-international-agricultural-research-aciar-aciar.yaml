@@ -13,7 +13,7 @@ themes:
 url: https://www.aciar.gov.au/aciar-research-projects
 source_urls:
 - https://www.aciar.gov.au/AOP_2026-27
-status: monitoring
+status: needs_reverification
 status_basis: speculative
 published_date: Not specified
 deadline: null
@@ -83,3 +83,9 @@ history:
 - date: 2026-12-09 08:18
   event: reverified
   detail: 'status: needs_reverification -> monitoring'
+- date: 2026-12-10 01:59
+  event: flagged
+  detail: needs re-verification (url_unreachable); previous status monitoring
+status_before_flag: monitoring
+flags:
+- url_unreachable

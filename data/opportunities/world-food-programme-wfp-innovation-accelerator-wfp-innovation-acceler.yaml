@@ -13,7 +13,7 @@ themes:
 url: https://innovation.wfp.org/wfp-innovation-challenge
 source_urls:
 - https://innovation.wfp.org/apply
-status: rolling
+status: needs_reverification
 status_basis: official
 published_date: Not specified
 deadline: null
@@ -107,3 +107,9 @@ history:
     initial traction is preferred.'' -> ''Your organization must be an established legal entity. It can
     be for profit or not-for-profit.'' ''Your innovation must at least be at the Minimum Viable Product
     (MVP) stage.'' WFP employee teams: ''must have evidence of Country Office support and management buy-in.'''
+- date: 2026-12-10 02:01
+  event: flagged
+  detail: needs re-verification (url_unreachable); previous status rolling
+status_before_flag: rolling
+flags:
+- url_unreachable
