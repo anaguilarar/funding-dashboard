@@ -12,7 +12,7 @@ themes:
 url: http://tysp.cstec.org.cn
 source_urls:
 - https://iec.edu.kz/wp-content/uploads/2026/02/tysp.doc
-status: monitoring
+status: needs_reverification
 status_basis: speculative
 published_date: '2026-01-16'
 deadline: null
@@ -88,4 +88,9 @@ history:
 - date: 2026-12-09 08:18
   event: reverified
   detail: 'status: needs_reverification -> monitoring'
-flags: []
+- date: 2026-12-12 04:52
+  event: flagged
+  detail: needs re-verification (url_unreachable); previous status monitoring
+flags:
+- url_unreachable
+status_before_flag: monitoring
