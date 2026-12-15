@@ -115,4 +115,5 @@ history:
     or Balkan states. -> Projects serving upper-middle, lower-middle and low-income countries in Africa,
     Asia, Latin America, the Caribbean, the Middle East and Oceania (per FAQ); no post-Soviet or Balkan
     states; no U.S. colonies.'
-flags: []
+flags:
+- call_page_changed
