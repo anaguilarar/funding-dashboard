@@ -102,4 +102,5 @@ history:
 - date: 2026-12-02 11:38
   event: added
   detail: import:eu_multilateral_2026-12-02.json
-flags: []
+flags:
+- stale_verification

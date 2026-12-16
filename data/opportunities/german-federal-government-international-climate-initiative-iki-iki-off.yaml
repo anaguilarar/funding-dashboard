@@ -131,4 +131,5 @@ history:
 - date: 2026-12-09 08:18
   event: added
   detail: import:new_staff_calls_2026-12-09.json
-flags: []
+flags:
+- call_page_changed
