@@ -114,4 +114,5 @@ history:
     of comparable standing on the African continent. Both must be employed at their institutions.; cofunding_required:
     No -> no'
 flags:
+- call_page_changed
 - stale_verification
