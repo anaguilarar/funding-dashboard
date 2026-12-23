@@ -104,3 +104,4 @@ history:
   detail: 'status: needs_reverification -> upcoming'
 flags:
 - call_page_changed
+- stale_verification

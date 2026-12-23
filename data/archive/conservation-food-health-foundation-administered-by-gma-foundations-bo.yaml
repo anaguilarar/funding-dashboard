@@ -17,7 +17,7 @@ url: https://cfhfoundation.grantsmanagement08.com/?page_id=6
 source_urls:
 - https://cfhfoundation.grantsmanagement08.com/
 - https://cfhfoundation.grantsmanagement08.com/?page_id=7
-status: open
+status: closed
 status_basis: official
 published_date: Not specified
 deadline: 2026-12-22T23:59
@@ -115,4 +115,8 @@ history:
     or Balkan states. -> Projects serving upper-middle, lower-middle and low-income countries in Africa,
     Asia, Latin America, the Caribbean, the Middle East and Oceania (per FAQ); no post-Soviet or Balkan
     states; no U.S. colonies.'
-flags: []
+- date: 2026-12-23 18:26
+  event: closed
+  detail: deadline 2026-12-22T23:59 passed
+flags:
+- expired

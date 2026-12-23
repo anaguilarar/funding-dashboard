@@ -136,4 +136,5 @@ history:
   event: flagged
   detail: needs re-verification (url_unreachable); previous status open
 status_before_flag: open
-flags: []
+flags:
+- stale_verification
