@@ -106,5 +106,4 @@ history:
   event: reverified
   detail: 'status: needs_reverification -> monitoring'
 flags:
-- call_page_changed
 - stale_verification
