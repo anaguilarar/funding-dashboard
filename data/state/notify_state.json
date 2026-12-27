@@ -272,6 +272,7 @@
   "src:amazon-amazon-research-awards:2026-12-23T18:32:20",
   "src:amazon-amazon-research-awards:2026-12-24T18:10:43",
   "src:amazon-amazon-research-awards:2026-12-25T18:12:22",
+  "src:amazon-amazon-research-awards:2026-12-27T17:44:12",
   "src:anthropic-claude-for-nonprofits:2026-10-14T11:58:39",
   "src:anthropic-claude-for-nonprofits:2026-10-14T12:24:29",
   "src:anthropic-claude-for-nonprofits:2026-10-15T08:19:36",
@@ -379,6 +380,7 @@
   "src:climate-investment-funds-cif-news-calls-for-expres:2026-12-24T18:09:12",
   "src:climate-investment-funds-cif-news-calls-for-expres:2026-12-25T18:10:22",
   "src:climate-investment-funds-cif-news-calls-for-expres:2026-12-26T17:13:19",
+  "src:climate-investment-funds-cif-news-calls-for-expres:2026-12-27T17:42:38",
   "src:common-fund-for-commodities-call-for-proposals-30th-call-shall-be-anno:2026-11-24T21:52:20",
   "src:common-fund-for-commodities-call-for-proposals-30th-call-shall-be-anno:2026-11-27T20:37:28",
   "src:common-fund-for-commodities-call-for-proposals-30th-call-shall-be-anno:2026-12-03T14:20:34",
@@ -456,6 +458,7 @@
   "src:european-space-agency-living-planet-fellowship-eo:2026-12-24T18:10:23",
   "src:european-space-agency-living-planet-fellowship-eo:2026-12-25T18:12:02",
   "src:european-space-agency-living-planet-fellowship-eo:2026-12-26T17:14:58",
+  "src:european-space-agency-living-planet-fellowship-eo:2026-12-27T17:43:53",
   "src:fao-fao-china-south-south-cooperation-gateway:2026-12-01T00:45:13",
   "src:fao-fao-china-south-south-cooperation-gateway:2026-12-21T20:44:19",
   "src:fao-fao-china-south-south-cooperation-gateway:2026-12-22T18:36:36",
@@ -547,6 +550,7 @@
   "src:google-org-google-org-accelerator-generative-ai:2026-12-24T18:08:20",
   "src:google-org-google-org-accelerator-generative-ai:2026-12-25T18:09:29",
   "src:google-org-google-org-accelerator-generative-ai:2026-12-26T17:12:26",
+  "src:google-org-google-org-accelerator-generative-ai:2026-12-27T17:41:45",
   "src:green-climate-fund-cgiar-system-organization-accre:2026-11-02T09:00:06",
   "src:green-climate-fund-cgiar-system-organization-accre:2026-12-08T01:02:54",
   "src:group-on-earth-observations-geo-get-involved-event:2026-10-22T07:44:42",
@@ -673,6 +677,7 @@
   "src:nasa-roses-solicitations-sara:2026-12-24T18:08:43",
   "src:nasa-roses-solicitations-sara:2026-12-25T18:09:52",
   "src:nasa-roses-solicitations-sara:2026-12-26T17:12:49",
+  "src:nasa-roses-solicitations-sara:2026-12-27T17:42:08",
   "src:nasa-smd-roses-2025-page-roses-27-release:2026-11-12T19:29:15",
   "src:nasa-smd-roses-2025-page-roses-27-release:2026-11-13T19:05:43",
   "src:nasa-smd-roses-2025-page-roses-27-release:2026-11-14T17:37:33",
@@ -717,6 +722,7 @@
   "src:nasa-smd-roses-2025-page-roses-27-release:2026-12-24T18:14:00",
   "src:nasa-smd-roses-2025-page-roses-27-release:2026-12-25T18:15:25",
   "src:nasa-smd-roses-2025-page-roses-27-release:2026-12-26T17:18:41",
+  "src:nasa-smd-roses-2025-page-roses-27-release:2026-12-27T17:47:07",
   "src:novo-nordisk-foundation-east-africa-mission-food-s:2026-12-02T09:52:49",
   "src:novo-nordisk-foundation-east-africa-mission-food-s:2026-12-11T05:06:05",
   "src:novo-nordisk-foundation-east-africa-mission-food-s:2026-12-12T04:55:15",
@@ -760,6 +766,7 @@
   "src:the-hershey-company-cocoa-for-good:2026-11-29T19:50:14",
   "src:the-hershey-company-cocoa-for-good:2026-12-06T19:48:40",
   "src:the-hershey-company-cocoa-for-good:2026-12-25T18:14:22",
+  "src:the-hershey-company-cocoa-for-good:2026-12-27T17:46:01",
   "src:u-s-department-of-state-feed-the-future-innovation:2026-11-12T19:25:43",
   "src:u-s-department-of-state-feed-the-future-innovation:2026-11-24T21:49:02",
   "src:wfp-innovation-accelerator-adaptation-fund-adaptat:2026-10-28T07:34:13",
@@ -811,5 +818,5 @@
   "upcoming:u-s-national-aeronautics-and-space-administration-nasa-science-mission",
   "upcoming:u-s-national-institutes-of-health-nih-fogarty-international-center-fic"
  ],
- "last_run": "2026-12-26T17:26:17"
+ "last_run": "2026-12-27T17:49:28"
 }
