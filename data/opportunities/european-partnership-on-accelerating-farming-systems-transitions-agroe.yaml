@@ -21,7 +21,7 @@ source_urls:
 - https://agroecology.ptj.de/call4
 - https://agroecology.ptj.de/call4?genericModule=callDocuments&action=download&id=2826
 - https://agroecology.ptj.de/call4?genericModule=callDocuments&action=download&id=2822
-status: open
+status: needs_reverification
 status_basis: official
 published_date: '2026-12-02'
 deadline: 2027-02-12T14:00
@@ -170,5 +170,10 @@ history:
     Spain (incl. Extremadura), Finland, France (incl. Pays de la Loire), Hungary, Ireland, Israel, Italy
     (MASAF national + Province of Bolzano), Lithuania, Netherlands, Norway, Portugal, Romania, Slovakia,
     Turkiye. Others (e.g., Colombia, Kenya) only as self-funded Associated Partners.'
+- date: 2026-12-29 19:26
+  event: flagged
+  detail: needs re-verification (url_unreachable, stale_verification); previous status open
 flags:
+- url_unreachable
 - stale_verification
+status_before_flag: open
