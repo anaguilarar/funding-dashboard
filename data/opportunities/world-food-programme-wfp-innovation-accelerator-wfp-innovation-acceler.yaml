@@ -112,4 +112,5 @@ history:
   detail: needs re-verification (url_unreachable); previous status rolling
 status_before_flag: rolling
 flags:
+- url_unreachable
 - stale_verification
