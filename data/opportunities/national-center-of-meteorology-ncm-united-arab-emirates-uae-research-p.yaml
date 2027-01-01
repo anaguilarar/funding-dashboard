@@ -137,4 +137,5 @@ history:
   detail: needs re-verification (url_unreachable); previous status open
 status_before_flag: open
 flags:
+- call_page_changed
 - stale_verification

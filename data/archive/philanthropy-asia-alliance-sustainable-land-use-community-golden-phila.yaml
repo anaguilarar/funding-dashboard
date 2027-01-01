@@ -17,7 +17,7 @@ themes:
 url: https://philanthropyasiaalliance.org/insights/blog/sustainable-land-use-grant-call-for-southeast-asia
 source_urls:
 - https://forms.gle/K1R1W5eYc4ugqGbq8
-status: open
+status: closed
 status_basis: official
 published_date: '2026-09-10'
 deadline: 2026-12-31T23:59
@@ -107,5 +107,8 @@ history:
 - date: 2026-12-02 11:37
   event: added
   detail: import:corporate_new_donors_2026-12-02.json
+- date: 2027-01-01 19:17
+  event: closed
+  detail: deadline 2026-12-31T23:59 passed
 flags:
-- stale_verification
+- expired

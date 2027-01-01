@@ -88,4 +88,5 @@ history:
   event: added
   detail: import:corporate_agrifood_gap_2026-11-04.json
 flags:
+- call_page_changed
 - stale_verification
